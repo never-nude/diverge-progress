@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Waterline: where we are</title>
+<script src="content.js" onerror="window.__contentFailed=true"></script>
+<script src="status.js" onerror="window.__statusFailed=true"></script>
+<style>
+:root{
+  --paper:#f4f1df; --paper-hi:#f8f6ea; --paper-shade:#e2dabf; --ink:#132c29; --ink-soft:#3d524e;
+  --graphite:#8f9086; --graphite-mid:#9b9c90; --graphite-light:#c3c2b3; --hatch:#98988d;
+  --skin:#fbf8f0; --clay:#cdaf86; --coral:#e2725b; --coral-light:#e9b3a1; --fin:#edcec0;
+  --bank:#c9b88c; --bank-wash:#e0d7bc; --sand:#ded2a9; --mud:#bbac83; --mud-dark:#a69975;
+  --water:#d6dfcc; --water-light:#e3e6d4; --water-mid:#c5d5c2; --water-deep:#b2cab7; --jade:#68aa95; --deep:#205e60;
+  --shadow:#1d5354; --amber:#f2b279; --violet:#7f77dd;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --nav-h:64px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--paper-shade);color:var(--ink);font:16px/1.45 var(--sans);-webkit-text-size-adjust:100%;overflow:hidden}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px dashed var(--ink);outline-offset:3px;border-radius:6px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* the sheet */
+#deck{position:fixed;inset:0 0 var(--nav-h) 0;padding:10px max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left));display:flex;justify-content:center}
+.sheet{position:relative;width:100%;max-width:1080px;height:100%;background-color:var(--paper);
+  background-image:var(--grain);border-radius:3px;box-shadow:3px 4px 0 var(--paper-shade),3px 4px 0 1px rgba(19,44,41,.10),0 1px 2px rgba(19,44,41,.18)}
+.sheet::before{content:"";position:absolute;inset:9px;border:1px solid rgba(19,44,41,.22);outline:1px solid rgba(19,44,41,.10);outline-offset:3px;pointer-events:none;border-radius:1px;z-index:2}
+.slide{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overflow-wrap:anywhere;padding:30px 26px 34px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--graphite-light) transparent}
+.slide[hidden]{display:none}
+.slide:focus{outline:none}
+.slide:focus-visible{outline:2px dashed var(--ink);outline-offset:-8px;border-radius:4px}
+.slide-in{animation:slidein .45s ease-out both}
+@keyframes slidein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.inner{max-width:900px;margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
+h2{font-size:clamp(25px,4.2vw,36px);letter-spacing:.005em}
+h3{font-size:19px}
+.kicker{font:600 12px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--graphite);margin:0 0 6px}
+.lede{font-family:var(--serif);font-size:18px;color:var(--ink-soft);margin:8px 0 18px;max-width:40em}
+.small{font-size:13px;color:var(--ink-soft)}
+.pencil-text{color:#6f7169}
+.notice{border:1.5px dashed var(--coral);background:rgba(226,114,91,.07);border-radius:10px 14px 9px 13px;padding:8px 12px;margin:0 0 14px;font-size:14px}
+.notice:empty{display:none}
+svg{overflow:visible}
+.drawing{display:block}
+
+/* cover */
+.cover{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "art" "text";gap:4px;align-items:center;min-height:100%}
+.c-title{grid-area:title}.cover-art{grid-area:art}.c-text{grid-area:text}
+.cover h1{font-size:clamp(46px,11vw,92px);letter-spacing:.01em;font-weight:600}
+.cover .sub{font-family:var(--serif);font-style:italic;font-size:clamp(19px,3.4vw,26px);color:var(--ink-soft);margin:4px 0 12px}
+.cover .blurb{font-family:var(--serif);font-size:18px;max-width:30em;margin:0 0 14px}
+.cover-art{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;padding:6px 0 10px}
+.cover-art .animal-btn{width:min(34vw,190px,19vh)}
+.cover-art .egg-art{width:min(28vw,130px)}
+.evidence{font-size:12.5px;color:#6a6c64;max-width:36em;border-top:1px solid rgba(19,44,41,.15);padding-top:8px;margin-top:14px}
+.stamp{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);margin:0}
+.stamp .dot{width:8px;height:8px;border-radius:50%;background:var(--jade);flex:none}
+.stamp.stale .dot{background:var(--coral)}
+.stamp.missing .dot{background:transparent;border:1.5px solid var(--graphite)}
+@media (min-width:760px){.cover{grid-template-columns:1.1fr .9fr;grid-template-areas:"title art" "text art";gap:6px 28px;align-content:center}.c-title{align-self:end}.c-text{align-self:start}.cover-art .animal-btn{width:min(24vw,230px)}.cover-art .egg-art{width:110px;align-self:flex-start}}
+
+/* the animal as a button */
+.animal-btn{background:none;border:0;padding:0;margin:0;cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
+.animal-btn svg{width:100%;height:auto}
+span.animal-btn[role="img"]{cursor:default}
+
+/* journey */
+.river{position:relative;margin:8px 0 14px;padding:16px 8px 18px;border-radius:26px 34px 22px 30px/22px 18px 26px 20px;background:var(--water-light);
+  background-image:var(--ripples);box-shadow:inset 0 0 0 1.5px rgba(104,170,149,.35)}
+.river .route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stones{position:relative;display:grid;gap:10px 4px}
+.stone{position:relative;background:none;border:0;padding:0 0 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;-webkit-tap-highlight-color:transparent}
+.stone .rock{width:100%;max-width:104px;height:auto}
+.stone .nm{font-size:12px;line-height:1.2;margin-top:1px;color:var(--ink);max-width:110px;padding:0 2px}
+.stone.ahead .nm{color:#76786f}
+.stone[aria-pressed="true"] .nm{font-weight:650;text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
+.stone .sitter{position:absolute;width:30%;max-width:34px;top:2%;right:8%;pointer-events:auto}
+.stone.finish .rock{max-width:120px}
+.detail{display:grid;grid-template-columns:1fr;gap:12px;align-items:start;border-top:1px solid rgba(19,44,41,.14);padding-top:14px}
+.detail .art{justify-self:center;width:min(100%,220px)}
+.detail .art svg{width:100%;height:auto;max-height:240px}
+.detail h3 .n{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--graphite);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:3px}
+.detail p{margin:6px 0}
+.detail .lbl{font-size:12px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);margin:10px 0 0}
+.state-tag{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:9px 11px 8px 12px;margin-left:6px;vertical-align:2px}
+.state-tag.done{background:var(--ink);color:var(--paper)}
+.state-tag.now{border:1.5px solid var(--ink);color:var(--ink)}
+.state-tag.todo{border:1.5px dashed var(--graphite);color:#6f7169}
+@media (min-width:540px){.detail{grid-template-columns:minmax(160px,220px) 1fr;gap:20px}}
+
+/* stage list */
+.track{list-style:none;margin:8px 0 0;padding:0;position:relative}
+.track li{display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:start;padding:5px 0;position:relative}
+.track li::before{content:"";position:absolute;left:12px;top:24px;bottom:-6px;border-left:1.5px dotted var(--graphite-light)}
+.track li:last-child::before{display:none}
+.track .mk{width:26px;height:26px}
+.track .lb{font-size:14.5px;line-height:1.35;padding-top:3px}
+.track .st{font-size:11.5px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;padding-top:5px;color:var(--graphite);white-space:nowrap}
+.track li.running .st{color:var(--ink)}
+.track li.done .lb{color:var(--ink)}
+.track li.todo .lb{color:#6a6c64}
+
+/* now */
+.now-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media (min-width:860px){.now-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.card{background:rgba(248,246,234,.6);border:1.5px solid rgba(19,44,41,.18);border-radius:14px 18px 12px 16px/16px 12px 18px 14px;padding:12px 14px}
+.activity{display:flex;gap:12px;align-items:center}
+.activity svg{flex:none;width:96px;height:auto}
+.activity>div{min-width:0}
+.activity b{font-family:var(--serif);font-size:18px;font-weight:600;display:block}
+.counters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+@media (min-width:560px){.counters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.counter{border-bottom:1.5px solid rgba(19,44,41,.16);padding:4px 2px 8px;min-width:0}
+.counter dt{font-size:12px;color:var(--ink-soft);line-height:1.25}
+.counter dd{margin:2px 0 0;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1.05;font-variant-numeric:tabular-nums}
+.counter dd small{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:#6a6c64;margin-top:2px}
+.phone{display:flex;gap:14px;align-items:center}
+.phone svg{flex:none;width:62px;height:auto}
+.asleep{color:#9c3f2c;font-weight:600}
+
+/* heard */
+.pairs{display:grid;grid-template-columns:1fr;gap:14px;margin:4px 0 22px}
+.pair{display:grid;grid-template-columns:1fr;gap:6px}
+@media (min-width:760px){.pair{grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}}
+.said{position:relative;font-family:var(--serif);font-style:italic;font-size:17px;background:var(--paper-hi);border:1.6px solid var(--graphite);border-radius:22px 26px 20px 24px/20px 24px 18px 22px;padding:10px 14px;margin:0 0 6px 6px}
+.said::after{content:"";position:absolute;left:22px;bottom:-11px;width:16px;height:14px;background:var(--paper-hi);border-right:1.6px solid var(--graphite);border-bottom:1.6px solid var(--graphite);transform:skewX(-35deg) rotate(18deg);border-bottom-right-radius:6px}
+.did{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;font-size:15.5px;margin:0}
+.did svg{width:22px;height:22px;margin-top:1px}
+.decided-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:10px 0 6px}
+.decided-head .pull{width:120px;flex:none}
+.marks{list-style:none;padding:0;margin:6px 0 4px;display:grid;grid-template-columns:1fr;gap:6px}
+@media (min-width:700px){.marks{grid-template-columns:1fr 1fr}}
+.marks li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:center;padding:4px 0}
+.marks svg{width:30px;height:30px}
+.marks .wh{display:block;font-size:12.5px;color:#6a6c64}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--ink-soft);margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend svg{width:16px;height:16px}
+
+/* ahead */
+.crossing{display:flex;align-items:stretch;margin:16px 0 10px;min-height:110px}
+.water-run{flex:1 1 auto;display:flex;align-items:stretch;min-width:0}
+.bank{flex:none;width:54px;position:relative}
+.bank>svg{position:absolute;inset:0;width:100%;height:100%}
+.bank .on-bank{position:absolute;left:0;top:50%;width:40px;transform:translateY(-50%)}
+.seg{position:relative;min-width:16px;background:var(--water);background-image:var(--ripples);border-top:2px solid rgba(104,170,149,.55);border-bottom:2px solid rgba(104,170,149,.55);display:flex;align-items:center;justify-content:center}
+.seg:nth-child(odd){background-color:var(--water-mid)}
+.seg .h{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink);background:rgba(244,241,223,.7);border-radius:8px;padding:0 5px}
+.seg .num{position:absolute;top:4px;left:6px;font-size:11px;color:var(--ink-soft)}
+.seg+.seg{border-left:0}
+.seg .gap{position:absolute;left:-9px;bottom:-11px;width:18px;height:14px;z-index:1}
+.ahead-list{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.ahead-list li{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:baseline;border-bottom:1px dotted rgba(19,44,41,.25);padding:4px 0}
+.ahead-list .i{font-size:12px;color:var(--graphite);font-weight:650}
+.ahead-list .hrs{font-family:var(--serif);font-weight:600;white-space:nowrap}
+.total{font-family:var(--serif);font-size:22px;margin:12px 0 4px}
+
+/* decisions */
+.dgroup{margin:18px 0 8px}
+.dgroup h3{font-size:18px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+@media (min-width:820px){.dgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.dcard{background:rgba(248,246,234,.65);border:1.5px solid rgba(19,44,41,.2);border-radius:16px 12px 18px 14px/14px 18px 12px 16px;padding:12px 14px 12px;display:flex;flex-direction:column;gap:8px}
+.dcard.answered{border-color:rgba(19,44,41,.55)}
+.dcard h4{margin:0;font-family:var(--serif);font-size:17.5px;font-weight:600;display:flex;gap:8px;align-items:center}
+.dcard h4 svg{width:18px;height:18px;flex:none}
+.dcard p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{background:var(--paper-hi);border:1.5px dashed var(--graphite);border-radius:14px 17px 13px 16px/15px 13px 17px 14px;padding:6px 11px;font-size:14px;line-height:1.25;cursor:pointer;text-align:left;color:var(--ink);transition:background-color .35s,color .35s,border-color .35s}
+.chip:hover{border-style:solid;border-color:var(--ink-soft)}
+.chip[aria-pressed="true"]{background:var(--ink);border:1.5px solid var(--ink);color:var(--paper)}
+.note-field{display:block;width:100%;min-height:38px;resize:vertical;font:14px/1.35 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1.5px dotted var(--graphite);padding:6px 2px;border-radius:0}
+.note-field::placeholder{color:#8a8b82}
+.note-field:focus-visible{outline:2px dashed var(--ink);outline-offset:2px}
+.copybar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 4px;position:sticky;bottom:-34px;padding:10px 0 12px;background:linear-gradient(rgba(244,241,223,0),var(--paper) 30%)}
+.copybar.open{position:static;background:none}
+.btn{background:var(--paper-hi);border:1.6px solid var(--ink);border-radius:18px 14px 17px 15px/15px 18px 14px 17px;padding:8px 14px;cursor:pointer;font-weight:600;font-size:14.5px;color:var(--ink)}
+.btn.inked{background:var(--ink);color:var(--paper)}
+.btn:hover{background:#ece8d2}
+.btn.inked:hover{background:#21403c}
+.copyout{width:100%;min-height:150px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--paper-hi);color:var(--ink);border:1.5px solid var(--graphite);border-radius:8px;padding:8px}
+.count{font-size:13.5px;color:var(--ink-soft)}
+
+/* close */
+.helps{list-style:none;padding:0;margin:10px 0;display:grid;gap:12px;max-width:40em}
+.helps li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-family:var(--serif);font-size:18px;align-items:start}
+.helps svg{width:24px;height:24px;margin-top:2px}
+.close-art{display:flex;justify-content:center;align-items:center;gap:6px;margin:14px auto 6px;max-width:520px;padding:16px 10px;border-radius:50%;background:radial-gradient(closest-side,rgba(201,184,140,.32),rgba(201,184,140,0))}
+.close-art .animal-btn{width:min(46vw,210px)}
+.close-art .egg-art{width:min(24vw,110px);align-self:flex-end}
+
+/* nav and waterline */
+#water{position:fixed;left:0;right:0;bottom:0;height:var(--wl,10px);transition:height .9s cubic-bezier(.3,.7,.3,1);pointer-events:none;z-index:0}
+#water svg{position:absolute;left:0;top:-7px;width:100%;height:10px}
+#water .body{position:absolute;inset:2px 0 0 0;background:var(--water-mid);background-image:var(--ripples);opacity:.85}
+#nav{position:fixed;left:0;right:0;bottom:0;height:var(--nav-h);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 max(10px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(10px,env(safe-area-inset-left));z-index:3}
+#nav .btn{min-width:74px;background:rgba(248,246,234,.92)}
+#nav .btn.inked{background:var(--ink);color:var(--paper)}
+#nav .btn.inked[disabled]{background:rgba(19,44,41,.5)}
+#nav .btn[disabled]{opacity:.35;cursor:default}
+.dots{display:flex;gap:2px;align-items:center}
+.dotb{width:28px;height:36px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dotb span{width:10px;height:10px;border-radius:50%;border:1.6px solid var(--ink);background:rgba(248,246,234,.9);transition:background-color .3s,transform .3s}
+.dotb[aria-current="true"] span{background:var(--ink);transform:scale(1.25)}
+@media (max-width:420px){#nav{gap:4px}#nav .btn{min-width:60px;padding:8px 10px}.dotb{width:24px}.slide{padding:26px 18px 30px}}
+
+/* drawings: motion */
+.draw-line{stroke-dasharray:1;stroke-dashoffset:0}
+.play .draw-line{animation:drawline 2.2s ease-in-out both}
+@keyframes drawline{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.flood{transform-box:fill-box;transform-origin:50% 45%;transform:scale(1)}
+.play .flood{animation:flood 1.3s 2s ease-out both}
+@keyframes flood{from{transform:scale(0)}to{transform:scale(1)}}
+.inked-layer{opacity:1}
+.play .inked-layer{animation:inkin .3s 2s both}
+@keyframes inkin{from{opacity:0}to{opacity:1}}
+.redraw .draw-line{animation:redraw 3.6s ease-in-out infinite}
+@keyframes redraw{0%{stroke-dashoffset:1}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:.2}}
+.breathe{transform-box:fill-box;transform-origin:50% 50%;animation:breathe 4.2s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.curl{transform-box:fill-box;transform-origin:50% 50%;animation:curl 4.2s ease-in-out infinite}
+@keyframes curl{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg) scale(1.03)}}
+.puddle-water{transform-box:fill-box;transform-origin:50% 50%;animation:shrink 9s ease-in-out infinite}
+@keyframes shrink{0%{transform:scale(1)}80%{transform:scale(.62)}92%{transform:scale(.62);opacity:1}100%{transform:scale(1);opacity:1}}
+.damp{transform-box:fill-box;transform-origin:50% 50%;animation:damp 9s ease-in-out infinite}
+@keyframes damp{0%{transform:scale(1);opacity:.15}80%{transform:scale(.66);opacity:.9}92%{transform:scale(.66);opacity:.9}100%{transform:scale(1);opacity:.15}}
+.call-a,.call-b{opacity:0;transform-box:fill-box;transform-origin:0% 50%}
+.call-a{animation:calla 5s ease-out infinite}
+.call-b{transform-origin:100% 50%;animation:calla 5s 2.2s ease-out infinite}
+@keyframes calla{0%{opacity:0;transform:scale(.4)}8%{opacity:1}40%{opacity:0;transform:scale(1.15)}100%{opacity:0}}
+.lurk{animation:lurk 8s ease-in-out infinite}
+@keyframes lurk{0%{transform:translateX(-120px)}55%{transform:translateX(130px)}100%{transform:translateX(130px)}}
+.ripple-ring{transform-box:fill-box;transform-origin:50% 50%;opacity:0}
+.ring-go{animation:ring 1.3s ease-out both}
+@keyframes ring{0%{opacity:.9;transform:scale(.2)}100%{opacity:0;transform:scale(1.6)}}
+.scribble{animation:scribble 2.4s linear infinite}
+@keyframes scribble{0%{stroke-dashoffset:1}70%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.pencil-move{animation:pmove 2.4s linear infinite}
+@keyframes pmove{0%{transform:translate(0,0)}17%{transform:translate(12px,-6px)}34%{transform:translate(24px,4px)}51%{transform:translate(38px,-5px)}70%{transform:translate(52px,2px)}100%{transform:translate(0,0)}}
+.stone.now .rock .draw-line{animation:redraw 4s ease-in-out infinite}
+.fork{transform-box:fill-box;transform-origin:50% 100%;animation:hum 3s ease-in-out infinite}
+@keyframes hum{0%,100%{transform:rotate(0)}10%{transform:rotate(1.5deg)}20%{transform:rotate(-1.5deg)}30%{transform:rotate(0)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .ripple-ring{opacity:0}
+  .call-a{opacity:1}
+  .call-b{opacity:.85}
+}
+</style>
+</head>
+<body>
+<svg id="defs" aria-hidden="true" focusable="false" width="0" height="0">
+ <defs>
+  <filter id="wobble" x="-10%" y="-10%" width="120%" height="120%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="5" result="w"/>
+   <feDisplacementMap in="SourceGraphic" in2="w" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="graphite" x="-10%" y="-10%" width="120%" height="120%">
+   <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9" result="t"/>
+   <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.5" result="tooth"/>
+   <feComposite in="SourceGraphic" in2="tooth" operator="in" result="g"/>
+   <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="3" result="w"/>
+   <feDisplacementMap in="g" in2="w" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="hatch" width="4.2" height="4.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+   <line x1="1" y1="0" x2="1" y2="4.2" stroke="#98988d" stroke-width="0.75"/>
+  </pattern>
+  <pattern id="hatch-light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+   <line x1="1" y1="0" x2="1" y2="5" stroke="#b4b3a6" stroke-width="0.6"/>
+  </pattern>
+  <pattern id="hatch-dark" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+   <line x1="1" y1="0" x2="1" y2="3.4" stroke="#6f7169" stroke-width="0.8"/>
+  </pattern>
+ </defs>
+</svg>
+<div id="water" aria-hidden="true"><svg viewBox="0 0 1200 10" preserveAspectRatio="none"><path id="waterline-path" fill="none" stroke="#205e60" stroke-opacity=".55" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M0 6 L1200 6"/></svg><div class="body"></div></div>
+<main id="deck">
+ <div class="sheet" id="sheet">
+  <section class="slide" id="s1" aria-label="Cover"></section>
+  <section class="slide" id="s2" aria-label="The journey" hidden></section>
+  <section class="slide" id="s3" aria-label="Right now" hidden></section>
+  <section class="slide" id="s4" aria-label="What your notes changed" hidden></section>
+  <section class="slide" id="s5" aria-label="How far to go" hidden></section>
+  <section class="slide" id="s6" aria-label="Decisions ahead" hidden></section>
+  <section class="slide" id="s7" aria-label="What helps" hidden></section>
+ </div>
+</main>
+<nav id="nav" aria-label="Slides">
+ <button class="btn" id="back" type="button">Back</button>
+ <div class="dots" id="dots"></div>
+ <button class="btn inked" id="next" type="button">Next</button>
+</nav>
+<div class="vh" aria-live="polite" id="announce"></div>
+<noscript><p style="position:fixed;top:30px;left:30px;right:30px;font-size:18px">This page draws everything with JavaScript, which is turned off here.</p></noscript>
+<script>
+(function(){
+'use strict';
+/* ---------- data and small helpers ---------- */
+var C = window.WATERLINE_CONTENT || null;
+var S = window.WATERLINE_STATUS || null;
+var statusMissing = !S, statusReloadFailed = false;
+var SNAP = !!window.WATERLINE_SNAPSHOT; /* a single-file copy: its status is a snapshot and is not reloaded */
+var REDUCED = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+var INK = '#132c29', GRAPHITE = '#8f9086', FAINT = '#b9b8aa', PAPER = '#f4f1df', PAPERHI = '#f8f6ea', SKIN = '#fbf8f0',
+    CORAL = '#e2725b', FIN = '#efc3b2', CLAY = '#cdaf86', MARK = '#d1a780', BANK = '#c9b88c', BANKW = '#e0d7bc',
+    SAND = '#ded2a9', MUD = '#bbac83', MUDD = '#a69975', WATER = '#d6dfcc', WATERL = '#e3e6d4', WATERM = '#c5d5c2',
+    WATERD = '#b2cab7', JADE = '#68aa95', DEEP = '#205e60', SHADOW = '#1d5354', AMBER = '#f2b279';
+var uidN = 0;
+function uid(p) { uidN += 1; return (p || 'u') + uidN; }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function $(id) { return document.getElementById(id); }
+function arr(a) { return Array.isArray(a) ? a : []; }
+function num(n) { return typeof n === 'number' && isFinite(n) ? n : null; }
+function r1(n) { return Math.round(n * 10) / 10; }
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function smooth(u) { u = clamp(u, 0, 1); return u * u * (3 - 2 * u); }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function rng(seed) { var s = (seed >>> 0) || 7; return function () { s ^= s << 13; s >>>= 0; s ^= s >> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+function parseTime(s) { var t = s ? Date.parse(s) : NaN; return isFinite(t) ? t : null; }
+
+/* A closed (or open) smooth path through points, Catmull-Rom as cubic Beziers. */
+function smoothPath(pts, closed) {
+  var n = pts.length; if (n < 2) return '';
+  var d = 'M' + r1(pts[0][0]) + ' ' + r1(pts[0][1]);
+  var last = closed ? n : n - 1;
+  for (var i = 0; i < last; i++) {
+    var p0 = pts[(i - 1 + n) % n], p1 = pts[i], p2 = pts[(i + 1) % n], p3 = pts[(i + 2) % n];
+    if (!closed) { if (i === 0) p0 = p1; if (i + 2 >= n) p3 = p2; }
+    var c1x = p1[0] + (p2[0] - p0[0]) / 6, c1y = p1[1] + (p2[1] - p0[1]) / 6;
+    var c2x = p2[0] - (p3[0] - p1[0]) / 6, c2y = p2[1] - (p3[1] - p1[1]) / 6;
+    d += 'C' + r1(c1x) + ' ' + r1(c1y) + ' ' + r1(c2x) + ' ' + r1(c2y) + ' ' + r1(p2[0]) + ' ' + r1(p2[1]);
+  }
+  return closed ? d + 'Z' : d;
+}
+/* An uneven round blob: stones, puddles, marks. */
+function blob(cx, cy, rx, ry, seed, rough) {
+  var R = rng(seed), k = rough == null ? 0.07 : rough, a1 = R() * 6.28, a2 = R() * 6.28, a3 = R() * 6.28, pts = [];
+  for (var i = 0; i < 16; i++) {
+    var t = i / 16 * Math.PI * 2, w = 1 + k * Math.sin(2 * t + a1) + k * 0.7 * Math.sin(3 * t + a2) + k * 0.4 * Math.sin(5 * t + a3);
+    pts.push([cx + Math.cos(t) * rx * w, cy + Math.sin(t) * ry * w]);
+  }
+  return smoothPath(pts, true);
+}
+/* A hand line between two points with a little sag. */
+function handLine(x1, y1, x2, y2, seed, sag) {
+  var R = rng(seed), mx = (x1 + x2) / 2, my = (y1 + y2) / 2, dx = x2 - x1, dy = y2 - y1, l = Math.hypot(dx, dy) || 1;
+  var s = (sag == null ? 0.02 : sag) * l * (R() - 0.5) * 2;
+  return 'M' + r1(x1) + ' ' + r1(y1) + 'Q' + r1(mx - dy / l * s) + ' ' + r1(my + dx / l * s) + ' ' + r1(x2) + ' ' + r1(y2);
+}
+
+/* ---------- the Frillfin: one drawing with parameters ----------
+   p: tail, legs, jaw (0..1), size (scale), stage (0 hatchling, 1 buds, 2 four legs, 3), adult, clay, bend (C coil, turns of half a circle)
+   Drawn from above, nose up, nose at (0,0) before scaling. */
+function frillfinGeom(p) {
+  var jaw = p.jaw == null ? 0.4 : p.jaw, tail = p.tail == null ? 0.5 : p.tail, legs = p.legs == null ? 0.5 : p.legs;
+  var stage = p.stage || 0, adult = !!p.adult, clay = p.clay == null ? 0.4 : p.clay, sz = p.size || 1, bend = p.bend || 0;
+  var H = 24, B = adult ? 34 : 28, T = adult ? 16 + 14 * tail : 30 + 34 * tail;
+  var headR = (adult ? 9 : 10) + 5 * jaw, neckR = headR * (adult ? 0.72 : 0.6), trunkR = (adult ? 8.6 : 8.2) + 3 * clay;
+  var hipR = adult ? 6.4 : 5.2, finR = adult ? 1.6 + 1.6 * tail : 5 + 4.5 * tail;
+  var L = H + B + T, N = 64, ds = L / N;
+  function rad(d) {
+    if (d < H * 0.55) { var u = d / (H * 0.55); return headR * Math.sqrt(Math.max(0, 1 - (1 - u) * (1 - u))); }
+    if (d < H) return lerp(headR, neckR, smooth((d - H * 0.55) / (H * 0.45)));
+    if (d < H + B) { var v = (d - H) / B; return lerp(neckR, hipR, v) + (trunkR - (neckR + hipR) / 2) * Math.pow(Math.max(0, Math.sin(Math.PI * v)), 0.8); }
+    var w = clamp((d - H - B) / T, 0, 1);
+    return Math.max(0.25, hipR * Math.pow(1 - w, 1.3) + finR * Math.pow(Math.max(0, Math.sin(Math.PI * w)), 0.85) * Math.pow(1 - w, 0.25));
+  }
+  var sp = [], x = 0, y = 0, a = 0;
+  for (var i = 0; i <= N; i++) {
+    var d = i * ds, k = bend * Math.PI / L * (0.55 + 0.9 * d / L);
+    sp.push({ x: x, y: y, a: a, d: d, r: rad(d) });
+    a += k * ds; x += Math.sin(a) * ds; y += Math.cos(a) * ds;
+  }
+  function nrm(s) { return [Math.cos(s.a), -Math.sin(s.a)]; }
+  function dir(s) { return [Math.sin(s.a), Math.cos(s.a)]; }
+  function at(dd) { return sp[clamp(Math.round(dd / ds), 0, N)]; }
+  function off(s, side, k) { var n = nrm(s); return [s.x + n[0] * s.r * side * k, s.y + n[1] * s.r * side * k]; }
+  var left = [], right = [];
+  sp.forEach(function (s) { left.push(off(s, -1, 1)); right.push(off(s, 1, 1)); });
+  var outline = left.concat(right.slice().reverse().slice(1, -1));
+  var iTail = Math.round((H + B) / ds);
+  function band(from, to, k, extra, taper) {
+    var l = [], r = [];
+    for (var j = from; j <= to; j++) { var s = sp[j], n = nrm(s), rr = s.r * k * (taper ? Math.pow(Math.max(0, Math.sin(Math.PI * clamp((j - from) / Math.max(1, to - from), 0, 1))), 0.55) : 1) + (extra || 0); l.push([s.x - n[0] * rr, s.y - n[1] * rr]); r.push([s.x + n[0] * rr, s.y + n[1] * rr]); }
+    return l.concat(r.reverse());
+  }
+  var g = { sz: sz, adult: adult, stage: stage, sp: sp, L: L, H: H, B: B, T: T, iTail: iTail, N: N };
+  g.outline = outline;
+  g.tailBand = band(iTail - 1, N, 1, 1.4);
+  g.finBand = band(Math.round((H + B + T * 0.18) / ds), N - 1, 0.86, 0);
+  g.belly = band(Math.round((H + B * 0.1) / ds), Math.round((H + B * 0.92) / ds), 0.62, 0, true);
+  g.back = sp.slice(Math.round((H + B * 0.12) / ds), Math.round((H + B * 0.9) / ds)).map(function (s) { var n = nrm(s); return [s.x + n[0] * s.r * 0.18, s.y + n[1] * s.r * 0.18]; });
+  // eyes
+  var se = at(H * 0.4);
+  g.eyes = [-1, 1].map(function (side) { var q = off(se, side, adult ? 0.58 : 0.5); return { x: q[0], y: q[1], r: adult ? 2.2 : 2.5 }; });
+  // frills: three each side at the neck; the adult's are folded into a short ruff
+  var sn = at(H * (adult ? 0.92 : 0.84)), ang = adult ? [34, 58, 82] : [-12, 22, 54], len = adult ? [10, 11, 9] : [14, 15.5, 12.5];
+  g.frills = [];
+  [-1, 1].forEach(function (side) {
+    var n = nrm(sn), root = off(sn, side, 0.86), phi = Math.atan2(n[1] * side, n[0] * side);
+    for (var f = 0; f < 3; f++) {
+      var th = (side > 0 ? 1 : -1) * ang[f] * Math.PI / 180, al = phi + th, ln = len[f] * (1 + 0.25 * jaw * (adult ? 0 : 1));
+      var u = [Math.cos(al), Math.sin(al)], pp = [-u[1], u[0]], w = ln * (adult ? 0.3 : 0.24);
+      var tip = [root[0] + u[0] * ln, root[1] + u[1] * ln], m1 = [root[0] + u[0] * ln * 0.45, root[1] + u[1] * ln * 0.45];
+      g.frills.push({ root: root, tip: tip, a: [m1[0] + pp[0] * w, m1[1] + pp[1] * w], b: [m1[0] - pp[0] * w, m1[1] - pp[1] * w], side: side });
+    }
+  });
+  // legs
+  g.legs = [];
+  var legLen = adult ? 15 + 17 * legs : stage >= 3 ? 11 + 12 * legs : stage >= 2 ? 9 + 10 * legs : 4 + 4 * legs;
+  var lw = adult ? 4.2 : 3.6;
+  var pairs = adult || stage >= 2 ? [[H + B * 0.14, true], [H + B * 0.9, false]] : stage >= 1 ? [[H + B * 0.9, false]] : [];
+  pairs.forEach(function (pr) {
+    var s = at(pr[0]), n = nrm(s), dv = dir(s), front = pr[1];
+    [-1, 1].forEach(function (side) {
+      var o = [n[0] * side, n[1] * side], root = off(s, side, 0.55), bud = !adult && stage < 2;
+      var kn = bud ? 1 : 0.55, ft = bud ? 0 : 0.3;
+      var knee = [root[0] + o[0] * legLen * kn + dv[0] * (front ? -0.12 : 0.15) * legLen, root[1] + o[1] * legLen * kn + dv[1] * (front ? -0.12 : 0.15) * legLen];
+      var foot = [knee[0] + o[0] * legLen * ft + dv[0] * (front ? -0.34 : 0.4) * legLen, knee[1] + o[1] * legLen * ft + dv[1] * (front ? -0.34 : 0.4) * legLen];
+      var tw = [o[0] + dv[0] * (front ? -1.2 : 1.2), o[1] + dv[1] * (front ? -1.2 : 1.2)], tl = Math.hypot(tw[0], tw[1]);
+      tw = [tw[0] / tl, tw[1] / tl];
+      var toes = bud ? [] : [-0.55, 0, 0.55].map(function (t) {
+        var c = Math.cos(t), s2 = Math.sin(t), v = [tw[0] * c - tw[1] * s2, tw[0] * s2 + tw[1] * c], tlen = Math.max(2.2, legLen * 0.17);
+        return [foot, [foot[0] + v[0] * tlen, foot[1] + v[1] * tlen]];
+      });
+      g.legs.push({ pts: [root, knee, foot], toes: toes, w: bud ? lw * 0.9 : lw, bud: bud });
+    });
+  });
+  // spots
+  var R = rng(31 + (p.seed || 0));
+  g.spots = [];
+  for (var q = 0; q < 5; q++) { var ss = at(H * 0.5 + R() * (B + T * 0.3)); var qq = off(ss, R() > 0.5 ? 1 : -1, R() * 0.6); g.spots.push({ x: qq[0], y: qq[1], r: 1.1 + R() * 1.4 }); }
+  g.tip = [sp[N].x, sp[N].y];
+  // box
+  var xs = [], ys = [];
+  outline.forEach(function (pt) { xs.push(pt[0]); ys.push(pt[1]); });
+  g.frills.forEach(function (f) { xs.push(f.tip[0]); ys.push(f.tip[1]); });
+  g.legs.forEach(function (l) { l.pts.concat(l.toes.map(function (t) { return t[1]; })).forEach(function (pt) { xs.push(pt[0]); ys.push(pt[1]); }); });
+  g.box = { x0: Math.min.apply(null, xs) * sz, x1: Math.max.apply(null, xs) * sz, y0: Math.min.apply(null, ys) * sz, y1: Math.max.apply(null, ys) * sz };
+  return g;
+}
+function sc(g, pts) { return pts.map(function (q) { return [q[0] * g.sz, q[1] * g.sz]; }); }
+function polyD(pts) { return pts.map(function (q, i) { return (i ? 'L' : 'M') + r1(q[0]) + ' ' + r1(q[1]); }).join(''); }
+
+/* finish: 'ink' (set), 'sketch' (pencil lines that draw themselves), 'pencil' (hatched, soft), 'faint' (what is still to come).
+   o.softTail draws the tail in pencil on an inked body, as the molt page shows a soft part. o.ghost is a longer tail drawn dashed. */
+function frillfinSVG(p, o) {
+  o = o || {};
+  var g = frillfinGeom(p), fin = o.finish || 'ink', z = g.sz, out = '';
+  var body = smoothPath(sc(g, g.outline), true);
+  var lineAttr = fin === 'sketch' ? ' class="draw-line" pathLength="1"' : '';
+  var pc = fin === 'faint' ? FAINT : GRAPHITE, pw = fin === 'faint' ? 1 : 1.25;
+  var flt = fin === 'ink' ? ' filter="url(#wobble)"' : ' filter="url(#graphite)"';
+  if (o.ghost != null) {
+    var gq = frillfinGeom(Object.assign({}, p, { tail: o.ghost }));
+    out += '<path d="' + smoothPath(sc(gq, gq.outline), true) + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1" stroke-dasharray="4 3" opacity=".7"/>';
+  }
+  // legs, under the body
+  g.legs.forEach(function (l) {
+    var d = polyD(sc(g, l.pts)), w = l.w * z;
+    if (fin === 'ink') {
+      out += '<path d="' + d + '" fill="none" stroke="' + INK + '" stroke-width="' + r1(w + 2.6) + '" stroke-linecap="round" stroke-linejoin="round"/>';
+      l.toes.forEach(function (t) { var td = polyD(sc(g, t)); out += '<path d="' + td + '" stroke="' + INK + '" stroke-width="' + r1(Math.max(2.4, w * 0.62)) + '" stroke-linecap="round"/>'; });
+      out += '<path d="' + d + '" fill="none" stroke="#eee6d2" stroke-width="' + r1(w) + '" stroke-linecap="round" stroke-linejoin="round"/>';
+      l.toes.forEach(function (t) { var td = polyD(sc(g, t)); out += '<path d="' + td + '" stroke="#eee6d2" stroke-width="' + r1(Math.max(0.8, w * 0.62 - 1.8)) + '" stroke-linecap="round"/>'; });
+    } else {
+      out += '<g' + flt + '><path d="' + d + '" fill="none" stroke="' + pc + '" stroke-width="' + r1(w + 2.2) + '" stroke-linecap="round" stroke-linejoin="round"/>';
+      out += '<path d="' + d + '" fill="none" stroke="' + PAPERHI + '" stroke-width="' + r1(w) + '" stroke-linecap="round" stroke-linejoin="round"/>';
+      l.toes.forEach(function (t) { out += '<path d="' + polyD(sc(g, t)) + '" stroke="' + pc + '" stroke-width="1" stroke-linecap="round"/>'; });
+      out += '</g>';
+    }
+  });
+  // body
+  if (fin === 'ink') {
+    out += '<path d="' + body + '" fill="' + (p.skin || SKIN) + '"/>';
+    if (!g.adult) out += '<path d="' + smoothPath(sc(g, g.finBand), true) + '" fill="' + FIN + '" opacity=".55"/>';
+    out += '<path d="' + smoothPath(sc(g, g.belly), true) + '" fill="' + CLAY + '" opacity="' + r1(0.16 + 0.3 * (p.clay == null ? 0.4 : p.clay)) + '"/>';
+    g.spots.forEach(function (s) { out += '<circle cx="' + r1(s.x * z) + '" cy="' + r1(s.y * z) + '" r="' + r1(s.r * z) + '" fill="' + MARK + '" opacity=".35"/>'; });
+    out += '<path d="' + body + '" fill="none" stroke="' + INK + '" stroke-width="1.5" stroke-linejoin="round"' + flt + '/>';
+  } else if (fin === 'sketch') {
+    out += '<g' + flt + '><path d="' + body + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.3"' + lineAttr + '/></g>';
+  } else {
+    out += '<path d="' + body + '" fill="' + PAPERHI + '"/><path d="' + body + '" fill="url(#' + (fin === 'faint' ? 'hatch-light' : 'hatch') + ')"/>';
+    out += '<g' + flt + '><path d="' + body + '" fill="none" stroke="' + pc + '" stroke-width="' + pw + '"' + (fin === 'faint' ? ' stroke-dasharray="3 2.4"' : '') + '/></g>';
+  }
+  if (o.softTail && fin === 'ink') {
+    var tb = smoothPath(sc(g, g.tailBand), true);
+    out += '<path d="' + tb + '" fill="' + PAPERHI + '"/><path d="' + tb + '" fill="url(#hatch)"/>';
+    var tl = sc(g, g.outline.slice(g.iTail, 2 * g.N - g.iTail + 1));
+    out += '<g filter="url(#graphite)"><path d="' + smoothPath(tl, false) + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.4"/></g>';
+  }
+  // frills
+  g.frills.forEach(function (f) {
+    var P = sc(g, [f.root, f.a, f.tip, f.b]);
+    var d = 'M' + r1(P[0][0]) + ' ' + r1(P[0][1]) + 'Q' + r1(P[1][0]) + ' ' + r1(P[1][1]) + ' ' + r1(P[2][0]) + ' ' + r1(P[2][1]) + 'Q' + r1(P[3][0]) + ' ' + r1(P[3][1]) + ' ' + r1(P[0][0]) + ' ' + r1(P[0][1]) + 'Z';
+    var mid = 'M' + r1(P[0][0]) + ' ' + r1(P[0][1]) + 'L' + r1(lerp(P[0][0], P[2][0], 0.8)) + ' ' + r1(lerp(P[0][1], P[2][1], 0.8));
+    if (fin === 'ink') out += '<path d="' + d + '" fill="' + (p.frill || CORAL) + '" stroke="' + INK + '" stroke-width="1" stroke-linejoin="round"/><path d="' + mid + '" stroke="#b9533f" stroke-width=".7" opacity=".8"/>';
+    else if (fin === 'sketch') out += '<g' + flt + '><path d="' + d + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.1"' + lineAttr + '/></g>';
+    else out += '<path d="' + d + '" fill="' + PAPERHI + '"/><path d="' + d + '" fill="url(#hatch-light)"/><g' + flt + '><path d="' + d + '" fill="none" stroke="' + pc + '" stroke-width="1"/></g>';
+  });
+  // eyes are always ink, except in faint pencil
+  g.eyes.forEach(function (e) {
+    var ex = r1(e.x * z), ey = r1(e.y * z), er = r1(e.r * z);
+    if (fin === 'faint') out += '<circle cx="' + ex + '" cy="' + ey + '" r="' + er + '" fill="none" stroke="' + FAINT + '" stroke-width="1"/>';
+    else out += '<circle cx="' + ex + '" cy="' + ey + '" r="' + er + '" fill="' + INK + '"/><circle cx="' + r1(e.x * z - e.r * z * 0.3) + '" cy="' + r1(e.y * z - e.r * z * 0.35) + '" r="' + r1(e.r * z * 0.28) + '" fill="#fff" opacity=".85"/>';
+  });
+  return out;
+}
+/* Where a drawing of p sits: its box and the point the body turns about. */
+function frillfinBox(p, pad) { var g = frillfinGeom(p), b = g.box, k = pad == null ? 4 : pad; return { x: b.x0 - k, y: b.y0 - k, w: b.x1 - b.x0 + 2 * k, h: b.y1 - b.y0 + 2 * k, cx: 0, cy: (g.H + g.B * 0.5) * g.sz, tip: [g.tip[0] * g.sz, g.tip[1] * g.sz] }; }
+
+/* ---------- shapes in the plate's hand ---------- */
+function circ(cx, cy, r) { return 'M' + r1(cx - r) + ' ' + r1(cy) + 'a' + r1(r) + ' ' + r1(r) + ' 0 1 0 ' + r1(2 * r) + ' 0a' + r1(r) + ' ' + r1(r) + ' 0 1 0 ' + r1(-2 * r) + ' 0Z'; }
+function rr(x, y, w, h, r) { return 'M' + (x + r) + ' ' + y + 'H' + (x + w - r) + 'Q' + (x + w) + ' ' + y + ' ' + (x + w) + ' ' + (y + r) + 'V' + (y + h - r) + 'Q' + (x + w) + ' ' + (y + h) + ' ' + (x + w - r) + ' ' + (y + h) + 'H' + (x + r) + 'Q' + x + ' ' + (y + h) + ' ' + x + ' ' + (y + h - r) + 'V' + (y + r) + 'Q' + x + ' ' + y + ' ' + (x + r) + ' ' + y + 'Z'; }
+/* one path in a finish; fill is used by ink (a colour) and pencil (hatched) */
+function sh(d, fin, fill, extra) {
+  extra = extra || '';
+  if (fin === 'ink') return '<path d="' + d + '" fill="' + (fill || 'none') + '" stroke="' + INK + '" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#wobble)"' + extra + '/>';
+  if (fin === 'sketch') return '<path d="' + d + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.3" stroke-linecap="round" class="draw-line" pathLength="1" filter="url(#graphite)"' + extra + '/>';
+  if (fin === 'faint') return '<path d="' + d + '" fill="none" stroke="' + FAINT + '" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 2.4"' + extra + '/>';
+  return (fill ? '<path d="' + d + '" fill="url(#hatch-light)"/>' : '') + '<path d="' + d + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.3" stroke-linecap="round" filter="url(#graphite)"' + extra + '/>';
+}
+/* an animal placed: centre (x,y), turned deg, scaled so that its body is about len long */
+function critterAt(p, o, x, y, deg) {
+  var b = frillfinBox(p, 0);
+  return '<g transform="translate(' + r1(x) + ' ' + r1(y) + ') rotate(' + r1(deg || 0) + ') translate(0 ' + r1(-b.cy) + ')">' + frillfinSVG(p, o) + '</g>';
+}
+
+/* ---------- the eight icons, in a 60 by 60 box ---------- */
+var ICONS = {
+  spark: function (f) {
+    var s = sh(rr(19, 8, 22, 44, 5), f, f === 'ink' ? PAPERHI : null) + sh(rr(22, 13, 16, 32, 2), f, f === 'ink' ? WATERL : null);
+    var rays = '';
+    for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4, l = i % 2 ? 4.5 : 7.5; rays += 'M' + r1(30 + Math.cos(a) * 3.6) + ' ' + r1(29 + Math.sin(a) * 3.6) + 'L' + r1(30 + Math.cos(a) * (3.6 + l)) + ' ' + r1(29 + Math.sin(a) * (3.6 + l)); }
+    return s + sh(rays, f) + sh(circ(30, 29, 2.6), f, f === 'ink' ? AMBER : null);
+  },
+  hatchling: function (f) { return critterAt({ stage: 0, tail: 0.5, jaw: 0.3, size: 0.44, clay: 0.3 }, { finish: f }, 30, 30, -18); },
+  page: function (f) {
+    return sh(rr(13, 5, 34, 50, 1.5), f, f === 'ink' ? PAPER : null) + (f === 'faint' ? '' : '<path d="' + rr(16.5, 8.5, 27, 43, 0.5) + '" fill="none" stroke="' + (f === 'ink' ? INK : GRAPHITE) + '" stroke-width=".5" opacity=".6"/>') +
+      critterAt({ stage: 2, tail: 0.45, jaw: 0.4, legs: 0.4, size: 0.3 }, { finish: f, softTail: f === 'ink' }, 30, 30, 0);
+  },
+  adult: function (f) { return critterAt({ adult: true, tail: 0.4, legs: 0.55, jaw: 0.4, size: 0.42 }, { finish: f }, 30, 31, 24); },
+  chorus: function (f) {
+    var arcs = '';
+    [7, 12.5, 18].forEach(function (r) { arcs += 'M' + r1(31 + r * 0.6) + ' ' + r1(30 - r * 0.8) + 'A' + r + ' ' + r + ' 0 0 1 ' + r1(31 + r * 0.6) + ' ' + r1(30 + r * 0.8); });
+    return critterAt({ adult: true, tail: 0.3, legs: 0.4, size: 0.27 }, { finish: f }, 17, 30, 90) + sh(arcs, f);
+  },
+  egg: function (f) {
+    return (f === 'ink' ? '<path d="' + circ(30, 30, 19) + '" fill="' + INK + '" opacity=".05"/>' : '') + sh(circ(30, 30, 19), f) +
+      critterAt({ stage: 0, tail: 0.5, jaw: 0.3, size: 0.31, bend: 1.35 }, { finish: f }, 31, 31, 30);
+  },
+  lurker: function (f) {
+    var water = blob(30, 32, 26, 18, 4, 0.06);
+    var fish = 'M10 34Q22 24 36 30Q42 32 46 29L52 25L50 33L53 40L46 36Q40 34 36 36Q22 42 10 34Z';
+    var out = f === 'ink' ? '<path d="' + water + '" fill="' + WATERM + '"/>' : '';
+    out += f === 'ink' ? '<path d="' + fish + '" fill="' + SHADOW + '" opacity=".42"/>' : f === 'faint' ? sh(fish, 'faint') : '<path d="' + fish + '" fill="url(#hatch-dark)" opacity=".7"/>' + sh(fish, 'sketch' === f ? 'sketch' : 'pencil');
+    return out + sh(water, f) + sh('M14 18q4-2.5 8 0M38 46q4-2.5 8 0', f);
+  },
+  tuning: function (f) {
+    var fork = 'M24 8V28Q24 37 30 37Q36 37 36 28V8M30 37V53';
+    var hum = 'M18 12q-3 4 0 8M42 12q3 4 0 8';
+    if (f === 'ink') return '<g class="fork"><path d="' + fork + '" fill="none" stroke="' + INK + '" stroke-width="3.2" stroke-linecap="round" filter="url(#wobble)"/></g>' + '<path d="' + hum + '" fill="none" stroke="' + CORAL + '" stroke-width="1.4" stroke-linecap="round"/>';
+    return sh(fork, f) + sh(hum, f);
+  },
+  finish: function (f) {
+    return sh('M6 53Q30 45 54 53', f) + sh('M23 52V10', f) + sh('M23 11L43 17L23 23Z', f, f === 'ink' ? CORAL : null) + sh('M11 51q1-7 -2-11M15 49q0-6 3-9M45 50q-1-6 2-9', f);
+  }
+};
+function iconSVG(name, fin) { var fn = ICONS[name] || ICONS.spark; return fn(fin); }
+
+/* ---------- marks: ink when set, half when in part, pencil when still to do ---------- */
+function markSVG(state, seed) {
+  var b = blob(15, 15, 10.5, 10, seed || 3, 0.06), id = uid('mk');
+  if (state === 'built' || state === 'done') return '<svg viewBox="0 0 30 30" aria-hidden="true"><path d="' + b + '" fill="' + INK + '" filter="url(#wobble)"/><path d="M10 15.5l3.6 3.6L20.5 11" fill="none" stroke="' + PAPER + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  if (state === 'part' || state === 'running' || state === 'now') return '<svg viewBox="0 0 30 30" aria-hidden="true"><defs><clipPath id="' + id + '"><rect x="0" y="0" width="15" height="30"/></clipPath></defs><path d="' + b + '" fill="url(#hatch)"/><path d="' + b + '" fill="' + INK + '" clip-path="url(#' + id + ')"/><path d="' + b + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.4" filter="url(#graphite)"/></svg>';
+  return '<svg viewBox="0 0 30 30" aria-hidden="true"><path d="' + b + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.4" stroke-dasharray="3.2 2.6" filter="url(#graphite)"/></svg>';
+}
+function stageMark(state, i) {
+  var b = blob(13, 13, 8.5, 8.2, 20 + i, 0.07);
+  if (state === 'done') return '<svg class="mk" viewBox="0 0 26 26" aria-hidden="true"><path d="' + b + '" fill="' + INK + '" filter="url(#wobble)"/><path d="M9 13.3l2.8 2.8L17.2 10" fill="none" stroke="' + PAPER + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  if (state === 'running') return '<svg class="mk redraw" viewBox="0 0 26 26" aria-hidden="true"><path d="' + b + '" fill="url(#hatch)"/><path d="' + b + '" fill="none" stroke="' + INK + '" stroke-width="1.5" class="draw-line" pathLength="1"/></svg>';
+  return '<svg class="mk" viewBox="0 0 26 26" aria-hidden="true"><path d="' + b + '" fill="none" stroke="' + FAINT + '" stroke-width="1.3" stroke-dasharray="2.6 2.2"/></svg>';
+}
+
+/* ---------- a stepping stone ---------- */
+function stoneSVG(state, icon, seed) {
+  var rock = blob(50, 50, 41, 25, seed, 0.08), out = '<svg class="rock" viewBox="0 0 100 82" aria-hidden="true">';
+  out += '<path d="M8 66q10 6 22 2M70 70q10 4 22-2" fill="none" stroke="' + JADE + '" stroke-opacity=".5" stroke-width="1.2" stroke-linecap="round"/>';
+  if (state === 'done') {
+    out += '<path d="' + blob(51, 55, 41, 24, seed + 1, 0.08) + '" fill="' + MUD + '" opacity=".55"/><path d="' + rock + '" fill="' + SAND + '" stroke="' + INK + '" stroke-width="1.5" filter="url(#wobble)"/>';
+    out += '<g transform="translate(22 13) scale(.93)">' + iconSVG(icon, 'ink') + '</g>';
+  } else if (state === 'now') {
+    out += '<path d="' + rock + '" fill="' + BANKW + '" opacity=".75"/><path d="' + rock + '" fill="url(#hatch-light)"/><path d="' + rock + '" fill="none" stroke="' + INK + '" stroke-width="1.4" class="draw-line" pathLength="1" filter="url(#graphite)"/>';
+    out += '<g transform="translate(22 13) scale(.93)">' + iconSVG(icon, 'pencil') + '</g>';
+  } else {
+    out += '<path d="' + rock + '" fill="none" stroke="' + FAINT + '" stroke-width="1.3" stroke-dasharray="4 3"/>';
+    out += '<g transform="translate(22 13) scale(.93)" opacity=".9">' + iconSVG(icon, 'faint') + '</g>';
+  }
+  return out + '</svg>';
+}
+
+/* ---------- the animal as something to choose ---------- */
+var CRITTERS = new WeakMap();
+function critterButton(p, label, cls, vbPad, deg, finishMode) {
+  var b = frillfinBox(p, vbPad == null ? 8 : vbPad), id = uid('fl');
+  var ra = (deg || 0) * Math.PI / 180, ca = Math.cos(ra), sa = Math.sin(ra), xs = [], ys = [];
+  [[b.x, b.y], [b.x + b.w, b.y], [b.x, b.y + b.h], [b.x + b.w, b.y + b.h]].forEach(function (q) { var dx = q[0], dy = q[1] - b.cy; xs.push(dx * ca - dy * sa); ys.push(b.cy + dx * sa + dy * ca); });
+  var vx = Math.min.apply(null, xs), vy = Math.min.apply(null, ys), w = Math.max.apply(null, xs) - vx, h = Math.max.apply(null, ys) - vy;
+  var inner;
+  if (finishMode === 'play') {
+    inner = '<defs><mask id="' + id + '" maskUnits="userSpaceOnUse" x="' + r1(b.x - 50) + '" y="' + r1(b.y - 50) + '" width="' + r1(b.w + 100) + '" height="' + r1(b.h + 100) + '"><circle class="flood" cx="0" cy="' + r1(b.cy) + '" r="' + r1(Math.max(b.w, b.h) * 0.75) + '" fill="#fff"/></mask></defs>' +
+      '<g class="critter-sketch">' + frillfinSVG(p, { finish: 'sketch' }) + '</g><g mask="url(#' + id + ')">' + frillfinSVG(p, { finish: 'ink' }) + '</g>';
+  } else inner = frillfinSVG(p, { finish: 'ink' });
+  var svg = '<svg viewBox="' + r1(vx) + ' ' + r1(vy) + ' ' + r1(w) + ' ' + r1(h) + '"' + (finishMode === 'play' ? ' data-play' : '') + ' aria-hidden="true">' +
+    '<ellipse class="ripple-ring" cx="0" cy="' + r1(b.cy) + '" rx="' + r1(b.w * 0.42) + '" ry="' + r1(b.w * 0.2) + '" fill="none" stroke="' + DEEP + '" stroke-opacity=".5" stroke-width="1.3"/>' +
+    '<g class="critter" transform="rotate(' + (deg || 0) + ' 0 ' + r1(b.cy) + ')">' + inner + '</g></svg>';
+  var lb = label || 'The Frillfin. Choose it and it darts.';
+  if (REDUCED) return '<span class="animal-btn ' + (cls || '') + '" role="img" aria-label="' + esc(lb.replace(/\s*Choose it and it \w+\.\s*$/, '')) + '">' + svg + '</span>';
+  return '<button type="button" class="animal-btn ' + (cls || '') + '" data-critter="' + esc(JSON.stringify(p)) + '" data-deg="' + (deg || 0) + '" aria-label="' + esc(lb) + '">' + svg + '</button>';
+}
+function dart(btn) {
+  if (!btn || REDUCED) return;
+  var g = btn.querySelector('.critter'), ring = btn.querySelector('.ripple-ring');
+  if (!g || CRITTERS.get(btn)) return;
+  var p; try { p = JSON.parse(btn.getAttribute('data-critter')); } catch (e) { return; }
+  var deg = +btn.getAttribute('data-deg') || 0, b = frillfinBox(p, 0), D = b.h * 0.38, t0 = performance.now(), keep = g.getAttribute('transform');
+  CRITTERS.set(btn, true);
+  if (ring) { ring.classList.remove('ring-go'); void ring.getBoundingClientRect(); ring.classList.add('ring-go'); }
+  function step(now) {
+    var t = (now - t0) / 1000, bend = 0, dy = 0;
+    if (t < 0.28) bend = 0.55 * smooth(t / 0.28);
+    else if (t < 0.5) { var u = (t - 0.28) / 0.22; bend = 0.55 * (1 - smooth(u * 1.6)) - 0.12 * Math.sin(Math.PI * u); dy = D * (1 - Math.pow(1 - u, 3)); }
+    else if (t < 1.5) dy = D * (1 - smooth((t - 0.5) / 1.0));
+    var q = Object.assign({}, p, { bend: (p.bend || 0) + bend });
+    g.innerHTML = frillfinSVG(q, { finish: 'ink' });
+    g.setAttribute('transform', 'rotate(' + deg + ' 0 ' + r1(b.cy) + ') translate(0 ' + r1(-dy) + ')');
+    if (t < 1.5) requestAnimationFrame(step);
+    else { g.setAttribute('transform', keep); CRITTERS.delete(btn); }
+  }
+  requestAnimationFrame(step);
+}
+document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('.animal-btn'); if (b) dart(b); });
+
+/* ---------- animations run by the page: only on the slide in view, about 30 a second ---------- */
+var anims = [], rafOn = false, lastT = 0;
+function inView(el) { var s = el.closest('.slide'); return !!s && !s.hidden && !document.hidden; }
+function frame(ts) {
+  anims = anims.filter(function (a) { return a.el.isConnected; });
+  var live = anims.filter(function (a) { return inView(a.el); });
+  if (!live.length) { rafOn = false; return; }
+  requestAnimationFrame(frame);
+  if (ts - lastT < 32) return; lastT = ts;
+  live.forEach(function (a) { a.tick(ts / 1000); });
+}
+function kick() { if (!REDUCED && !rafOn && anims.length) { rafOn = true; requestAnimationFrame(frame); } }
+function addAnim(el, tick) { if (REDUCED) return; anims.push({ el: el, tick: tick }); kick(); }
+/* restarts the one-off drawings (a pencil line, then the ink) inside root */
+function replay(root) {
+  if (REDUCED || !root) return;
+  root.querySelectorAll('[data-play]').forEach(function (el) { el.classList.remove('play'); void el.getBoundingClientRect(); el.classList.add('play'); });
+}
+
+/* ---------- the illustrations, one idea each ---------- */
+function drawInk(vb, sketch, ink, cx, cy, r, label) {
+  var id = uid('fm'), p = vb.split(' ').map(Number);
+  return '<svg viewBox="' + vb + '" class="drawing" data-play role="img" aria-label="' + esc(label) + '"><defs><mask id="' + id + '" maskUnits="userSpaceOnUse" x="' + (p[0] - 20) + '" y="' + (p[1] - 20) + '" width="' + (p[2] + 40) + '" height="' + (p[3] + 40) + '"><circle class="flood" cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#fff"/></mask></defs><g>' + sketch + '</g><g mask="url(#' + id + ')">' + ink + '</g></svg>';
+}
+function sparkArt() {
+  function lay(f) {
+    var s = sh(rr(72, 8, 56, 112, 10), f, f === 'ink' ? PAPERHI : null) + sh(rr(78, 18, 44, 90, 4), f, f === 'ink' ? WATERL : null), rays = '';
+    for (var i = 0; i < 8; i++) { var a = i * Math.PI / 4 + 0.2, l = i % 2 ? 8 : 15; rays += 'M' + r1(100 + Math.cos(a) * 6) + ' ' + r1(50 + Math.sin(a) * 6) + 'L' + r1(100 + Math.cos(a) * (6 + l)) + ' ' + r1(50 + Math.sin(a) * (6 + l)); }
+    s += sh(rays, f) + sh(circ(100, 50, 4.5), f, f === 'ink' ? AMBER : null);
+    for (var k = 0; k < 5; k++) s += sh('M' + (83 + k * 8) + ' 92l2.2 2.6l3.6-5', f);
+    return s;
+  }
+  return drawInk('0 0 200 128', lay('sketch'), lay('ink'), 100, 64, 80, 'A phone drawn in pencil, then inked: five proofs that ran on it.');
+}
+function adultArt() {
+  function lay(f) {
+    var s = sh('M4 74Q40 66 80 72T150 70T216 73', f) + sh('M30 72q20-14 44-6M120 70q24-16 52-6', f);
+    s += sh(circ(156, 34, 13), f, f === 'ink' ? '#efe9d6' : null) + sh(circ(182, 22, 4.8), f, f === 'ink' ? CORAL : null);
+    s += critterAt({ adult: true, tail: 0.45, legs: 0.6, jaw: 0.4, size: 0.66 }, { finish: f }, 78, 104, 38);
+    return s;
+  }
+  return drawInk('0 0 220 150', lay('sketch'), lay('ink'), 80, 100, 160, 'The adult drawn in pencil and then inked, below a horizon with two moons.');
+}
+function dartArt() {
+  var id = uid('dd');
+  return '<svg viewBox="0 0 240 150" class="drawing" data-anim="dart" id="' + id + '" role="img" aria-label="The coil and the dart: an arc with a circle at its end, the animal darting to it, a ring on the water.">' +
+    '<path d="' + blob(120, 76, 114, 68, 12, 0.05) + '" fill="' + WATERL + '"/><path d="' + blob(120, 76, 114, 68, 12, 0.05) + '" fill="none" stroke="' + JADE + '" stroke-opacity=".5" stroke-width="1.3"/>' +
+    '<path d="' + blob(40, 40, 16, 11, 3, 0.1) + '" fill="' + WATERM + '" opacity=".8"/><path d="' + blob(200, 116, 18, 10, 5, 0.1) + '" fill="' + WATERM + '" opacity=".8"/>' +
+    '<path class="arc" fill="none" stroke="' + INK + '" stroke-opacity=".55" stroke-width="2.2" stroke-dasharray="0.6 5.4" stroke-linecap="round"/>' +
+    '<path class="target" d="' + circ(186, 42, 8) + '" fill="none" stroke="' + INK + '" stroke-opacity=".5" stroke-width="1.3"/>' +
+    '<ellipse class="ripple-ring" cx="186" cy="42" rx="16" ry="9" fill="none" stroke="' + DEEP + '" stroke-opacity=".6" stroke-width="1.3"/>' +
+    '<g class="who"></g></svg>';
+}
+function mountDart(svg) {
+  var who = svg.querySelector('.who'), arc = svg.querySelector('.arc'), ring = svg.querySelector('.ripple-ring');
+  var A = [62, 112], T = [186, 42], Cq = [110, 40], p = { stage: 0, tail: 0.55, jaw: 0.3, size: 0.52, clay: 0.3 }, cy = frillfinBox(p, 0).cy;
+  function bez(t) { var a = (1 - t) * (1 - t), b = 2 * (1 - t) * t, c = t * t; return [a * A[0] + b * Cq[0] + c * T[0], a * A[1] + b * Cq[1] + c * T[1]]; }
+  function tan(t) { return [2 * (1 - t) * (Cq[0] - A[0]) + 2 * t * (T[0] - Cq[0]), 2 * (1 - t) * (Cq[1] - A[1]) + 2 * t * (T[1] - Cq[1])]; }
+  function arcTo(f) { var pts = []; for (var i = 0; i <= 24; i++) pts.push(bez(0.12 + (f * 0.88) * i / 24)); return polyD(pts); }
+  function put(pos, ang, bend, op) {
+    who.innerHTML = '<g opacity="' + op + '" transform="translate(' + r1(pos[0]) + ' ' + r1(pos[1]) + ') rotate(' + r1(ang) + ') translate(0 ' + r1(-cy) + ')">' + frillfinSVG(Object.assign({}, p, { bend: bend }), { finish: 'ink' }) + '</g>';
+  }
+  var t0 = tan(0), ang0 = Math.atan2(t0[0], -t0[1]) * 180 / Math.PI, tt = tan(1), ang1 = Math.atan2(tt[0], -tt[1]) * 180 / Math.PI;
+  put(A, ang0, 0, 1); arc.setAttribute('d', arcTo(1)); arc.setAttribute('opacity', '1');
+  var start = null, rung = false;
+  addAnim(svg, function (now) {
+    if (start == null) start = now;
+    var t = (now - start) % 5.2;
+    if (t < 0.5) { put(A, ang0, 0, 1); arc.setAttribute('d', arcTo(0.01)); rung = false; }
+    else if (t < 1.8) { var u = smooth((t - 0.5) / 1.3); put(A, ang0, 0.6 * u, 1); arc.setAttribute('d', arcTo(u)); arc.setAttribute('opacity', '1'); }
+    else if (t < 2.15) { var v = 1 - Math.pow(1 - (t - 1.8) / 0.35, 2.4), pv = tan(v); put(bez(v), Math.atan2(pv[0], -pv[1]) * 180 / Math.PI, 0.6 * (1 - v) - 0.15 * Math.sin(Math.PI * v), 1); arc.setAttribute('opacity', r1(1 - v)); }
+    else if (t < 3.9) { put(T, ang1, 0, 1); arc.setAttribute('opacity', '0'); if (!rung) { rung = true; ring.classList.remove('ring-go'); void ring.getBoundingClientRect(); ring.classList.add('ring-go'); } }
+    else if (t < 4.4) put(T, ang1, 0, r1(1 - (t - 3.9) / 0.5));
+    else put(A, ang0, 0, r1(Math.min(1, (t - 4.4) / 0.6)));
+  });
+}
+function pullArt() {
+  return '<svg viewBox="0 0 170 214" class="drawing" data-anim="pull" role="img" aria-label="The molt page: a handle pulls the soft tail longer, and the clay settles.">' +
+    '<rect x="16" y="9" width="146" height="200" rx="2" fill="' + SAND + '" opacity=".6"/><rect x="11" y="5" width="146" height="200" rx="2" fill="' + PAPER + '" stroke="' + INK + '" stroke-opacity=".18"/>' +
+    '<rect x="18" y="12" width="132" height="186" fill="none" stroke="' + INK + '" stroke-opacity=".2" stroke-width=".8"/>' +
+    '<g class="who"></g><g class="handle"><path class="tether" stroke="' + GRAPHITE + '" stroke-width="1" stroke-dasharray="2 2.5" fill="none"/><path class="ringp" fill="' + PAPERHI + '" fill-opacity=".4" stroke="' + GRAPHITE + '" stroke-width="1.5" filter="url(#graphite)"/></g></svg>';
+}
+function mountPull(svg) {
+  var who = svg.querySelector('.who'), ringp = svg.querySelector('.ringp'), tether = svg.querySelector('.tether');
+  var base = { stage: 1, legs: 0.35, jaw: 0.45, size: 1.25, clay: 0.45 };
+  function put(tail, lead) {
+    var p = Object.assign({}, base, { tail: tail }), g = frillfinGeom(p), tip = [g.tip[0] * g.sz + 84, g.tip[1] * g.sz + 22];
+    who.innerHTML = '<g transform="translate(84 22)">' + frillfinSVG(p, { finish: 'ink', softTail: true, ghost: 0.95 }) + '</g>';
+    var hy = tip[1] + 7 + (lead || 0);
+    ringp.setAttribute('d', circ(tip[0], hy, 6.5));
+    tether.setAttribute('d', 'M' + r1(tip[0]) + ' ' + r1(tip[1]) + 'L' + r1(tip[0]) + ' ' + r1(hy - 6.5));
+  }
+  put(0.82, 0);
+  var start = null;
+  addAnim(svg, function (now) {
+    if (start == null) start = now;
+    var t = (now - start) % 6;
+    if (t < 0.8) put(0.3, 0);
+    else if (t < 2.3) { var u = smooth((t - 0.8) / 1.5); put(0.3 + 0.64 * u, 3 * Math.sin(Math.PI * u)); }
+    else if (t < 3.4) { var k = t - 2.3; put(0.82 + 0.12 * Math.exp(-4 * k) * Math.cos(9 * k), 0); }
+    else if (t < 5.2) put(0.82, 0);
+    else put(0.82 - 0.52 * smooth((t - 5.2) / 0.8), 0);
+  });
+}
+function callsArt() {
+  var mate = { adult: true, tail: 0.35, legs: 0.6, jaw: 0.55, size: 0.58, skin: '#e7e3d3', frill: '#b2566a' };
+  function arcs(x, y, dirn) { var s = ''; [8, 15, 22].forEach(function (r, i) { var x0 = x + dirn * r * 0.55; s += '<path d="M' + r1(x0) + ' ' + r1(y - r * 0.85) + 'A' + r + ' ' + r + ' 0 0 ' + (dirn > 0 ? 1 : 0) + ' ' + r1(x0) + ' ' + r1(y + r * 0.85) + '" fill="none" stroke="' + (dirn > 0 ? INK : '#7d3a49') + '" stroke-width="1.5" stroke-linecap="round" opacity="' + (1 - i * 0.25) + '"/>'; }); return s; }
+  return '<svg viewBox="0 0 240 140" class="drawing" role="img" aria-label="Two calls answering: one adult calls, and a mate of another colour answers.">' +
+    '<path d="M0 112Q60 104 120 110T240 108V140H0Z" fill="' + WATER + '"/><path d="M0 112Q60 104 120 110T240 108" fill="none" stroke="' + JADE + '" stroke-opacity=".6" stroke-width="1.3"/>' +
+    '<path d="M6 124q8-3 16 0M150 128q8-3 16 0M90 120q6-2 12 0" fill="none" stroke="' + DEEP + '" stroke-opacity=".35" stroke-linecap="round"/>' +
+    critterAt({ adult: true, tail: 0.45, legs: 0.6, jaw: 0.4, size: 0.58 }, { finish: 'ink' }, 46, 72, 90) +
+    critterAt(mate, { finish: 'ink' }, 196, 72, -90) +
+    '<g class="call-a">' + arcs(86, 64, 1) + '</g><g class="call-b">' + arcs(156, 64, -1) + '</g></svg>';
+}
+function crackNet(cx, cy, rx, ry, seed) {
+  var R = rng(seed), pts = [], cols = 11, rows = 8, s = '';
+  for (var j = 0; j <= rows; j++) { pts.push([]); for (var i = 0; i <= cols; i++) pts[j].push([cx - rx + 2 * rx * i / cols + (R() - 0.5) * 14, cy - ry + 2 * ry * j / rows + (R() - 0.5) * 10]); }
+  for (j = 0; j <= rows; j++) for (i = 0; i <= cols; i++) {
+    var a = pts[j][i];
+    if (i < cols) s += 'M' + r1(a[0]) + ' ' + r1(a[1]) + 'L' + r1(pts[j][i + 1][0]) + ' ' + r1(pts[j][i + 1][1]);
+    if (j < rows && R() > 0.12) s += 'M' + r1(a[0]) + ' ' + r1(a[1]) + 'L' + r1(pts[j + 1][i][0]) + ' ' + r1(pts[j + 1][i][1]);
+  }
+  return s;
+}
+function puddleArt() {
+  var id = uid('pc'), field = blob(120, 80, 114, 74, 8, 0.05);
+  return '<svg viewBox="0 0 240 160" class="drawing" role="img" aria-label="The puddle shrinks inside its ring of cracked mud.">' +
+    '<defs><clipPath id="' + id + '"><path d="' + field + '"/></clipPath></defs>' +
+    '<path d="' + field + '" fill="' + MUD + '"/><g clip-path="url(#' + id + ')"><path d="' + crackNet(120, 80, 120, 80, 17) + '" fill="none" stroke="' + MUDD + '" stroke-width="1.2" stroke-linejoin="round"/></g>' +
+    '<path d="' + field + '" fill="none" stroke="' + INK + '" stroke-opacity=".25" stroke-width="1"/>' +
+    '<path class="damp" d="' + blob(120, 80, 70, 47, 2, 0.03) + '" fill="#8f8462"/>' +
+    '<g class="puddle-water"><path d="' + blob(120, 80, 64, 42, 2, 0.03) + '" fill="' + WATER + '" stroke="' + INK + '" stroke-opacity=".35" stroke-width="1.2"/><path d="' + blob(120, 80, 50, 31, 6, 0.04) + '" fill="' + WATERM + '" opacity=".6"/></g>' +
+    critterAt({ stage: 0, tail: 0.5, jaw: 0.3, size: 0.34, clay: 0.2 }, { finish: 'ink' }, 114, 80, 30) +
+    '<path d="M14 22q2-9 -1-15M19 22q0-8 4-13M226 146q-1-8 2-13M220 147q0-7 -3-11" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.1" stroke-linecap="round"/></svg>';
+}
+function eggArt(withStem) {
+  var embryo = critterAt({ stage: 0, tail: 0.5, jaw: 0.3, size: 0.5, bend: 1.35, clay: 0.2 }, { finish: 'ink' }, 62, 76, 28);
+  return '<svg viewBox="0 0 124 150" class="drawing egg-svg" role="img" aria-label="An egg on a reed stem, with the curled embryo inside, breathing.">' +
+    (withStem === false ? '' : '<path d="M104 150Q96 100 108 40Q112 20 106 4" fill="none" stroke="' + GRAPHITE + '" stroke-width="2" stroke-linecap="round" filter="url(#graphite)"/><path d="M96 46Q102 52 104 60" fill="none" stroke="' + GRAPHITE + '" stroke-width="1"/>' +
+      '<path d="' + circ(110, 128, 11) + '" fill="' + INK + '" opacity=".04"/><path d="' + circ(110, 128, 11) + '" fill="none" stroke="' + INK + '" stroke-opacity=".35"/><path d="' + circ(112, 26, 9) + '" fill="none" stroke="' + INK + '" stroke-opacity=".3"/>') +
+    '<g class="breathe"><path d="' + circ(62, 76, 34) + '" fill="' + INK + '" opacity=".05"/><path d="' + circ(62, 76, 34) + '" fill="none" stroke="' + INK + '" stroke-opacity=".55" stroke-width="1.2"/>' +
+    '<path d="M38 60Q44 48 58 45" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".8"/><g class="curl">' + embryo + '</g></g></svg>';
+}
+function lurkArt() {
+  var id = uid('lk'), pond = blob(120, 70, 112, 58, 21, 0.05);
+  var fish = 'M-40 0Q-20 -16 12 -8Q24 -5 32 -10L46 -18L42 0L46 18L32 10Q24 5 12 8Q-20 16 -40 0Z';
+  return '<svg viewBox="0 0 240 140" class="drawing" role="img" aria-label="Still to build, in pencil: a shadow passes under the water.">' +
+    '<defs><clipPath id="' + id + '"><path d="' + pond + '"/></clipPath></defs>' +
+    '<path d="' + pond + '" fill="' + PAPERHI + '"/><path d="' + pond + '" fill="url(#hatch-light)" opacity=".55"/>' +
+    '<g clip-path="url(#' + id + ')"><g transform="translate(120 66)"><g class="lurk"><path d="' + fish + '" fill="url(#hatch-dark)" opacity=".75"/><path d="' + fish + '" fill="none" stroke="' + GRAPHITE + '" stroke-width="1" filter="url(#graphite)"/></g></g></g>' +
+    sh(pond, 'pencil') + sh('M26 112q4-14 0-26M34 116q6-12 4-24M44 118q2-10 8-18M196 114q-3-12 2-22M206 112q-6-10 -4-20', 'pencil') +
+    critterAt({ stage: 0, tail: 0.5, jaw: 0.3, size: 0.3 }, { finish: 'pencil' }, 62, 104, -30) + '</svg>';
+}
+function tuningArt() {
+  return '<svg viewBox="0 0 200 150" class="drawing" role="img" aria-label="Still to come, in pencil: a soft part shows on the animal, and a small ink mark waits at the foot of the page.">' +
+    '<rect x="44" y="4" width="112" height="142" fill="' + PAPER + '" stroke="' + GRAPHITE + '" stroke-opacity=".5" stroke-dasharray="4 3"/>' +
+    critterAt({ stage: 2, tail: 0.5, legs: 0.45, jaw: 0.45, size: 0.92, clay: 0.4 }, { finish: 'pencil' }, 100, 66, 0) +
+    '<g class="breathe"><path d="' + blob(100, 136, 5.5, 5.2, 9, 0.08) + '" fill="' + INK + '"/></g></svg>';
+}
+function finishArt() {
+  var lines = '';
+  for (var i = 0; i < 6; i++) lines += 'M60 ' + (40 + i * 13) + 'H' + (128 - (i % 3) * 14);
+  return '<svg viewBox="0 0 200 150" class="drawing" role="img" aria-label="Still to come, in faint pencil: a written report and the phone.">' +
+    sh(rr(50, 12, 92, 126, 2), 'faint') + sh(lines, 'faint') + sh(rr(150, 64, 30, 60, 6), 'faint') + sh(rr(154, 72, 22, 44, 2), 'faint') + '</svg>';
+}
+function artFor(icon) {
+  switch (icon) {
+    case 'spark': return sparkArt();
+    case 'hatchling': return dartArt();
+    case 'page': return pullArt();
+    case 'adult': return adultArt();
+    case 'chorus': return callsArt();
+    case 'egg': return puddleArt();
+    case 'lurker': return lurkArt();
+    case 'tuning': return tuningArt();
+    case 'finish': return finishArt();
+    default: return '<svg viewBox="0 0 60 60" class="drawing" aria-hidden="true">' + iconSVG(icon, 'pencil') + '</svg>';
+  }
+}
+function mountArt(root) {
+  root.querySelectorAll('[data-anim]').forEach(function (el) {
+    if (el.__mounted) return; el.__mounted = true;
+    if (el.getAttribute('data-anim') === 'dart') mountDart(el); else if (el.getAttribute('data-anim') === 'pull') mountPull(el);
+  });
+}
+function activityArt(working) {
+  var pencil = '<g transform="translate(10 6) rotate(28)"><path d="M0 0h30l7 4l-7 4H0z" fill="' + AMBER + '" stroke="' + INK + '" stroke-width="1.2" stroke-linejoin="round"/><path d="M30 0l7 4l-7 4z" fill="' + SAND + '" stroke="' + INK + '" stroke-width="1"/><path d="M35 3l2 1l-2 1z" fill="' + INK + '"/><path d="M0 0h-4v8h4" fill="' + CORAL + '" stroke="' + INK + '" stroke-width="1"/></g>';
+  if (working) return '<svg viewBox="0 0 96 60" aria-hidden="true"><path class="scribble" d="M6 48q8-14 14-2t14-2t14-2t14-2t14-2t14 0" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.6" stroke-linecap="round" pathLength="1" stroke-dasharray="1" filter="url(#graphite)"/><g class="pencil-move">' + pencil.replace('translate(10 6)', 'translate(-2 10)') + '</g></svg>';
+  return '<svg viewBox="0 0 96 60" aria-hidden="true"><path d="M6 30q8-14 14-2t14-2t14-2t14-2t14-2t14 0" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.6" stroke-linecap="round" filter="url(#graphite)"/><g transform="translate(18 40) rotate(-62 20 4)">' + pencil.replace('translate(10 6) rotate(28)', '') + '</g></svg>';
+}
+function phoneArt() {
+  return '<svg viewBox="0 0 62 112" aria-hidden="true">' + sh(rr(4, 3, 54, 106, 10), 'ink', PAPERHI) + '<path d="' + rr(9, 11, 44, 90, 4) + '" fill="' + WATERL + '"/>' +
+    '<path d="' + blob(31, 60, 16, 12, 4, 0.1) + '" fill="' + WATERM + '"/>' + critterAt({ stage: 0, tail: 0.5, jaw: 0.3, size: 0.3 }, { finish: 'ink' }, 31, 50, 20) + '<path d="M24 7h14" stroke="' + INK + '" stroke-width="2.4" stroke-linecap="round"/></svg>';
+}
+function bankArt(side) {
+  if (side === 'near') return '<svg viewBox="0 0 54 110" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M0 0H40Q50 30 44 56T50 110H0Z" fill="' + BANKW + '"/><path d="M40 0Q50 30 44 56T50 110" fill="none" stroke="' + INK + '" stroke-opacity=".35" stroke-width="1.2"/></svg>';
+  return '<svg viewBox="0 0 54 110" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M54 0H14Q4 30 10 56T4 110H54Z" fill="' + BANKW + '"/><path d="M14 0Q4 30 10 56T4 110" fill="none" stroke="' + INK + '" stroke-opacity=".35" stroke-width="1.2"/>' +
+    '<path d="M30 74V24" stroke="' + INK + '" stroke-width="1.5" filter="url(#wobble)"/><path d="M30 25L48 31L30 37Z" fill="' + CORAL + '" stroke="' + INK + '" stroke-width="1.2" stroke-linejoin="round"/><path d="M22 96q2-10 -2-16M40 98q-1-9 3-14" fill="none" stroke="' + GRAPHITE + '" stroke-width="1.1" stroke-linecap="round"/></svg>';
+}
+
+/* ---------- time ---------- */
+function ago(ms) {
+  var m = Math.max(0, Math.round(ms / 60000));
+  if (m < 1) return 'just now';
+  if (m < 60) return m + (m === 1 ? ' minute ago' : ' minutes ago');
+  var h = Math.floor(m / 60), rm = m % 60;
+  if (h < 24) return h + (h === 1 ? ' hour' : ' hours') + (h < 4 && rm ? ' ' + rm + ' min' : '') + ' ago';
+  var d = Math.floor(h / 24); return d + (d === 1 ? ' day ago' : ' days ago');
+}
+function whenText(t) {
+  try { return new Date(t).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); }
+  catch (e) { return new Date(t).toString(); }
+}
+var STALE_MIN = 45;
+function statusAge() { var g = S && parseTime(S.generatedAt); return g == null ? null : Date.now() - g; }
+function stampHTML() { return '<p class="stamp" data-stamp><span class="dot"></span><span class="tx"></span></p>'; }
+/* the activity card: worked out again from the status's age every time the stamps are */
+var ACTIVE_MIN = 25;
+function activityState() {
+  var act = (S && S.activity) || {}, age = statusAge();
+  return { working: act.state === 'working', stale: age != null && age > ACTIVE_MIN * 60000, last: act.lastActivityAt };
+}
+function activityHTML() {
+  var a = activityState();
+  var head = a.working ? (a.stale ? 'At the last update, work was going on' : 'Work is going on') : (a.stale ? 'At the last update, nothing was moving' : 'Quiet just now');
+  var sub = a.last ? 'Last sign of work: <span data-ago="' + esc(a.last) + '">' + esc(ago(Date.now() - (parseTime(a.last) || Date.now()))) + '</span>.' : 'No builder has written anything yet.';
+  return activityArt(a.working && !a.stale) + '<div><b>' + head + '</b><span class="small">' + sub + '</span></div>';
+}
+function activityKey() { var a = activityState(); return (a.working ? 'w' : 'q') + (a.stale ? 's' : '') + (a.last || ''); }
+function updateActivity() {
+  if (!S) return;
+  var key = activityKey();
+  document.querySelectorAll('[data-activity]').forEach(function (el) { if (el.getAttribute('data-key') !== key) { el.setAttribute('data-key', key); el.innerHTML = activityHTML(); } });
+}
+function updateStamps() {
+  updateActivity();
+  var age = statusAge(), stale = age != null && age > STALE_MIN * 60000;
+  document.querySelectorAll('[data-stamp]').forEach(function (el) {
+    el.classList.toggle('stale', !!stale && !SNAP); el.classList.toggle('missing', !S);
+    var tx = el.querySelector('.tx');
+    if (!S) { tx.textContent = 'The status file did not load, so the live figures are missing.'; return; }
+    var s = age == null ? 'The status has no time on it.' : SNAP ? 'A snapshot of the status from ' + whenText(S.generatedAt) + ', ' + ago(age) + '. This copy does not update itself.' : 'Status updated ' + ago(age) + '.';
+    tx.innerHTML = esc(s) + (stale && !SNAP ? ' <span class="asleep">The Mac may be asleep: the builders stop while it sleeps, and this is the last status it wrote.</span>' : '') +
+      (statusReloadFailed ? ' The last attempt to load a newer status failed.' : '');
+  });
+  document.querySelectorAll('[data-ago]').forEach(function (el) { var t = parseTime(el.getAttribute('data-ago')); el.textContent = t == null ? 'unknown' : ago(Date.now() - t); });
+  document.querySelectorAll('[data-hours]').forEach(function (el) { var t = parseTime(el.getAttribute('data-hours')); el.textContent = t == null ? '–' : String(Math.max(0, Math.floor((Date.now() - t) / 3600000))); });
+}
+
+/* ---------- notices when a file is missing ---------- */
+function notice(needs) {
+  var m = [];
+  if (needs.indexOf('c') >= 0 && !C) m.push('The facts file, content.js, did not load, so the words for this slide are missing.');
+  if (needs.indexOf('s') >= 0 && !S) m.push('The status file, status.js, did not load, so the live figures here are missing. The page tries again every five minutes.');
+  return '<div class="notice" role="status">' + m.map(esc).join('<br>') + '</div>';
+}
+
+/* ---------- steps ---------- */
+var STAGE_FOR = { 1: { stage: 0 }, 2: { stage: 0 }, 3: { stage: 2, legs: 0.4 }, 4: { adult: true, legs: 0.6 }, 5: { adult: true, legs: 0.6 }, 6: { stage: 0 }, 7: { stage: 1 }, 8: { stage: 2, legs: 0.5 } };
+function stepList() {
+  var st = (S && S.steps) || {}, list = [];
+  var src = C && arr(C.steps).length ? arr(C.steps) : Object.keys(st).filter(function (k) { return k !== 'finish'; }).sort(function (a, b) { return a - b; }).map(function (k) { return { n: +k, name: '', icon: '' }; });
+  var ICON_FOR = { 1: 'spark', 2: 'hatchling', 3: 'page', 4: 'adult', 5: 'chorus', 6: 'egg', 7: 'lurker', 8: 'tuning' };
+  src.forEach(function (s, i) { var n = s.n != null ? s.n : i + 1; list.push({ key: String(n), n: n, name: s.name || 'Step ' + n, icon: s.icon || ICON_FOR[n] || 'spark', what: s.what || '', result: s.result || '', state: st[String(n)] || (S ? 'todo' : 'unknown') }); });
+  if ((C && C.finish) || st.finish) list.push({ key: 'finish', n: null, name: (C && C.finish && C.finish.name) || 'The finish', icon: 'finish', what: (C && C.finish && C.finish.what) || '', result: '', state: st.finish || (S ? 'todo' : 'unknown'), finish: true });
+  return list;
+}
+function currentStep() { var l = stepList(); for (var i = 0; i < l.length; i++) if (l[i].state === 'now') return l[i]; return null; }
+var STATE_WORD = { done: 'done', now: 'at work now', todo: 'still to come', unknown: 'state unknown' };
+var STAGE_WORD = { done: 'done', running: 'at work', todo: 'to come' };
+function trackHTML(stages) {
+  return '<ol class="track">' + arr(stages).map(function (s, i) {
+    var st = STAGE_WORD[s.state] ? s.state : 'todo';
+    return '<li class="' + st + '">' + stageMark(st, i) + '<span class="lb">' + esc(s.label || s.key) + '</span><span class="st">' + STAGE_WORD[st] + '</span></li>';
+  }).join('') + '</ol>';
+}
+
+/* ---------- slide 1: cover ---------- */
+function renderCover() {
+  var t = (C && C.title) || 'Waterline';
+  $('s1').innerHTML = '<div class="inner cover"><div class="c-title">' + notice('c') +
+    '<h1>' + esc(t) + '</h1>' + (C && C.subtitle ? '<p class="sub">' + esc(C.subtitle) + '</p>' : '') + '</div>' +
+    '<div class="cover-art">' + critterButton({ stage: 2, tail: 0.55, legs: 0.45, jaw: 0.45, size: 1, clay: 0.45 }, 'The Frillfin, drawn in pencil and inked. Choose it and it darts.', '', 8, 0, 'play') +
+    '<div class="egg-art">' + eggArt(true) + '</div></div><div class="c-text">' +
+    (C && C.blurb ? '<p class="blurb">' + esc(C.blurb) + '</p>' : '') + stampHTML() +
+    '<p style="margin:16px 0 0"><button class="btn inked" type="button" data-go="1">See how far we have come</button></p>' +
+    (C && C.evidenceNote ? '<p class="evidence">' + esc(C.evidenceNote) + '</p>' : '') + '</div></div>';
+}
+
+/* ---------- slide 2: the journey ---------- */
+var chosenStep = null, chosenByHand = false;
+function renderJourney() {
+  var list = stepList(), cur = currentStep();
+  if (!chosenByHand || !list.some(function (s) { return s.key === chosenStep; })) chosenStep = cur ? cur.key : (list[0] && list[0].key);
+  var stones = list.map(function (s, i) {
+    var vis = s.state === 'unknown' ? 'todo' : s.state, cls = 'stone ' + (vis === 'done' ? 'done' : vis === 'now' ? 'now' : 'ahead') + (s.finish ? ' finish' : '');
+    var sit = vis === 'now' ? critterButton(Object.assign({ tail: 0.5, jaw: 0.35, size: 0.5, clay: 0.35 }, STAGE_FOR[s.n] || { stage: 0 }), '', 'sitter', 4, -20).replace(/^<(button|span) (?:type="button" )?class="animal-btn/, '<span class="animal-btn').replace(/<\/button>$/, '</span>').replace(/ role="img"/, '').replace(/ aria-label="[^"]*"/, ' aria-hidden="true"') : '';
+    var label = (s.finish ? 'The finish' : 'Step ' + s.n) + ', ' + s.name + ': ' + STATE_WORD[s.state];
+    return '<button type="button" class="' + cls + '" data-step="' + esc(s.key) + '" aria-pressed="' + (s.key === chosenStep) + '" aria-label="' + esc(label) + '">' +
+      stoneSVG(vis, s.icon, 40 + i * 7) + sit + '<span class="nm" aria-hidden="true">' + (s.finish ? 'Finish' : s.n + ' · ' + esc(s.name)) + '</span></button>';
+  }).join('');
+  $('s2').innerHTML = '<div class="inner">' + notice('cs') + '<p class="kicker">How far we have come</p><h2>The journey</h2>' +
+    '<p class="lede">' + (S ? 'Eight steps across the water, then the finish. Inked stones are done, the one being drawn is under way, and faint pencil is still to come. Choose a stone.' : 'Eight steps across the water, then the finish. Without the status file this page cannot tell which are done. Choose a stone.') + '</p>' +
+    '<div class="river" id="river"><svg class="route" id="route" aria-hidden="true"></svg><div class="stones" id="stones" role="group" aria-label="The steps">' + stones + '</div></div>' +
+    '<div class="detail" id="detail" aria-live="polite"></div></div>';
+  renderDetail();
+  layoutStones();
+}
+function renderDetail() {
+  var s = stepList().filter(function (x) { return x.key === chosenStep; })[0], el = $('detail');
+  if (!el) return;
+  if (!s) { el.innerHTML = ''; return; }
+  var tag = '<span class="state-tag ' + (s.state === 'done' ? 'done' : s.state === 'now' ? 'now' : 'todo') + '">' + STATE_WORD[s.state] + '</span>';
+  var html = '<div class="art">' + artFor(s.icon) + '</div><div><h3><span class="n">' + (s.finish ? 'Beyond the eight steps' : 'Step ' + s.n) + tag + '</span>' + esc(s.name) + '</h3>' +
+    (s.what ? '<p>' + esc(s.what) + '</p>' : (C ? '' : '<p class="small">The facts file did not load, so this step has no words here.</p>'));
+  if (s.result) html += '<p class="lbl">' + (s.state === 'done' ? 'Result' : 'So far') + '</p><p>' + esc(s.result) + '</p>';
+  if (s.state === 'now') html += S && arr(S.stages).length ? '<p class="lbl">Where this step stands</p>' + trackHTML(S.stages) : '';
+  html += '</div>';
+  el.innerHTML = html; mountArt(el); replay(el);
+}
+function layoutStones() {
+  var river = $('river'), wrap = $('stones'), route = $('route');
+  if (!river || !wrap || $('s2').hidden) return;
+  var btns = [].slice.call(wrap.querySelectorAll('.stone')), w = river.clientWidth, cols = w < 540 ? 3 : w < 900 ? 5 : btns.length;
+  wrap.style.gridTemplateColumns = 'repeat(' + cols + ',minmax(0,1fr))';
+  btns.forEach(function (b, k) { var row = Math.floor(k / cols), c = k % cols; b.style.gridRow = String(row + 1); b.style.gridColumn = String((row % 2 ? cols - 1 - c : c) + 1); b.style.marginTop = cols === btns.length ? (k % 2 ? '22px' : '0') : ''; });
+  var rb = river.getBoundingClientRect(), pts = btns.map(function (b) { var r = b.querySelector('.rock').getBoundingClientRect(); return [r.left - rb.left + r.width / 2, r.top - rb.top + r.height * 0.62]; });
+  var curI = -1; btns.forEach(function (b, k) { if (b.classList.contains('now')) curI = k; });
+  var lastDone = -1; btns.forEach(function (b, k) { if (b.classList.contains('done')) lastDone = k; });
+  var split = curI >= 0 ? curI : lastDone;
+  route.setAttribute('viewBox', '0 0 ' + rb.width + ' ' + rb.height);
+  var inked = split > 0 ? '<path d="' + smoothPath(pts.slice(0, split + 1), false) + '" fill="none" stroke="' + INK + '" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>' : '';
+  var faint = '<path d="' + smoothPath(pts.slice(Math.max(0, split), pts.length), false) + '" fill="none" stroke="' + GRAPHITE + '" stroke-opacity=".7" stroke-width="1.3" stroke-dasharray="5 6" stroke-linecap="round"/>';
+  route.innerHTML = faint + inked;
+}
+
+/* ---------- slide 3: right now ---------- */
+function renderNow() {
+  var cur = currentStep(), html = '<div class="inner">' + notice('s') + '<p class="kicker">Live</p><h2>Right now</h2>';
+  html += '<p class="lede">' + (cur ? (cur.finish ? 'The finish: ' : 'Step ' + cur.n + ': ') + esc(cur.name) : S ? 'No step is marked as under way.' : 'Nothing is known without the status file.') + '</p>' + (S ? stampHTML() : '');
+  if (S) {
+    html += '<div class="now-grid"><div><div class="card activity" data-activity data-key="' + esc(activityKey()) + '">' + activityHTML() + '</div>';
+    html += cur && arr(S.stages).length ? '<h3 style="margin:16px 0 2px">' + (cur.finish ? 'The finish' : 'Step ' + cur.n) + ', stage by stage</h3>' + trackHTML(S.stages) : '';
+    html += '</div><div>';
+    var t = S.simulationTests || {}, k = S.selfCheckCases || {};
+    function cnt(label, v, small, raw) { return '<div class="counter"><dt>' + label + '</dt><dd>' + (v == null ? '–' : raw ? v : esc(v)) + (small ? '<small>' + small + '</small>' : '') + '</dd></div>'; }
+    function flight(o) { return num(o.inFlight) != null && o.inFlight !== o.committed ? esc(o.inFlight) + ' with the work in flight' : ''; }
+    html += '<dl class="counters">' + cnt('Commits', num(S.commits)) + cnt('Simulation tests', num(t.committed), flight(t)) + cnt('Self-check cases', num(k.committed), flight(k)) +
+      cnt('Decision lines', num(S.decisions), 'in the decision log') + cnt('Files in flight', num(S.filesInFlight), 'changed, not yet committed') +
+      cnt('Hours since the start', S.startedAt ? '<span data-hours="' + esc(S.startedAt) + '"></span>' : null, S.startedAt && parseTime(S.startedAt) ? 'since ' + esc(whenText(parseTime(S.startedAt))) : '', true) + '</dl>';
+    var ph = S.phone || {};
+    if (ph.build || ph.holds) {
+      var it = parseTime(ph.installedAt);
+      html += '<div class="card phone" style="margin-top:14px">' + phoneArt() + '<div><b style="font-family:var(--serif);font-size:18px">On your phone</b><p style="margin:4px 0" class="small">' +
+        (ph.build ? 'Build ' + esc(ph.build) : 'A build') + (it ? ', installed ' + esc(whenText(it)) + ' (<span data-ago="' + esc(ph.installedAt) + '"></span>)' : '') + '.</p>' +
+        (ph.holds ? '<p style="margin:0">It holds ' + esc(ph.holds) + '.</p>' : '') + '</div></div>';
+    }
+    if (S.note) html += '<p class="lede" style="margin-top:14px">' + esc(S.note) + '</p>';
+    html += '</div></div>';
+  }
+  $('s3').innerHTML = html + '</div>';
+}
+
+/* ---------- slide 4: what your notes changed ---------- */
+function renderHeard() {
+  var html = '<div class="inner">' + notice('c') + '<p class="kicker">Your notes</p><h2>What your notes changed</h2><p class="lede">What you said, and what was done about it.</p><div class="pairs">';
+  arr(C && C.heard).forEach(function (h, i) {
+    html += '<div class="pair"><p class="said">' + esc(h.said) + '</p><p class="did">' + markSVG(h.mark === 'todo' || h.mark === 'part' ? h.mark : 'built', 60 + i) + '<span>' + esc(h.did) + '</span></p></div>';
+  });
+  html += '</div>';
+  var dc = C && C.decided;
+  if (dc) {
+    html += '<div class="decided-head"><div class="pull">' + pullArt() + '</div><div style="flex:1;min-width:200px"><h3>' + esc(dc.title || 'Decided') + '</h3>' +
+      '<div class="legend"><span>' + markSVG('built', 1) + 'built</span><span>' + markSVG('part', 2) + 'in part</span><span>' + markSVG('todo', 3) + 'still to do</span></div></div></div><ul class="marks">';
+    arr(dc.items).forEach(function (d, i) {
+      var st = d.state === 'built' ? 'built' : d.state === 'part' ? 'part' : 'todo', word = st === 'built' ? 'built' : st === 'part' ? 'built in part' : 'still to do';
+      html += '<li>' + markSVG(st, 80 + i) + '<span>' + esc(d.name) + '<span class="wh">' + esc(word) + (d.where ? ', ' + esc(d.where) : '') + '</span></span></li>';
+    });
+    html += '</ul>';
+  }
+  $('s4').innerHTML = html + '</div>';
+  mountArt($('s4'));
+}
+
+/* ---------- slide 5: how far to go ---------- */
+function renderAhead() {
+  var a = C && C.ahead, items = arr(a && a.items), total = items.reduce(function (s, x) { return s + (num(x.hours) || 0); }, 0);
+  var html = '<div class="inner">' + notice('c') + '<p class="kicker">How far we have to go</p><h2>How far to go</h2>';
+  if (items.length) {
+    html += '<p class="lede">The water still to cross, one length for each piece of work.</p><div class="crossing">' +
+      '<div class="bank">' + bankArt('near') + '<div class="on-bank">' + critterButton({ adult: true, tail: 0.4, legs: 0.55, size: 0.5 }, 'The animal on the near bank. Choose it and it leaps.', '', 3, 90) + '</div></div>' +
+      '<div class="water-run" role="img" aria-label="' + esc(items.map(function (x) { return x.label + ', about ' + x.hours + ' hours'; }).join('; ')) + '">';
+    items.forEach(function (x, i) {
+      var h = num(x.hours) || 0;
+      html += '<div class="seg" style="flex:' + Math.max(h, 0.5) + ' 1 0">' + (i ? '<svg class="gap" viewBox="0 0 18 14" aria-hidden="true"><path d="' + blob(9, 7, 8, 5, 70 + i, 0.1) + '" fill="' + SAND + '" stroke="' + INK + '" stroke-width="1"/></svg>' : '') +
+        '<span class="num">' + (i + 1) + '</span>' + (total && h / total >= 0.12 ? '<span class="h">' + esc(h) + ' h</span>' : '') + '</div>';
+    });
+    html += '</div><div class="bank">' + bankArt('far') + '</div></div>';
+    html += '<ol class="ahead-list">' + items.map(function (x, i) { return '<li><span class="i">' + (i + 1) + '</span><span>' + esc(x.label) + '</span><span class="hrs">about ' + esc(x.hours) + (x.hours === 1 ? ' hour' : ' hours') + '</span></li>'; }).join('') + '</ol>';
+    html += '<p class="total">About ' + r1(total) + ' hours in all.</p>';
+  }
+  if (a && a.note) html += '<p class="small">' + esc(a.note) + '</p>';
+  $('s5').innerHTML = html + '</div>';
+}
+
+/* ---------- slide 6: decisions ahead ---------- */
+var STORE = 'waterline-progress-answers-v1', answers = {};
+try { answers = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) { answers = {}; }
+var storeOK = true;
+function saveAnswers() { try { localStorage.setItem(STORE, JSON.stringify(answers)); storeOK = true; } catch (e) { storeOK = false; } }
+function decisionsList() { return arr(C && C.decisions).map(function (d, i) { return Object.assign({}, d, { id: d.id || 'd' + (i + 1), options: arr(d.options) }); }); }
+function renderDecisions() {
+  var list = decisionsList(), labels = (C && C.whenLabels) || {}, order = Object.keys(labels);
+  list.forEach(function (d) { if (order.indexOf(d.when) < 0) order.push(d.when); });
+  var html = '<div class="inner">' + notice('c') + '<p class="kicker">What lies ahead</p><h2>Decisions ahead</h2><p class="lede">Choose an answer on any card and add a note if you like. Your choices stay in this browser. When you are ready, copy them all and paste them into the chat.</p>';
+  order.forEach(function (w) {
+    var group = list.filter(function (d) { return d.when === w; });
+    if (!group.length) return;
+    html += '<section class="dgroup"><h3>' + esc(labels[w] || w || 'Other') + '</h3><div class="dgrid">';
+    group.forEach(function (d) {
+      var a = answers[d.id] || {}, chosen = d.options.indexOf(a.choice) >= 0 ? a.choice : null, nid = 'note-' + d.id.replace(/[^a-z0-9_-]/gi, '');
+      html += '<article class="dcard' + (chosen ? ' answered' : '') + '" data-id="' + esc(d.id) + '"><h4><span class="dmark">' + markSVG(chosen ? 'built' : 'todo', d.id.length * 7) + '</span>' + esc(d.title) + '</h4>' +
+        (d.context ? '<p>' + esc(d.context) + '</p>' : '') + '<div class="chips" role="group" aria-label="' + esc('Answers to: ' + d.title) + '">' +
+        d.options.map(function (o) { return '<button type="button" class="chip" aria-pressed="' + (o === chosen) + '" data-opt="' + esc(o) + '">' + esc(o) + '</button>'; }).join('') + '</div>' +
+        '<label class="vh" for="' + nid + '">' + esc('Your note on: ' + d.title) + '</label><textarea class="note-field" id="' + nid + '" rows="1" placeholder="A note, if you like">' + esc(a.note || '') + '</textarea></article>';
+    });
+    html += '</div></section>';
+  });
+  if (list.length) html += '<div class="copybar"><button type="button" class="btn inked" id="copy">Copy every answer</button><span class="count" id="answered"></span><span class="count" id="copymsg" role="status"></span><textarea class="copyout" id="copyout" readonly hidden aria-label="Every answer, as text"></textarea></div>';
+  $('s6').innerHTML = html + '</div>';
+  countAnswers();
+}
+function countAnswers() {
+  var list = decisionsList(), n = list.filter(function (d) { var a = answers[d.id]; return a && d.options.indexOf(a.choice) >= 0; }).length, el = $('answered');
+  if (el) el.textContent = n + ' of ' + list.length + ' answered' + (storeOK ? '' : '. This browser will not keep them, so copy them before you close the page');
+}
+function answersText() {
+  return decisionsList().map(function (d) {
+    var a = answers[d.id] || {}, ch = d.options.indexOf(a.choice) >= 0 ? a.choice : 'no answer yet', note = (a.note || '').replace(/\s+/g, ' ').trim();
+    return d.title + ': ' + ch + '.' + (note ? ' Note: ' + note : '');
+  }).join('\n');
+}
+function copyAnswers() {
+  var text = answersText(), msg = $('copymsg'), out = $('copyout'), lines = text ? text.split('\n').length : 0;
+  function fallback() {
+    out.hidden = false; out.value = text; out.parentNode.classList.add('open'); out.focus(); out.select();
+    try { out.scrollIntoView({ block: 'nearest' }); } catch (e) {}
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    msg.textContent = ok ? 'Copied ' + lines + ' lines. They are also shown below.' : 'This page could not reach the clipboard here. The text is selected below: copy it from there.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    var settled = false, timer = setTimeout(function () { if (!settled) { settled = true; fallback(); } }, 1200);
+    msg.textContent = 'Copying…';
+    navigator.clipboard.writeText(text).then(function () { if (settled) return; settled = true; clearTimeout(timer); msg.textContent = 'Copied ' + lines + ' lines, ready to paste.'; out.hidden = true; },
+      function () { if (settled) return; settled = true; clearTimeout(timer); fallback(); });
+  } else fallback();
+}
+document.addEventListener('click', function (e) {
+  var chip = e.target.closest && e.target.closest('.chip');
+  if (chip) {
+    var card = chip.closest('.dcard'), id = card.getAttribute('data-id'), opt = chip.getAttribute('data-opt'), a = answers[id] || {};
+    a.choice = a.choice === opt ? null : opt; answers[id] = a; saveAnswers();
+    card.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-opt') === a.choice)); });
+    card.classList.toggle('answered', !!a.choice);
+    card.querySelector('.dmark').innerHTML = markSVG(a.choice ? 'built' : 'todo', id.length * 7);
+    countAnswers(); return;
+  }
+  if (e.target.id === 'copy') { copyAnswers(); return; }
+  var go = e.target.closest && e.target.closest('[data-go]');
+  if (go) { show(+go.getAttribute('data-go')); return; }
+  var st = e.target.closest && e.target.closest('.stone');
+  if (st) {
+    chosenStep = st.getAttribute('data-step'); chosenByHand = true;
+    document.querySelectorAll('.stone').forEach(function (b) { b.setAttribute('aria-pressed', String(b === st)); });
+    renderDetail();
+  }
+});
+var noteTimer = null;
+document.addEventListener('input', function (e) {
+  if (!e.target.classList || !e.target.classList.contains('note-field')) return;
+  var card = e.target.closest('.dcard'), id = card.getAttribute('data-id'), a = answers[id] || {};
+  a.note = e.target.value; answers[id] = a;
+  clearTimeout(noteTimer); noteTimer = setTimeout(function () { noteTimer = null; saveAnswers(); countAnswers(); }, 300);
+});
+function flushNotes() { if (noteTimer) { clearTimeout(noteTimer); noteTimer = null; saveAnswers(); countAnswers(); } }
+document.addEventListener('change', function (e) { if (e.target.classList && e.target.classList.contains('note-field')) flushNotes(); });
+document.addEventListener('focusout', function (e) { if (e.target.classList && e.target.classList.contains('note-field')) flushNotes(); });
+window.addEventListener('pagehide', flushNotes);
+document.addEventListener('visibilitychange', function () { if (document.hidden) flushNotes(); });
+
+/* ---------- slide 7: what helps ---------- */
+function renderClose() {
+  var html = '<div class="inner">' + notice('c') + '<p class="kicker">To close</p><h2>What helps</h2><ul class="helps">';
+  arr(C && C.helps).forEach(function (h, i) { html += '<li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="' + blob(15, 15, 6.5, 6, 120 + i, 0.12) + '" fill="' + INK + '" filter="url(#wobble)"/></svg><span>' + esc(h) + '</span></li>'; });
+  html += '</ul><div class="close-art">' + critterButton({ adult: true, tail: 0.45, legs: 0.62, jaw: 0.45, size: 1.1, clay: 0.4 }, 'The adult Frillfin. Choose it and it leaps.', '', 10, -14) + '<div class="egg-art">' + eggArt(true) + '</div></div>' +
+    '<p style="text-align:center"><button class="btn" type="button" data-go="0">Back to the start</button></p></div>';
+  $('s7').innerHTML = html;
+}
+
+/* ---------- moving about ---------- */
+var SLIDES = ['s1', 's2', 's3', 's4', 's5', 's6', 's7'], TITLES = ['Cover', 'The journey', 'Right now', 'What your notes changed', 'How far to go', 'Decisions ahead', 'What helps'], cur = -1;
+function waterlinePath() {
+  var R = rng(77), d = 'M0 6', x = 0;
+  while (x < 1200) { var w = 30 + R() * 30, a = 1.5 + R() * 2.5; d += 'Q' + r1(x + w / 2) + ' ' + r1(6 - a) + ' ' + r1(x + w) + ' 6'; x += w; }
+  $('waterline-path').setAttribute('d', d);
+}
+function show(i, fromHash) {
+  i = clamp(isFinite(i) ? Math.round(i) : 0, 0, SLIDES.length - 1);
+  if (i === cur) return;
+  var old = cur >= 0 ? $(SLIDES[cur]) : null, el = $(SLIDES[i]), hadFocus = old && old.contains(document.activeElement);
+  SLIDES.forEach(function (id, k) { if (k !== i) $(id).hidden = true; });
+  el.hidden = false; el.scrollTop = 0; cur = i;
+  if (!REDUCED) { el.classList.remove('slide-in'); void el.offsetWidth; el.classList.add('slide-in'); }
+  document.querySelectorAll('.dotb').forEach(function (b, k) { b.setAttribute('aria-current', String(k === i)); });
+  $('back').disabled = i === 0; $('next').disabled = i === SLIDES.length - 1;
+  document.documentElement.style.setProperty('--wl', (8 + 46 * i / (SLIDES.length - 1)) + 'px');
+  if (!fromHash) { try { history.replaceState(null, '', '#' + (i + 1)); } catch (e) { location.hash = '#' + (i + 1); } }
+  $('announce').textContent = 'Slide ' + (i + 1) + ' of ' + SLIDES.length + ': ' + TITLES[i];
+  if (hadFocus) el.focus({ preventScroll: true });
+  if (i === 1) layoutStones();
+  replay(el); updateStamps(); kick();
+}
+function fromHash() { var m = /^#(\d+)$/.exec(location.hash || ''); return m ? +m[1] - 1 : 0; }
+function renderLive() { renderJourney(); renderNow(); updateStamps(); if (cur >= 0) { mountArt($(SLIDES[cur])); } }
+function reloadStatus() {
+  var sc = document.createElement('script');
+  sc.src = 'status.js?t=' + Date.now();
+  sc.onload = function () {
+    sc.remove();
+    var ns = window.WATERLINE_STATUS;
+    statusReloadFailed = !ns;
+    if (ns && (!S || ns.generatedAt !== S.generatedAt)) { S = ns; renderLive(); }
+    updateStamps();
+  };
+  sc.onerror = function () { sc.remove(); statusReloadFailed = true; updateStamps(); };
+  document.head.appendChild(sc);
+}
+
+/* ---------- start ---------- */
+var grain = "<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .38  0 0 0 0 .26  0 0 0 -1.5 .82'/></filter><rect width='180' height='180' filter='url(#g)' opacity='.5'/></svg>";
+var ripples = "<svg xmlns='http://www.w3.org/2000/svg' width='150' height='70'><g fill='none' stroke='#205e60' stroke-opacity='.22' stroke-width='1' stroke-linecap='round'><path d='M8 18q8-5 16 0'/><path d='M70 44q10-6 20 0'/><path d='M112 14q6-4 12 0'/><path d='M30 58q7-4 14 0'/><path d='M126 56q5-3 10 0'/></g></svg>";
+document.documentElement.style.setProperty('--grain', 'url("data:image/svg+xml,' + encodeURIComponent(grain) + '")');
+document.documentElement.style.setProperty('--ripples', 'url("data:image/svg+xml,' + encodeURIComponent(ripples) + '")');
+waterlinePath();
+SLIDES.forEach(function (id) { $(id).setAttribute('tabindex', '0'); });
+$('dots').innerHTML = SLIDES.map(function (s, k) { return '<button type="button" class="dotb" aria-label="Slide ' + (k + 1) + ': ' + TITLES[k] + '" data-go="' + k + '"><span></span></button>'; }).join('');
+[renderCover, renderJourney, renderNow, renderHeard, renderAhead, renderDecisions, renderClose].forEach(function (f) { try { f(); } catch (e) { if (window.console) console.error(e); } });
+$('back').addEventListener('click', function () { show(cur - 1); });
+$('next').addEventListener('click', function () { show(cur + 1); });
+window.addEventListener('hashchange', function () { show(fromHash(), true); });
+document.addEventListener('keydown', function (e) {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+  var t = e.target, tag = t && t.tagName;
+  if (tag === 'TEXTAREA' || tag === 'INPUT' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+  if (e.key === 'ArrowRight') { show(cur + 1); e.preventDefault(); }
+  else if (e.key === 'ArrowLeft') { show(cur - 1); e.preventDefault(); }
+});
+var touch = null;
+$('deck').addEventListener('touchstart', function (e) {
+  var t = e.target; if (e.touches.length !== 1 || (t.closest && t.closest('textarea,input'))) { touch = null; return; }
+  touch = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() };
+}, { passive: true });
+$('deck').addEventListener('touchend', function (e) {
+  if (!touch) return;
+  var dx = e.changedTouches[0].clientX - touch.x, dy = e.changedTouches[0].clientY - touch.y, dt = Date.now() - touch.t; touch = null;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > 1.6 * Math.abs(dy) && dt < 900) show(cur + (dx < 0 ? 1 : -1));
+}, { passive: true });
+var rt = null;
+window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(layoutStones, 120); });
+document.addEventListener('visibilitychange', function () { if (!document.hidden) { updateStamps(); kick(); } });
+show(fromHash(), true);
+mountArt(document);
+setInterval(updateStamps, 30000);
+if (!SNAP) setInterval(reloadStatus, 5 * 60 * 1000);
+window.__waterlineReload = reloadStatus;
+})();
+</script>
+</body>
+</html>
