@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-04T20:32:55Z",
+ "generatedAt": "2026-12-04T20:52:57Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 90,
- "decisions": 579,
- "filesInFlight": 49,
+ "decisions": 620,
+ "filesInFlight": 52,
  "simulationTests": {
   "committed": 399,
   "inFlight": 405
@@ -42,16 +42,16 @@ window.WATERLINE_STATUS = {
   {
    "key": "view",
    "label": "Builder 3: the puddle's views, the whole puddle on waking and the animal's own view for play",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "verify",
    "label": "Verification, commits, install on the phone",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "checks",
-   "label": "Two independent checkers: by touch and by measurement",
+   "label": "Three independent checkers: by touch, by measurement, and by reading the brief against the build",
    "state": "todo"
   },
   {
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-04T20:31:28Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "Step 6's second builder has finished the endings and the end page. The third builder is at work on the puddle's views."
+ "note": "Step 6's three builders have finished: both waters, the endings, the end page and the puddle's two views. The whole build is being verified before it is committed and installed on your phone."
 };
