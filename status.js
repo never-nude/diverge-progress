@@ -1,21 +1,21 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-04T21:33:00Z",
+ "generatedAt": "2026-12-04T21:45:44Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 90,
- "decisions": 620,
- "filesInFlight": 52,
+ "commits": 99,
+ "decisions": 622,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 399,
+  "committed": 405,
   "inFlight": 405
  },
  "selfCheckCases": {
-  "committed": 271,
-  "inFlight": 289
+  "committed": 330,
+  "inFlight": 330
  },
  "phone": {
-  "build": "3df8e9c",
-  "installedAt": "2026-12-04T13:51:00Z",
-  "holds": "everything through step 5, with sound"
+  "build": "6e4f515",
+  "installedAt": "2026-12-04T21:44:00Z",
+  "holds": "everything through step 6: the second life in both waters, the three endings and the end page"
  },
  "steps": {
   "1": "done",
@@ -47,12 +47,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "verify",
    "label": "Verification, commits, install on the phone",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "checks",
    "label": "Three independent checkers: by touch, by measurement, and by reading the brief against the build",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "fix",
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-04T21:45:44Z"
  },
- "note": "Step 6's three builders have finished: both waters, the endings, the end page and the puddle's two views. The whole build is being verified before it is committed and installed on your phone."
+ "note": "Step 6 is built, verified, committed and on your phone. Three independent checkers are going over it now; what they confirm gets fixed and rechecked."
 };
