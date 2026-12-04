@@ -1,0 +1,296 @@
+window.WATERLINE_CONTENT = {
+ "title": "Waterline",
+ "subtitle": "Milestone 1: where we are",
+ "blurb": "A small animal's two lives, played with one thumb. This page shows what is built, what is left, and the choices still open.",
+ "evidenceNote": "Simulator pictures and numbers come from scripted or staged runs. They are never play, and nothing here says how the game feels.",
+ "steps": [
+  {
+   "n": 1,
+   "name": "Spikes",
+   "icon": "spark",
+   "what": "Five proofs on the phone before any game code: the virtual camera pitching from 90 to 32 degrees at 60 frames a second, a body mesh deforming every frame, a post-process pass writing paper grain, generated sound from an entity, and a haptic ramp under a drag.",
+   "result": "All five ran on the iPhone."
+  },
+  {
+   "n": 2,
+   "name": "The basin and the thumb",
+   "icon": "hatchling",
+   "what": "One Frillfin in its basin. Lean to swim, coil and let go to dart, lift to wait. Wrigglers to catch, green film to graze, the fat snail to bounce off, haptics.",
+   "result": "First played by hand on the iPhone on December 3."
+  },
+  {
+   "n": 3,
+   "name": "Clay, softness, molt page",
+   "icon": "page",
+   "what": "Food becomes clay. The parts you use go soft. At each of three molts the camera lifts to a cream page. The first sets itself; on the second and third the soft parts can be pulled into a new body.",
+   "result": "Three molts, and the snail loop closes: a jaw grown by bouncing cracks the fat snail."
+  },
+  {
+   "n": 4,
+   "name": "Emergence and the strip",
+   "icon": "adult",
+   "what": "Over the notch and out: the camera move, the adult's lean and leap, the horizon and its two moons, and a land gait whose feet stay planted.",
+   "result": "In scripted runs the adult's drawn feet slip about 1 percent of its body length at worst (1.04 to 1.15 in the last runs), against a bar of 3."
+  },
+  {
+   "n": 5,
+   "name": "Two waters",
+   "icon": "chorus",
+   "what": "The pond and the puddle. Looking in, the chorus, the call, a mate, the clutch, and the handover into the egg. The sound joined here.",
+   "result": "Built, checked by two independent checkers, fixed, rechecked, and installed on the phone."
+  },
+  {
+   "n": 6,
+   "name": "Second childhood",
+   "icon": "egg",
+   "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
+   "result": ""
+  },
+  {
+   "n": 7,
+   "name": "Company and danger",
+   "icon": "lurker",
+   "what": "Siblings, and death as a drift to a living sibling. Then the lurker in the pond, the visitor on the rim, and the wader.",
+   "result": "The rules are written and tested in a separate copy, kept out of the game until the part you see is built."
+  },
+  {
+   "n": 8,
+   "name": "Session log, tuning pass, install",
+   "icon": "tuning",
+   "what": "The session log, then a tuning pass: three of the changes you decided on December 4, and the signs your own play found missing.",
+   "result": ""
+  }
+ ],
+ "finish": {
+  "name": "Report and final install",
+  "what": "The full session on the phone and a written report: what is built, what was cut, what ran where, and the five roughest edges. Then the work stops."
+ },
+ "heard": [
+  {
+   "said": "Movement on land comes first. It must not look like floating.",
+   "did": "The land gait was rebuilt around planted feet, and scripted runs can now measure how far a drawn foot slips, against a bar of 3 percent of body length."
+  },
+  {
+   "said": "The swimming creatures seemed impossible to catch, until the trick came: the circle goes around them.",
+   "did": "The game counts three things it does not show: a wriggler's alertness, grazing, and fullness. Making them visible heads the tuning pass.",
+   "mark": "todo"
+  },
+  {
+   "said": "There should be a way to lock in the new body before moving on.",
+   "did": "A small ink mark at the foot of the molt page: press and hold, and the ink floods the drawing. It replaces the swipe in the tuning pass.",
+   "mark": "todo"
+  },
+  {
+   "said": "The dart goes the opposite way to my pull.",
+   "did": "Nothing changed yet: push to aim is already the default, and what you described is the Slingshot setting of the debug panel's Aim switch. If it was already on Push to aim, it is a fault and gets fixed.",
+   "mark": "todo"
+  },
+  {
+   "said": "A magnifier near the thumb, for when it covers the animal?",
+   "did": "Logged for after this milestone, at your word.",
+   "mark": "todo"
+  }
+ ],
+ "decided": {
+  "title": "Five changes you decided on December 4",
+  "items": [
+   {
+    "name": "Softness shows on the animal",
+    "where": "step 8",
+    "state": "todo"
+   },
+   {
+    "name": "Less use to go soft",
+    "where": "step 8",
+    "state": "todo"
+   },
+   {
+    "name": "The molt's finish: press and hold an ink mark",
+    "where": "step 8",
+    "state": "todo"
+   },
+   {
+    "name": "Every molt of the second life has handles",
+    "where": "step 6: built and tested in the working copy, not yet on your phone",
+    "state": "part"
+   },
+   {
+    "name": "Each water asks its question in the first twenty seconds",
+    "where": "puddle in step 6, pond in step 7",
+    "state": "part"
+   }
+  ]
+ },
+ "ahead": {
+  "note": "Machine hours, estimated from how long steps 4 and 5 took. They only pass while the Mac is awake.",
+  "items": [
+   {
+    "label": "Step 6, the rest",
+    "hours": 7
+   },
+   {
+    "label": "Step 7",
+    "hours": 9
+   },
+   {
+    "label": "Step 8",
+    "hours": 9
+   },
+   {
+    "label": "Report and final install",
+    "hours": 1
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "id": "aim",
+   "when": "now",
+   "title": "Dart direction",
+   "context": "On your phone the dart went opposite to your pull. The default is push to aim; the debug panel's Aim switch was probably standing on Slingshot.",
+   "options": [
+    "Switching to Push to aim fixed it",
+    "It was already on Push to aim, so it is a bug",
+    "Not tried yet"
+   ]
+  },
+  {
+   "id": "heir",
+   "when": "now",
+   "title": "The heir that looks like the founder",
+   "context": "The second life's hatchling must look different from the first within ten seconds. One case fails: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt.",
+   "options": [
+    "Show leg buds from hatching",
+    "Give the puddle's mate a trait that shows at hatching",
+    "Leave it, it is a rare case",
+    "Show me pictures first"
+   ]
+  },
+  {
+   "id": "arc",
+   "when": "now",
+   "title": "The pond child's longer dart",
+   "context": "By the second builder's measurements, a pond child's full dart reaches 141 mm where the founder's reached 100. The view stands back to keep the landing on the screen, so on the glass the arc is only 2 percent longer. Against the animal's own body it is 8.4 lengths, where the founder's was 6.8.",
+   "options": [
+    "Fine: the body's proportions carry it",
+    "Make the longer reach show on the glass",
+    "Show me pictures first"
+   ]
+  },
+  {
+   "id": "soft",
+   "when": "now",
+   "title": "How soft, how fast",
+   "context": "You decided that an ordinary stage should leave the most-used part about half soft. To set the numbers from how a person plays, the game's own session log would be copied off your phone.",
+   "options": [
+    "Yes, copy the log when the phone is plugged in",
+    "No, tune it from scripted clumsy thumbs"
+   ]
+  },
+  {
+   "id": "wrigglers",
+   "when": "now",
+   "title": "Wrigglers up close",
+   "context": "Swimming straight at a wriggler and coiling beside it always fails. Only the long shot from outside its view lands, which you found by yourself.",
+   "options": [
+    "Keep it: the long shot is the skill",
+    "Forgive a careful close approach",
+    "Measure with clumsy scripted thumbs, then decide"
+   ]
+  },
+  {
+   "id": "puddle-view",
+   "when": "now",
+   "title": "The puddle's view",
+   "context": "The puddle's whole edge and its cracked mud are in view when you wake. Next, step 6's third builder makes the first touch ease in to the animal's own view, because in the whole-puddle view the hatchling is a third of its size in the first life.",
+   "options": [
+    "Good",
+    "Keep the whole puddle in view all life",
+    "Show me both"
+   ]
+  },
+  {
+   "id": "recoil",
+   "when": "feel",
+   "title": "Recoil",
+   "context": "After a dart there is a quarter-second recoil. As built, a new lean or coil cuts it short, so a second flick never waits.",
+   "options": [
+    "Keep",
+    "Let the recoil always run its course"
+   ]
+  },
+  {
+   "id": "jaw",
+   "when": "feel",
+   "title": "Jaw softness",
+   "context": "One bounce off the fat snail softens the jaw. Three hard strikes make it half soft, where the brief's first guess was six.",
+   "options": [
+    "Keep three",
+    "Back to six",
+    "Retune it in the tuning pass"
+   ]
+  },
+  {
+   "id": "home-bar",
+   "when": "feel",
+   "title": "The home indicator",
+   "context": "The game holds off the bottom-edge system gesture, which leaves a dimmed home bar on screen, so a stray thumb cannot end the session.",
+   "options": [
+    "Keep",
+    "Let the system gesture through"
+   ]
+  },
+  {
+   "id": "mate",
+   "when": "feel",
+   "title": "The mate",
+   "context": "At the puddle the mate is hard to tell from you by colour. At the pond, for most of its approach, it is a speck a few points long.",
+   "options": [
+    "Fine as it is",
+    "Make the mate stand out more",
+    "Bring its approach closer"
+   ]
+  },
+  {
+   "id": "nibble",
+   "when": "feel",
+   "title": "A nibble in the hand",
+   "context": "Grazing has no haptic. A light nibble could say it is working. The brief's haptic list does not have one.",
+   "options": [
+    "Add a light nibble",
+    "Keep it to the eye"
+   ]
+  },
+  {
+   "id": "sound",
+   "when": "feel",
+   "title": "Sound levels",
+   "context": "The sound's levels were set from offline renders and measurement. Your ears on the phone are the first real check.",
+   "options": [
+    "Fine",
+    "Too quiet",
+    "Too loud"
+   ]
+  },
+  {
+   "id": "next",
+   "when": "after",
+   "title": "After this milestone",
+   "context": "Everything beyond Milestone 1 is an outline in the brief. None of it gets built until you say what comes next.",
+   "options": [
+    "Decide after playing the full session",
+    "Talk it through now"
+   ]
+  }
+ ],
+ "whenLabels": {
+  "now": "Soon: these shape what gets built next",
+  "feel": "At your feel pass: these need your thumb, eye or ear",
+  "after": "After the milestone"
+ },
+ "helps": [
+  "Keep the Mac awake and plugged in. The builders stop while it sleeps.",
+  "Answer the first group of cards when you like. Nothing is blocked on them yet.",
+  "Play the build on your phone whenever you want."
+ ]
+};
