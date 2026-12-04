@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-04T23:13:07Z",
+ "generatedAt": "2026-12-04T23:23:39Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 99,
  "decisions": 622,
@@ -56,12 +56,12 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "fix",
-   "label": "Fix what the checkers confirm",
+   "label": "Three engineers, one after another: the second life's opening and the puddle's views; the heirs' bodies; the drying and the end page",
    "state": "todo"
   },
   {
    "key": "recheck",
-   "label": "Recheck, verification, commits, install",
+   "label": "The three checkers again on the fixed build; then verification, commits, install",
    "state": "todo"
   }
  ],
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Step 6 is built, verified, committed and on your phone. Three independent checkers are going over it now; what they confirm gets fixed and rechecked."
+ "note": "The three checkers found no blocker and four things to fix in step 6: the puddle's edge comes into view too late, the picture jumps as the egg breaks, the heirs look too like the founder, and the drying puddle's last water vanishes in one frame. The fixes are being built, then checked again."
 };
