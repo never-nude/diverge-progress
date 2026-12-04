@@ -44,7 +44,7 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": ""
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers are going over it; what they confirm gets fixed and rechecked."
   },
   {
    "n": 7,
@@ -111,12 +111,12 @@ window.WATERLINE_CONTENT = {
    },
    {
     "name": "Every molt of the second life has handles",
-    "where": "step 6: built and tested in the working copy, not yet on your phone",
-    "state": "part"
+    "where": "step 6: on your phone",
+    "state": "built"
    },
    {
     "name": "Each water asks its question in the first twenty seconds",
-    "where": "puddle in step 6, pond in step 7",
+    "where": "the puddle is on your phone; the pond comes in step 7",
     "state": "part"
    }
   ]
@@ -125,8 +125,8 @@ window.WATERLINE_CONTENT = {
   "note": "Machine hours, estimated from how long steps 4 and 5 took. They only pass while the Mac is awake.",
   "items": [
    {
-    "label": "Step 6, the rest",
-    "hours": 7
+    "label": "Step 6: checks, fixes, recheck",
+    "hours": 6
    },
    {
     "label": "Step 7",
@@ -158,7 +158,7 @@ window.WATERLINE_CONTENT = {
    "id": "heir",
    "when": "now",
    "title": "The heir that looks like the founder",
-   "context": "The second life's hatchling must look different from the first within ten seconds. One case fails: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt.",
+   "context": "The second life's hatchling must look different from the first within ten seconds. Measured on the simulator, a pond child's head is 11.9 points across and a puddle child's 11.6, where the founder's was 10. One case fails outright: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt.",
    "options": [
     "Show leg buds from hatching",
     "Give the puddle's mate a trait that shows at hatching",
@@ -202,11 +202,22 @@ window.WATERLINE_CONTENT = {
    "id": "puddle-view",
    "when": "now",
    "title": "The puddle's view",
-   "context": "The puddle's whole edge and its cracked mud are in view when you wake. Next, step 6's third builder makes the first touch ease in to the animal's own view, because in the whole-puddle view the hatchling is a third of its size in the first life.",
+   "context": "On your phone now. When you wake at the puddle, after the hatch and after each molt page, its whole edge and cracked mud are in view. Your first touch eases the view in over one second to the animal's own view, which follows it. In the whole-puddle view the hatchling is a third of its size in the first life.",
    "options": [
     "Good",
     "Keep the whole puddle in view all life",
-    "Show me both"
+    "Go straight to the animal's own view"
+   ]
+  },
+  {
+   "id": "end-touch",
+   "when": "now",
+   "title": "Leaving the end page",
+   "context": "The brief says any touch on the end page starts a fresh session. As built, a touch counts only once the two plates have settled, about four and a half seconds after the session ends. An earlier touch, or a thumb still down from play, does nothing, so the page cannot be dismissed unseen.",
+   "options": [
+    "Keep the settle time",
+    "Make it shorter",
+    "Any touch at any time, as the brief says"
    ]
   },
   {
