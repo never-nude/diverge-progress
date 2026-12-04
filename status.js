@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-04T22:53:06Z",
+ "generatedAt": "2026-12-04T23:13:07Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 99,
  "decisions": 622,
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "checks",
    "label": "Three independent checkers: by touch, by measurement, and by reading the brief against the build",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "fix",
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-04T22:46:47Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "Step 6 is built, verified, committed and on your phone. Three independent checkers are going over it now; what they confirm gets fixed and rechecked."
 };
