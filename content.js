@@ -1,5 +1,5 @@
 window.WATERLINE_CONTENT = {
- "title": "Waterline",
+ "title": "Diverge: Origins",
  "subtitle": "Milestone 1: where we are",
  "blurb": "A small animal's two lives, played with one thumb. This page shows what is built, what is left, and the choices still open.",
  "evidenceNote": "Simulator pictures and numbers come from scripted or staged runs. They are never play, and nothing here says how the game feels.",
