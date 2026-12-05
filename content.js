@@ -44,7 +44,7 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. The first fix is built; three more engineers follow, then the checkers again."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. The first fix is in. The second engineer is at work, two more follow, then the checkers again."
   },
   {
    "n": 7,
