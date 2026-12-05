@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T18:32:35Z",
+ "generatedAt": "2026-12-05T18:36:22Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 111,
- "decisions": 656,
- "filesInFlight": 30,
+ "commits": 120,
+ "decisions": 669,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-05T18:36:20Z"
  },
  "note": "The third fix is built and checked: the heirs' heads now draw a third wider than the founder's, under a gentler curve than the first try. It is being committed. Next: the drying and the end page, then the checkers again. Your phone still holds the build from before the fixes."
 };
