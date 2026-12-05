@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T21:27:05Z",
+ "generatedAt": "2026-12-05T21:31:10Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 120,
  "decisions": 669,
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Three of the four fixes are in: the second life's opening, the dark flash at the puddle, and the heirs' bodies, whose heads now draw a third wider than the founder's. The last engineer is on the drying and the end page; then the checkers again. Your phone holds the build from before the fixes."
+ "note": "The last fix, the drying water and the end page, is built. Five independent readers went through it and found two gaps, which are being closed before it is kept. Then the three checkers run again. Your phone holds the build from before the fixes."
 };
