@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T02:14:08Z",
+ "generatedAt": "2026-12-05T02:23:17Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 99,
  "decisions": 643,
  "filesInFlight": 50,
  "simulationTests": {
   "committed": 405,
-  "inFlight": 405
+  "inFlight": 407
  },
  "selfCheckCases": {
   "committed": 330,
-  "inFlight": 330
+  "inFlight": 336
  },
  "phone": {
   "build": "6e4f515",
@@ -56,7 +56,7 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "fix",
-   "label": "Three engineers, one after another: the second life's opening and the puddle's views; the heirs' bodies; the drying and the end page",
+   "label": "Four engineers in turn: the second life's opening; a dark flash at the puddle and the pond's opening; the heirs' bodies; the drying and the end page",
    "state": "running"
   },
   {
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The three checkers found no blocker and four things to fix in step 6: the puddle's edge comes into view too late, the picture jumps as the egg breaks, the heirs look too like the founder, and the drying puddle's last water vanishes in one frame. The fixes are being built, then checked again."
+ "note": "The first fix is built and being verified: after the eggs are laid, the thumb gets the child only once the view is out of the egg, and the puddle's whole edge is in view as the child hatches. Next: a dark flash at the puddle, the heirs' bodies, the drying and the end page. Then the checkers again."
 };
