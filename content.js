@@ -30,7 +30,7 @@ window.WATERLINE_CONTENT = {
    "name": "Emergence and the strip",
    "icon": "adult",
    "what": "Over the notch and out: the camera move, the adult's lean and leap, the horizon and its two moons, and a land gait whose feet stay planted.",
-   "result": "In scripted runs the adult's drawn feet slip about 1 percent of its body length at worst (1.04 to 1.15 in the last runs), against a bar of 3."
+   "result": "In scripted runs the adult's drawn feet slip a little over 1 percent of its body length at worst (1.0 to 1.4 in the last six runs), against a bar of 3."
   },
   {
    "n": 5,
@@ -44,7 +44,7 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. The first two fixes are in: the second life's opening, and a dark flash at the puddle. The third, the heirs' bodies, is built and at its gate, where its drawing curve is being made gentler. One more follows, then the checkers again."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. Three of the fixes are in: the second life's opening, a dark flash at the puddle, and the heirs' bodies, which are now drawn further from the founder's. The last, the drying and the end page, follows, then the checkers again."
   },
   {
    "n": 7,
@@ -158,12 +158,34 @@ window.WATERLINE_CONTENT = {
    "id": "heir",
    "when": "now",
    "title": "The heir that looks like the founder",
-   "context": "The second life's hatchling must look different from the first within ten seconds. Measured on the simulator, a pond child's head is 11.9 points across and a puddle child's 11.6, where the founder's was 10. One case fails outright: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt.",
+   "context": "The second life's hatchling must look different from the first within ten seconds. The drawing now exaggerates what a body has gained: measured on the simulator, a pond child's head is 13.4 points across and a puddle child's 13.5, where the founder's is 10.1. One case is as it was: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt, so that hatchling is still drawn as the founder.",
    "options": [
     "Show leg buds from hatching",
     "Give the puddle's mate a trait that shows at hatching",
     "Leave it, it is a rare case",
     "Show me pictures first"
+   ]
+  },
+  {
+   "id": "late-pulls",
+   "when": "now",
+   "title": "Early gains drawn larger, late gains smaller",
+   "context": "To make a first gain show, the drawing now stretches what lies near the founder's body and squeezes what lies near the top of each part, while both ends stay drawn where they were. The price: a pull on a part that is already large moves little on the molt page. Worked from the curve, eight pulls move their handle less than a point and a half, and two adults near the top of a part are drawn about half as far apart as their numbers.",
+   "options": [
+    "Fine: the first gains matter most",
+    "Give a late pull a floor, so it always shows",
+    "Show me pictures first"
+   ]
+  },
+  {
+   "id": "larva-feet",
+   "when": "now",
+   "title": "The larva's feet on the basin's bed",
+   "context": "The bar of 3 percent for planted feet was set for animals on land, and the adult, the mate and the former self are under it. A larva with legs walks the basin's bed under water, where no bar was ever set. In six scripted runs on the simulator its worst drawn stance read 0.6 to 5.3 percent of its body length. Whether its pad can be seen sliding is on the tuning pass's list.",
+   "options": [
+    "Hold the larva to the same 3 percent",
+    "No bar under water",
+    "Look at it in the tuning pass, then decide"
    ]
   },
   {
