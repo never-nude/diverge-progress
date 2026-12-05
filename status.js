@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T01:53:36Z",
+ "generatedAt": "2026-12-05T02:14:08Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 99,
- "decisions": 622,
- "filesInFlight": 47,
+ "decisions": 643,
+ "filesInFlight": 50,
  "simulationTests": {
   "committed": 405,
   "inFlight": 405
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-05T01:53:21Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "The three checkers found no blocker and four things to fix in step 6: the puddle's edge comes into view too late, the picture jumps as the egg breaks, the heirs look too like the founder, and the drying puddle's last water vanishes in one frame. The fixes are being built, then checked again."
 };
