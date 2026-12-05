@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T15:16:01Z",
+ "generatedAt": "2026-12-05T15:17:16Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 111,
  "decisions": 656,
@@ -10,7 +10,7 @@ window.WATERLINE_STATUS = {
  },
  "selfCheckCases": {
   "committed": 341,
-  "inFlight": 341
+  "inFlight": 343
  },
  "phone": {
   "build": "6e4f515",
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The second fix is in: the dark flash at the puddle is mended at its cause, and the pond's view now rests just before the thumb gets the child. The third engineer is on the heirs' bodies. Next: the drying and the end page, then the checkers. Your phone still holds the build from before the fixes."
+ "note": "The third fix is built: the heirs' heads now draw a third wider than the founder's. A review found the curve left later molt pulls showing almost nothing, so a gentler one is going in before it is committed. Next: the drying and the end page. Your phone still holds the build from before the fixes."
 };
