@@ -51,7 +51,7 @@ window.WATERLINE_CONTENT = {
    "name": "Company and danger",
    "icon": "lurker",
    "what": "Siblings, and death as a drift to a living sibling. Then the lurker in the pond, the visitor on the rim, and the wader.",
-   "result": "The rules are written and tested in a separate copy, kept out of the game until the part you see is built."
+   "result": "The rules are written and tested in a separate copy, kept out of the game until the part you see is built. The plan for that part was made on December 5: twenty-one jobs, in an order that never puts a danger you cannot see into a build on your phone."
   },
   {
    "n": 8,
@@ -122,19 +122,19 @@ window.WATERLINE_CONTENT = {
   ]
  },
  "ahead": {
-  "note": "Machine hours, estimated from how long steps 4 and 5 took. They only pass while the Mac is awake.",
+  "note": "Machine hours. Step 7's figure comes from its plan: twenty-one jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
     "label": "Step 6: fixes, recheck",
-    "hours": 11
+    "hours": 12
    },
    {
     "label": "Step 7",
-    "hours": 9
+    "hours": 90
    },
    {
-    "label": "Step 8",
-    "hours": 9
+    "label": "Step 8 (not planned yet)",
+    "hours": 30
    },
    {
     "label": "Report and final install",
@@ -302,6 +302,7 @@ window.WATERLINE_CONTENT = {
  "helps": [
   "Keep the Mac awake and plugged in. The builders stop while it sleeps.",
   "Answer the first group of cards when you like. Nothing is blocked on them yet.",
-  "Play the build on your phone whenever you want."
+  "Play the build on your phone whenever you want.",
+  "Step 7 will want your phone left alone, plugged in and unlocked, about four times, for scripted measuring runs of 11 to 25 minutes. You will be asked first each time."
  ]
 };
