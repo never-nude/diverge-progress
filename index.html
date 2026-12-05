@@ -6,7 +6,24 @@
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Waterline: where we are</title>
+<title>Diverge: Origins, where we are</title>
+<meta name="description" content="The progress page for Milestone 1 of an iPhone game about a small animal's two lives: what is built, what is left, and the choices still open.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diverge: Origins">
+<meta property="og:description" content="The progress page for Milestone 1 of an iPhone game about a small animal's two lives: what is built, what is left, and the choices still open.">
+<meta property="og:url" content="https://never-nude.github.io/diverge-progress/">
+<meta property="og:image" content="https://never-nude.github.io/diverge-progress/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A paper card with the name Diverge: Origins. A sketched Frillfin stands on the paper above the water; its egg and its hatchling are in the water below.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Diverge: Origins">
+<meta name="twitter:description" content="The progress page for Milestone 1 of an iPhone game about a small animal's two lives: what is built, what is left, and the choices still open.">
+<meta name="twitter:image" content="https://never-nude.github.io/diverge-progress/card.png">
+<meta name="twitter:image:alt" content="A paper card with the name Diverge: Origins. A sketched Frillfin stands on the paper above the water; its egg and its hatchling are in the water below.">
+<link rel="icon" type="image/png" sizes="64x64" href="icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <script src="content.js" onerror="window.__contentFailed=true"></script>
 <script src="status.js" onerror="window.__statusFailed=true"></script>
 <style>
@@ -56,7 +73,7 @@ svg{overflow:visible}
 /* cover */
 .cover{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "art" "text";gap:4px;align-items:center;min-height:100%}
 .c-title{grid-area:title}.cover-art{grid-area:art}.c-text{grid-area:text}
-.cover h1{font-size:clamp(46px,11vw,92px);letter-spacing:.01em;font-weight:600}
+.cover h1{font-size:clamp(30px,10vw,76px);letter-spacing:.01em;font-weight:600;overflow-wrap:normal}
 .cover .sub{font-family:var(--serif);font-style:italic;font-size:clamp(19px,3.4vw,26px);color:var(--ink-soft);margin:4px 0 12px}
 .cover .blurb{font-family:var(--serif);font-size:18px;max-width:30em;margin:0 0 14px}
 .cover-art{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;padding:6px 0 10px}
@@ -67,7 +84,7 @@ svg{overflow:visible}
 .stamp .dot{width:8px;height:8px;border-radius:50%;background:var(--jade);flex:none}
 .stamp.stale .dot{background:var(--coral)}
 .stamp.missing .dot{background:transparent;border:1.5px solid var(--graphite)}
-@media (min-width:760px){.cover{grid-template-columns:1.1fr .9fr;grid-template-areas:"title art" "text art";gap:6px 28px;align-content:center}.c-title{align-self:end}.c-text{align-self:start}.cover-art .animal-btn{width:min(24vw,230px)}.cover-art .egg-art{width:110px;align-self:flex-start}}
+@media (min-width:760px){.cover{grid-template-columns:1.1fr .9fr;grid-template-areas:"title art" "text art";gap:6px 28px;align-content:center}.c-title{align-self:end}.c-text{align-self:start}.cover-art .animal-btn{width:min(24vw,230px)}.cover-art .egg-art{width:110px;align-self:flex-start}.cover h1{font-size:min(92px,9.6vw)}}
 
 /* the animal as a button */
 .animal-btn{background:none;border:0;padding:0;margin:0;cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
@@ -930,7 +947,7 @@ function trackHTML(stages) {
 
 /* ---------- slide 1: cover ---------- */
 function renderCover() {
-  var t = (C && C.title) || 'Waterline';
+  var t = (C && C.title) || 'Diverge: Origins';
   $('s1').innerHTML = '<div class="inner cover"><div class="c-title">' + notice('c') +
     '<h1>' + esc(t) + '</h1>' + (C && C.subtitle ? '<p class="sub">' + esc(C.subtitle) + '</p>' : '') + '</div>' +
     '<div class="cover-art">' + critterButton({ stage: 2, tail: 0.55, legs: 0.45, jaw: 0.45, size: 1, clay: 0.45 }, 'The Frillfin, drawn in pencil and inked. Choose it and it darts.', '', 8, 0, 'play') +
