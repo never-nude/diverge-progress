@@ -44,14 +44,14 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. The first fix is in. The second engineer is at work, two more follow, then the checkers again."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. The first two fixes are in: the second life's opening, and a dark flash at the puddle. The third engineer is at work on the heirs' bodies, one more follows, then the checkers again."
   },
   {
    "n": 7,
    "name": "Company and danger",
    "icon": "lurker",
    "what": "Siblings, and death as a drift to a living sibling. Then the lurker in the pond, the visitor on the rim, and the wader.",
-   "result": "The rules are written and tested in a separate copy, kept out of the game until the part you see is built. The plan for that part was made on December 5: twenty-one jobs, in an order that never puts a danger you cannot see into a build on your phone."
+   "result": "The rules are written and tested in a separate copy, kept out of the game until the part you see is built. The plan for that part was made on December 5: twenty-two jobs, in an order that never puts a danger you cannot see into a build on your phone."
   },
   {
    "n": 8,
@@ -122,15 +122,15 @@ window.WATERLINE_CONTENT = {
   ]
  },
  "ahead": {
-  "note": "Machine hours. Step 7's figure comes from its plan: twenty-one jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
+  "note": "Machine hours. Step 7's figure comes from its plan: twenty-two jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
     "label": "Step 6: fixes, recheck",
-    "hours": 12
+    "hours": 9
    },
    {
     "label": "Step 7",
-    "hours": 90
+    "hours": 93
    },
    {
     "label": "Step 8 (not planned yet)",
