@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T06:54:12Z",
+ "generatedAt": "2026-12-05T07:01:36Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 106,
  "decisions": 643,
  "filesInFlight": 0,
  "simulationTests": {
-  "committed": 405,
+  "committed": 407,
   "inFlight": 407
  },
  "selfCheckCases": {
-  "committed": 330,
+  "committed": 336,
   "inFlight": 336
  },
  "phone": {
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-05T07:01:31Z"
  },
- "note": "The first fix is built and being verified: after the eggs are laid, the thumb gets the child only once the view is out of the egg, and the puddle's whole edge is in view as the child hatches. Next: a dark flash at the puddle, the heirs' bodies, the drying and the end page. Then the checkers again."
+ "note": "The first fix is in: after the eggs are laid, the thumb gets the child only once the view is out of the egg, and the puddle's whole edge is in view as the child hatches. The second engineer is on a dark flash at the puddle. Next: the heirs' bodies, the drying, the end page, then the checkers."
 };
