@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T12:58:14Z",
+ "generatedAt": "2026-12-05T13:35:36Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 111,
  "decisions": 656,
- "filesInFlight": 0,
+ "filesInFlight": 8,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
@@ -67,7 +67,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-05T12:58:13Z"
+  "lastActivityAt": "2026-12-05T13:35:23Z"
  },
  "note": "The second fix is in: the dark flash at the puddle is mended at its cause, and the pond's view now rests just before the thumb gets the child. The third engineer is on the heirs' bodies. Next: the drying and the end page, then the checkers. Your phone still holds the build from before the fixes."
 };
