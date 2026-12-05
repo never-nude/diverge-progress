@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T12:53:27Z",
+ "generatedAt": "2026-12-05T12:58:14Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 106,
- "decisions": 654,
- "filesInFlight": 23,
+ "commits": 111,
+ "decisions": 656,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
  },
  "selfCheckCases": {
-  "committed": 336,
+  "committed": 341,
   "inFlight": 341
  },
  "phone": {
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-05T12:58:13Z"
  },
- "note": "The second fix is built and has passed its checks: the dark flash at the puddle is mended at its cause, and the pond's view now rests just before the thumb gets the child. Its evidence is being tidied before it is committed. Next: the heirs' bodies, the drying, the end page, then the checkers."
+ "note": "The second fix is in: the dark flash at the puddle is mended at its cause, and the pond's view now rests just before the thumb gets the child. The third engineer is on the heirs' bodies. Next: the drying and the end page, then the checkers. Your phone still holds the build from before the fixes."
 };
