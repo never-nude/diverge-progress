@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T21:07:00Z",
+ "generatedAt": "2026-12-05T21:27:05Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 120,
  "decisions": 669,
@@ -57,7 +57,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "fix",
    "label": "Four engineers in turn: the second life's opening; a dark flash at the puddle and the pond's opening; the heirs' bodies; the drying and the end page",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "recheck",
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-05T21:07:00Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "Three of the four fixes are in: the second life's opening, the dark flash at the puddle, and the heirs' bodies, whose heads now draw a third wider than the founder's. The last engineer is on the drying and the end page; then the checkers again. Your phone holds the build from before the fixes."
 };
