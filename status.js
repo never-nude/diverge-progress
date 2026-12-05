@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T08:12:21Z",
+ "generatedAt": "2026-12-05T08:32:25Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 106,
  "decisions": 643,
- "filesInFlight": 0,
+ "filesInFlight": 3,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
@@ -67,7 +67,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-05T08:11:42Z"
+  "lastActivityAt": "2026-12-05T08:32:20Z"
  },
  "note": "The first fix is in: after the eggs are laid, the thumb gets the child only once the view is out of the egg, and the puddle's whole edge is in view as the child hatches. The second engineer is on a dark flash at the puddle. Next: the heirs' bodies, the drying, the end page, then the checkers."
 };
