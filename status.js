@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-05T20:26:50Z",
+ "generatedAt": "2026-12-05T20:46:55Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 120,
  "decisions": 669,
- "filesInFlight": 18,
+ "filesInFlight": 19,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
@@ -67,7 +67,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-05T20:26:47Z"
+  "lastActivityAt": "2026-12-05T20:46:42Z"
  },
  "note": "Three of the four fixes are in: the second life's opening, the dark flash at the puddle, and the heirs' bodies, whose heads now draw a third wider than the founder's. The last engineer is on the drying and the end page; then the checkers again. Your phone holds the build from before the fixes."
 };
