@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T01:46:05Z",
+ "generatedAt": "2026-12-06T01:46:16Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 127,
  "decisions": 688,
@@ -9,7 +9,7 @@ window.WATERLINE_STATUS = {
   "inFlight": 407
  },
  "selfCheckCases": {
-  "committed": 345,
+  "committed": 353,
   "inFlight": 353
  },
  "phone": {
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The final check of the whole build passed in full, and a filmed run on the simulator shows the last water of the puddle easing out with no cut. Four readers are checking the write-up now. Then it is kept and the three checkers run again. Your phone holds the build from before the fixes."
+ "note": "The last part of the fixes is kept: the puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The whole build passed every check. Next the three checkers go over it again. Your phone holds the build from before the fixes for now."
 };
