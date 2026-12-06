@@ -44,7 +44,7 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers go over the fixed build next."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers then went over the fixed build and found no blocker, and two things to fix: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is being made, with two reviewers after it."
   },
   {
    "n": 7,
@@ -125,8 +125,8 @@ window.WATERLINE_CONTENT = {
   "note": "Machine hours. Step 7's figure comes from its plan: twenty-two jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
-    "label": "Step 6: recheck",
-    "hours": 3
+    "label": "Step 6: a fifth fix and its review",
+    "hours": 6
    },
    {
     "label": "Step 7",
