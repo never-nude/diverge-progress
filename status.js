@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T11:11:35Z",
+ "generatedAt": "2026-12-06T11:20:28Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 133,
  "decisions": 707,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 370
  },
  "phone": {
-  "build": "ae600d3",
-  "installedAt": "2026-12-06T01:47:00Z",
-  "holds": "everything through step 6 with all four of its fixes: the second life in both waters, the three endings and the end page"
+  "build": "ae27979",
+  "installedAt": "2026-12-06T11:20:04Z",
+  "holds": "everything through step 6 with all five of its fixes: the second life in both waters, the three endings and the end page"
  },
  "steps": {
   "1": "done",
@@ -72,12 +72,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "guard",
    "label": "One small job: a guard on the line where the second-finger race lived, and its check; then commits and the install",
-   "state": "todo"
+   "state": "running"
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-06T11:20:10Z"
  },
- "note": "The fifth fix is committed: a thumb on the glass when a molt page falls away now steers from that moment. Reviewers found a second-finger race in it; it is fixed and checked again. The computer is on battery, nearly empty, so one small job, the phone install and step 7 wait until it is plugged in."
+ "note": "The fifth fix is on your phone: a thumb on the glass when a molt page falls away now steers from that moment, with no need to lift. One small job is running now, a guard on the line where a second-finger race lived, with its own check. Step 7 starts after it."
 };
