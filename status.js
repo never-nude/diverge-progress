@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T12:38:59Z",
+ "generatedAt": "2026-12-06T13:04:20Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 133,
- "decisions": 707,
- "filesInFlight": 7,
+ "decisions": 713,
+ "filesInFlight": 9,
  "simulationTests": {
   "committed": 411,
   "inFlight": 411
@@ -77,7 +77,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-06T12:38:58Z"
+  "lastActivityAt": "2026-12-06T13:02:04Z"
  },
  "note": "The fifth fix is on your phone: a thumb on the glass when a molt page falls away now steers from that moment, with no need to lift. One small job is running now, a guard on the line where a second-finger race lived, with its own check. Step 7 starts after it."
 };
