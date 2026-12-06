@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T00:22:55Z",
+ "generatedAt": "2026-12-06T00:32:10Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 120,
  "decisions": 669,
- "filesInFlight": 33,
+ "filesInFlight": 35,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
  },
  "selfCheckCases": {
   "committed": 345,
-  "inFlight": 345
+  "inFlight": 353
  },
  "phone": {
   "build": "6e4f515",
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The last fix, the drying water and the end page, is built. Five independent readers went through it and found two gaps, which are being closed before it is kept. Then the three checkers run again. Your phone holds the build from before the fixes."
+ "note": "The two gaps the readers found in the last fix are closed, and three more readers found nothing serious. A final check of the whole build is running now. Then it is kept and the three checkers run again. Your phone holds the build from before the fixes."
 };
