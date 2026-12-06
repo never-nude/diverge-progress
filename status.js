@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T09:31:10Z",
+ "generatedAt": "2026-12-06T09:39:57Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 127,
+ "commits": 133,
  "decisions": 707,
- "filesInFlight": 21,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 407,
-  "inFlight": 407
+  "committed": 411,
+  "inFlight": 411
  },
  "selfCheckCases": {
-  "committed": 353,
-  "inFlight": 353
+  "committed": 370,
+  "inFlight": 370
  },
  "phone": {
   "build": "ae600d3",
@@ -67,12 +67,17 @@ window.WATERLINE_STATUS = {
   {
    "key": "fix5",
    "label": "A fifth fix from what the checkers found, two reviewers, anything they confirm settled and checked again; then verification, commits, install",
-   "state": "running"
+   "state": "done"
+  },
+  {
+   "key": "guard",
+   "label": "One small job: a guard on the line where the second-finger race lived, and its check; then commits and the install",
+   "state": "todo"
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-06T09:30:55Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The three checkers found no blocker in the fixed build, and two things worth fixing: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is under way, with two reviewers after it. Step 7 follows."
+ "note": "The fifth fix is committed: a thumb on the glass when a molt page falls away now steers from that moment. Reviewers found a second-finger race in it; it is fixed and checked again. The computer is on battery, nearly empty, so one small job, the phone install and step 7 wait until it is plugged in."
 };
