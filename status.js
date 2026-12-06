@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T01:23:11Z",
+ "generatedAt": "2026-12-06T01:30:25Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 120,
- "decisions": 669,
- "filesInFlight": 35,
+ "decisions": 688,
+ "filesInFlight": 36,
  "simulationTests": {
   "committed": 407,
   "inFlight": 407
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The two gaps the readers found in the last fix are closed, and three more readers found nothing serious. A final check of the whole build is running now. Then it is kept and the three checkers run again. Your phone holds the build from before the fixes."
+ "note": "The final check of the whole build passed in full, and a filmed run on the simulator shows the last water of the puddle easing out with no cut. Four readers are checking the write-up now. Then it is kept and the three checkers run again. Your phone holds the build from before the fixes."
 };
