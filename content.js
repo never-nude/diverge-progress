@@ -44,7 +44,7 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers then went over the fixed build and found no blocker, and two things to fix: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is being made, with two reviewers after it."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers then went over the fixed build and found no blocker, and two things to fix: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is in: a thumb on the glass when a molt page falls away now steers from that moment. Its two reviewers found a second-finger race in it, which was fixed and checked again. One small job is left, a guard on the line where that race lived, and then the install."
   },
   {
    "n": 7,
@@ -125,8 +125,8 @@ window.WATERLINE_CONTENT = {
   "note": "Machine hours. Step 7's figure comes from its plan: twenty-two jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
-    "label": "Step 6: a fifth fix and its review",
-    "hours": 6
+    "label": "Step 6: one small guard job and its check",
+    "hours": 2
    },
    {
     "label": "Step 7",
@@ -240,6 +240,27 @@ window.WATERLINE_CONTENT = {
     "Good",
     "Hold the inked plates a moment longer after a quick tap",
     "Any touch at any time, as the brief says"
+   ]
+  },
+  {
+   "id": "held-thumb",
+   "when": "feel",
+   "title": "A thumb held through a molt page",
+   "context": "In the next build for your phone. If your thumb is on the glass when a molt page falls away, it steers from that moment, starting from where it is, so you can drag straight into a lean without lifting. A still thumb does nothing. Before, a thumb put down while the page was finishing did nothing until it was lifted and put down again.",
+   "options": [
+    "Good",
+    "Back to lifting and touching again"
+   ]
+  },
+  {
+   "id": "egg-hold",
+   "when": "feel",
+   "title": "Five seconds in the egg",
+   "context": "After the pass into the egg, nothing answers your thumb for five seconds while the view comes out of the egg to the new life at rest. Before the fixes it was one second. Those seconds come out of the second life: 295 of its 300 seconds are yours in the pond, and 265 before the puddle dries.",
+   "options": [
+    "Good",
+    "Shorten the way out of the egg",
+    "Start the second life's clocks when control comes back"
    ]
   },
   {
