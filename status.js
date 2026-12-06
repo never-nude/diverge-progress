@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T04:58:52Z",
+ "generatedAt": "2026-12-06T05:04:08Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 127,
  "decisions": 688,
@@ -67,12 +67,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "fix5",
    "label": "A fifth fix from what the checkers found, two reviewers, anything they confirm settled and checked again; then verification, commits, install",
-   "state": "todo"
+   "state": "running"
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-06T05:01:50Z"
  },
  "note": "The three checkers found no blocker in the fixed build, and two things worth fixing: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is under way, with two reviewers after it. Step 7 follows."
 };
