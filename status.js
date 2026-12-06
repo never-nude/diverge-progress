@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T01:46:16Z",
+ "generatedAt": "2026-12-06T01:48:04Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 127,
  "decisions": 688,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 353
  },
  "phone": {
-  "build": "6e4f515",
-  "installedAt": "2026-12-04T21:44:00Z",
-  "holds": "everything through step 6: the second life in both waters, the three endings and the end page"
+  "build": "ae600d3",
+  "installedAt": "2026-12-06T01:47:00Z",
+  "holds": "everything through step 6 with all four of its fixes: the second life in both waters, the three endings and the end page"
  },
  "steps": {
   "1": "done",
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The last part of the fixes is kept: the puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The whole build passed every check. Next the three checkers go over it again. Your phone holds the build from before the fixes for now."
+ "note": "All four fixes of step 6 are in, and the fixed build is on your phone: the puddle's last water eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers go over it again next. Step 7 starts when they are done."
 };
