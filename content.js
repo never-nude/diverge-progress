@@ -44,7 +44,7 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. Three of the fixes are in: the second life's opening, a dark flash at the puddle, and the heirs' bodies, which are now drawn further from the founder's. The last, the drying and the end page, follows, then the checkers again."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers go over the fixed build next."
   },
   {
    "n": 7,
@@ -125,8 +125,8 @@ window.WATERLINE_CONTENT = {
   "note": "Machine hours. Step 7's figure comes from its plan: twenty-two jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
-    "label": "Step 6: fixes, recheck",
-    "hours": 9
+    "label": "Step 6: recheck",
+    "hours": 3
    },
    {
     "label": "Step 7",
@@ -235,10 +235,10 @@ window.WATERLINE_CONTENT = {
    "id": "end-touch",
    "when": "now",
    "title": "Leaving the end page",
-   "context": "The brief says any touch on the end page starts a fresh session. As built, a touch counts only once the two plates have settled, about four and a half seconds after the session ends. An earlier touch, or a thumb still down from play, does nothing, so the page cannot be dismissed unseen.",
+   "context": "On your phone now. The brief says any touch on the end page starts a fresh session. As built, a touch counts as soon as the paper is fully up: about two and a half seconds after the session ends, or one and a half after a dried puddle's white. Lifting it takes the page away, but never before the two plates have inked. So a quick tap just as the paper arrives leaves about a second later, with the plates whole for only a moment. An earlier touch, or a thumb still down from play, does nothing.",
    "options": [
-    "Keep the settle time",
-    "Make it shorter",
+    "Good",
+    "Hold the inked plates a moment longer after a quick tap",
     "Any touch at any time, as the brief says"
    ]
   },
