@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T23:09:38Z",
+ "generatedAt": "2026-12-07T23:23:54Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 149,
- "decisions": 754,
- "filesInFlight": 15,
+ "commits": 153,
+ "decisions": 759,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 451,
   "inFlight": 451
  },
  "selfCheckCases": {
-  "committed": 377,
-  "inFlight": 377
+  "committed": 384,
+  "inFlight": 384
  },
  "phone": {
   "build": "d51f57e",
@@ -51,8 +51,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-07T23:09:12Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "Step 7's first job is done: the tested rules for company and danger are in the game, every danger held off. Running now: drawing the eleven siblings and six strangers with poses, molts, skins and climbers of their own. First to try on your phone: checkpoint A, siblings and strangers."
+ "note": "Checkpoint A's two jobs are done: the eleven siblings and six strangers hatch, graze, molt, leave skins and climb out, every danger still held off. Running now: one independent check of the checkpoint. If it finds no blocker, the build goes on your phone."
 };
