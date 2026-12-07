@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T01:55:09Z",
+ "generatedAt": "2026-12-07T02:05:36Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 136,
  "decisions": 716,
- "filesInFlight": 0,
+ "filesInFlight": 1,
  "simulationTests": {
   "committed": 411,
   "inFlight": 411
@@ -82,7 +82,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T01:55:09Z"
+  "lastActivityAt": "2026-12-07T02:04:50Z"
  },
  "note": "The guard is committed: the self-check now drives the game's own touch line, 372 cases. Its check found one more unguarded line on the same path, so one more job is running: a guard for it, and a table of every line on that path with the case that holds it. Step 7 starts after it."
 };
