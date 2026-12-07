@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T18:13:01Z",
+ "generatedAt": "2026-12-07T18:14:28Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 142,
  "decisions": 728,
@@ -23,71 +23,36 @@ window.WATERLINE_STATUS = {
   "3": "done",
   "4": "done",
   "5": "done",
-  "6": "now",
-  "7": "todo",
+  "6": "done",
+  "7": "now",
   "8": "todo",
   "finish": "todo"
  },
  "stages": [
   {
-   "key": "waters",
-   "label": "Builder 1: each water under its surface, the shrinking puddle, the former self",
-   "state": "done"
-  },
-  {
-   "key": "ends",
-   "label": "Builder 2: the inherited body, the molt page in life two, the three endings, the end page",
-   "state": "done"
-  },
-  {
-   "key": "view",
-   "label": "Builder 3: the puddle's views, the whole puddle on waking and the animal's own view for play",
-   "state": "done"
-  },
-  {
-   "key": "verify",
-   "label": "Verification, commits, install on the phone",
-   "state": "done"
-  },
-  {
-   "key": "checks",
-   "label": "Three independent checkers: by touch, by measurement, and by reading the brief against the build",
-   "state": "done"
-  },
-  {
-   "key": "fix",
-   "label": "Four engineers in turn: the second life's opening; a dark flash at the puddle and the pond's opening; the heirs' bodies; the drying and the end page",
-   "state": "done"
-  },
-  {
-   "key": "recheck",
-   "label": "The three checkers again on the fixed build",
-   "state": "done"
-  },
-  {
-   "key": "fix5",
-   "label": "A fifth fix from what the checkers found, two reviewers, anything they confirm settled and checked again; then verification, commits, install",
-   "state": "done"
-  },
-  {
-   "key": "guard",
-   "label": "One small job: a guard on the line where the second-finger race lived, and its check; then commits",
-   "state": "done"
-  },
-  {
-   "key": "stepping",
-   "label": "One more small job: one stepping function for the game and its self-check, and its check, which found more touch lines to guard",
-   "state": "done"
-  },
-  {
-   "key": "lines",
-   "label": "The last of step 6: a case for every line of the touch path, swept by a script; the evidence; an independent check; then commits and the install",
+   "key": "a",
+   "label": "Checkpoint A, company: the rules joined with every danger held off; eleven siblings and six strangers drawn; one independent check; install",
    "state": "running"
+  },
+  {
+   "key": "b",
+   "label": "Checkpoint B, death as drift: when you are taken you go on as a sibling; the lurker in plain form; one check; install",
+   "state": "todo"
+  },
+  {
+   "key": "c",
+   "label": "Checkpoint C, the lurker: its full body and shadow, and the pond's first twenty seconds; one check; install",
+   "state": "todo"
+  },
+  {
+   "key": "d",
+   "label": "Checkpoint D, the rim visitor and the wader; the step's documents; one check; install",
+   "state": "todo"
   }
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T18:06:30Z"
+  "lastActivityAt": "2026-12-07T18:14:27Z"
  },
- "note": "A new build is on your phone. It plays the same as the last one: the new work is all checks on the touch path. Step 6's last independent check is still running; its minor findings will be written down for later, not chased. Step 7 is being re-cut into a few playable checkpoints for you to try."
+ "note": "Step 6 is closed and its build is on your phone; it plays the same as the last one. Step 7 has begun, re-cut into four playable checkpoints. Running now: joining the tested rules for company and danger into the game, every danger held off. First to try: checkpoint A, siblings and strangers."
 };
