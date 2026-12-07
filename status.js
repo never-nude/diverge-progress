@@ -1,20 +1,20 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T17:36:08Z",
+ "generatedAt": "2026-12-07T17:56:33Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 136,
- "decisions": 726,
- "filesInFlight": 13,
+ "commits": 140,
+ "decisions": 727,
+ "filesInFlight": 4,
  "simulationTests": {
   "committed": 411,
   "inFlight": 411
  },
  "selfCheckCases": {
-  "committed": 372,
+  "committed": 376,
   "inFlight": 376
  },
  "phone": {
-  "build": "8f3fa75",
-  "installedAt": "2026-12-07T06:07:04Z",
+  "build": "d51f57e",
+  "installedAt": "2026-12-07T17:55:40Z",
   "holds": "everything through step 6 with all five of its fixes: the second life in both waters, the three endings and the end page"
  },
  "steps": {
@@ -87,7 +87,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T17:28:06Z"
+  "lastActivityAt": "2026-12-07T17:56:29Z"
  },
- "note": "The computer's battery ran flat overnight, so work stopped from about 4 a.m. until it was plugged in late this morning. Since then the touch-line cases and the scripted sweep have finished: 115 faults tried one at a time. Running now: the evidence, then an independent check. Step 7 starts after it."
+ "note": "A new build is on your phone. It plays the same as the last one: the new work is all checks on the touch path. Step 6's last independent check is still running; its minor findings will be written down for later, not chased. Step 7 is being re-cut into a few playable checkpoints for you to try."
 };
