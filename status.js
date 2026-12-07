@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T21:49:17Z",
+ "generatedAt": "2026-12-07T22:03:24Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 142,
- "decisions": 744,
- "filesInFlight": 46,
+ "commits": 148,
+ "decisions": 745,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 411,
-  "inFlight": 411
+  "committed": 451,
+  "inFlight": 451
  },
  "selfCheckCases": {
-  "committed": 376,
-  "inFlight": 376
+  "committed": 377,
+  "inFlight": 377
  },
  "phone": {
   "build": "d51f57e",
@@ -54,5 +54,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Step 6 is closed and its build is on your phone; it plays the same as the last one. Step 7 has begun, re-cut into four playable checkpoints. Running now: joining the tested rules for company and danger into the game, every danger held off. First to try: checkpoint A, siblings and strangers."
+ "note": "Step 7's first job is done: the tested rules for company and danger are in the game, every danger held off. Running now: drawing the eleven siblings and six strangers with poses, molts, skins and climbers of their own. First to try on your phone: checkpoint A, siblings and strangers."
 };
