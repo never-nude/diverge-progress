@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T03:25:58Z",
+ "generatedAt": "2026-12-07T03:44:40Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 136,
  "decisions": 716,
@@ -10,7 +10,7 @@ window.WATERLINE_STATUS = {
  },
  "selfCheckCases": {
   "committed": 372,
-  "inFlight": 372
+  "inFlight": 374
  },
  "phone": {
   "build": "ae27979",
@@ -81,8 +81,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-07T03:22:32Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The guard is committed: the self-check now drives the game's own touch line, 372 cases. Its check found one more unguarded line on the same path, so one more job is running: a guard for it, and a table of every line on that path with the case that holds it. Step 7 starts after it."
+ "note": "Paused for now; work resumes in a few days. Your phone holds every step 6 fix. The last step 6 job is half done: the game and its self-check now share one stepping function, and its check found four more touch lines that each need a case. Those come next, then step 7."
 };
