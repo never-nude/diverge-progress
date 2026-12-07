@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T22:09:22Z",
+ "generatedAt": "2026-12-07T22:29:27Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 148,
+ "commits": 149,
  "decisions": 745,
- "filesInFlight": 1,
+ "filesInFlight": 14,
  "simulationTests": {
   "committed": 451,
   "inFlight": 451
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T22:09:20Z"
+  "lastActivityAt": "2026-12-07T22:24:04Z"
  },
  "note": "Step 7's first job is done: the tested rules for company and danger are in the game, every danger held off. Running now: drawing the eleven siblings and six strangers with poses, molts, skins and climbers of their own. First to try on your phone: checkpoint A, siblings and strangers."
 };
