@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T16:35:49Z",
+ "generatedAt": "2026-12-07T16:50:17Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 136,
  "decisions": 716,
@@ -10,7 +10,7 @@ window.WATERLINE_STATUS = {
  },
  "selfCheckCases": {
   "committed": 372,
-  "inFlight": 374
+  "inFlight": 376
  },
  "phone": {
   "build": "8f3fa75",
@@ -87,7 +87,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T16:33:42Z"
+  "lastActivityAt": "2026-12-07T16:48:51Z"
  },
- "note": "Back at work. Your phone has the newest committed build; it plays the same as before. Running now: a case for each touch line the last check found unguarded, a scripted sweep of every line on the touch path, the evidence, and an independent check. Step 7 starts after it."
+ "note": "The computer's battery ran flat overnight, so work stopped from about 4 a.m. until it was plugged in late this morning. Since then the touch-line cases and the scripted sweep have finished: 115 faults tried one at a time. Running now: the evidence, then an independent check. Step 7 starts after it."
 };
