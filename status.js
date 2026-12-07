@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T01:45:31Z",
+ "generatedAt": "2026-12-07T01:55:09Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 133,
- "decisions": 713,
- "filesInFlight": 9,
+ "commits": 136,
+ "decisions": 716,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 411,
   "inFlight": 411
  },
  "selfCheckCases": {
-  "committed": 370,
+  "committed": 372,
   "inFlight": 372
  },
  "phone": {
@@ -71,13 +71,18 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "guard",
-   "label": "One small job: a guard on the line where the second-finger race lived, and its check; then commits and the install",
+   "label": "One small job: a guard on the line where the second-finger race lived, and its check; then commits",
+   "state": "done"
+  },
+  {
+   "key": "stepping",
+   "label": "One more small job: a guard on the game's per-step touch line, a table of every line on the touch path, and its check; then commits and the install",
    "state": "running"
   }
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T01:45:29Z"
+  "lastActivityAt": "2026-12-07T01:55:09Z"
  },
- "note": "The guard is built: the self-check now drives the game's own touch line. Its independent check was cut off when this computer slept; it runs again once the lid is open and the power is plugged in. Step 7 starts after it."
+ "note": "The guard is committed: the self-check now drives the game's own touch line, 372 cases. Its check found one more unguarded line on the same path, so one more job is running: a guard for it, and a table of every line on that path with the case that holds it. Step 7 starts after it."
 };
