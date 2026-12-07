@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T23:49:49Z",
+ "generatedAt": "2026-12-07T23:53:07Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 153,
- "decisions": 759,
+ "commits": 155,
+ "decisions": 760,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 451,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 384
  },
  "phone": {
-  "build": "d51f57e",
-  "installedAt": "2026-12-07T17:55:40Z",
-  "holds": "everything through step 6 with all five of its fixes: the second life in both waters, the three endings and the end page"
+  "build": "fffb3fd",
+  "installedAt": "2026-12-07T23:52:46Z",
+  "holds": "step 6's whole session, and step 7's company: siblings and strangers that hatch, graze, molt and climb out"
  },
  "steps": {
   "1": "done",
@@ -32,12 +32,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "a",
    "label": "Checkpoint A, company: the rules joined with every danger held off; eleven siblings and six strangers drawn; one independent check; install",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "b",
    "label": "Checkpoint B, death as drift: when you are taken you go on as a sibling; the lurker in plain form; one check; install",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "c",
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T23:49:45Z"
+  "lastActivityAt": "2026-12-07T23:53:05Z"
  },
- "note": "Checkpoint A's two jobs are done: the eleven siblings and six strangers hatch, graze, molt, leave skins and climb out, every danger still held off. Running now: one independent check of the checkpoint. If it finds no blocker, the build goes on your phone."
+ "note": "Checkpoint A is on your phone: eleven siblings hatch beside you, graze, molt, leave skins and a few climb out; six strangers swim in the pond. No danger yet: all three are held until each is drawn. Running now: the groundwork for death as drift, the first job of checkpoint B."
 };
