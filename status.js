@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T18:59:40Z",
+ "generatedAt": "2026-12-07T19:48:18Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 142,
  "decisions": 743,
- "filesInFlight": 42,
+ "filesInFlight": 44,
  "simulationTests": {
   "committed": 411,
   "inFlight": 411
@@ -51,8 +51,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-07T18:59:31Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "Step 6 is closed and its build is on your phone; it plays the same as the last one. Step 7 has begun, re-cut into four playable checkpoints. Running now: joining the tested rules for company and danger into the game, every danger held off. First to try: checkpoint A, siblings and strangers."
 };
