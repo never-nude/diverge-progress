@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T17:16:02Z",
+ "generatedAt": "2026-12-07T17:36:08Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 136,
  "decisions": 726,
- "filesInFlight": 12,
+ "filesInFlight": 13,
  "simulationTests": {
   "committed": 411,
   "inFlight": 411
@@ -87,7 +87,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-07T17:16:01Z"
+  "lastActivityAt": "2026-12-07T17:28:06Z"
  },
  "note": "The computer's battery ran flat overnight, so work stopped from about 4 a.m. until it was plugged in late this morning. Since then the touch-line cases and the scripted sweep have finished: 115 faults tried one at a time. Running now: the evidence, then an independent check. Step 7 starts after it."
 };
