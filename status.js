@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-07T06:06:38Z",
+ "generatedAt": "2026-12-07T06:10:45Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 136,
  "decisions": 716,
@@ -13,8 +13,8 @@ window.WATERLINE_STATUS = {
   "inFlight": 374
  },
  "phone": {
-  "build": "ae27979",
-  "installedAt": "2026-12-06T11:20:04Z",
+  "build": "8f3fa75",
+  "installedAt": "2026-12-07T06:07:04Z",
   "holds": "everything through step 6 with all five of its fixes: the second life in both waters, the three endings and the end page"
  },
  "steps": {
@@ -76,13 +76,18 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "stepping",
-   "label": "One more small job: a guard on the game's per-step touch line, a table of every line on the touch path, and its check; then commits and the install",
+   "label": "One more small job: one stepping function for the game and its self-check, and its check, which found more touch lines to guard",
+   "state": "done"
+  },
+  {
+   "key": "lines",
+   "label": "The last of step 6: a case for every line of the touch path, swept by a script; the evidence; an independent check; then commits and the install",
    "state": "running"
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-07T06:10:42Z"
  },
- "note": "Paused for now; work resumes in a few days. Your phone holds every step 6 fix. The last step 6 job is half done: the game and its self-check now share one stepping function, and its check found four more touch lines that each need a case. Those come next, then step 7."
+ "note": "Back at work. Your phone has the newest committed build; it plays the same as before. Running now: a case for each touch line the last check found unguarded, a scripted sweep of every line on the touch path, the evidence, and an independent check. Step 7 starts after it."
 };
