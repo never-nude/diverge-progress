@@ -44,14 +44,14 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers then went over the fixed build and found no blocker, and two things to fix: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is in: a thumb on the glass when a molt page falls away now steers from that moment. Its two reviewers found a second-finger race in it, which was fixed and checked again. The fifth fix went on the phone on December 6. One small job is running, a guard on the line where that race lived."
+   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers then went over the fixed build and found no blocker, and two things to fix: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is in: a thumb on the glass when a molt page falls away now steers from that moment. Its two reviewers found a second-finger race in it, which was fixed and checked again. The fifth fix went on the phone on December 6. After that, every line between a finger and the game got a check of its own, and step 6 closed on December 7. The build on the phone plays the same as the fifth fix: everything since is checks."
   },
   {
    "n": 7,
    "name": "Company and danger",
    "icon": "lurker",
    "what": "Siblings, and death as a drift to a living sibling. Then the lurker in the pond, the visitor on the rim, and the wader.",
-   "result": "The rules are written and tested in a separate copy, kept out of the game until the part you see is built. The plan for that part was made on December 5: twenty-two jobs, in an order that never puts a danger you cannot see into a build on your phone."
+   "result": "The rules are written and tested in a separate copy. On December 7 the plan was re-cut, after your guidance, into four playable checkpoints: company (eleven siblings and six strangers, no danger yet); death as drift; the lurker; the rim visitor and the wader. Each one goes on your phone when it has passed one independent check, and no danger you cannot see is ever in a build on your phone."
   },
   {
    "n": 8,
@@ -122,15 +122,11 @@ window.WATERLINE_CONTENT = {
   ]
  },
  "ahead": {
-  "note": "Machine hours. Step 7's figure comes from its plan: twenty-two jobs of three to four hours each, then the checkers and their fixes. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
+  "note": "Machine hours. Step 7's figure comes from its plan as re-cut on December 7: nine jobs in four checkpoints, with one check each. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
-    "label": "Step 6: one small guard job and its check",
-    "hours": 2
-   },
-   {
-    "label": "Step 7",
-    "hours": 93
+    "label": "Step 7: four playable checkpoints",
+    "hours": 48
    },
    {
     "label": "Step 8 (not planned yet)",
