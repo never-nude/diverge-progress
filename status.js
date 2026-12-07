@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-06T22:17:48Z",
+ "generatedAt": "2026-12-07T00:51:51Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 133,
  "decisions": 713,
@@ -10,7 +10,7 @@ window.WATERLINE_STATUS = {
  },
  "selfCheckCases": {
   "committed": 370,
-  "inFlight": 370
+  "inFlight": 372
  },
  "phone": {
   "build": "ae27979",
@@ -76,8 +76,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-06T22:17:45Z"
+  "state": "quiet",
+  "lastActivityAt": "2026-12-06T23:18:45Z"
  },
- "note": "The fifth fix is on your phone: a thumb on the glass when a molt page falls away now steers from that moment, with no need to lift. One small job is running now, a guard on the line where a second-finger race lived, with its own check. Step 7 starts after it."
+ "note": "The guard is built: the self-check now drives the game's own touch line. Its independent check was cut off when this computer slept; it runs again once the lid is open and the power is plugged in. Step 7 starts after it."
 };
