@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T02:31:02Z",
+ "generatedAt": "2026-12-08T02:51:07Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 160,
  "decisions": 785,
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-08T02:26:16Z"
+  "lastActivityAt": "2026-12-08T02:44:09Z"
  },
  "note": "Checkpoint A is on your phone. Checkpoint B is half built: the rules for death as drift are in, and the pond's opening is staged so the lurker passes the clutch without striking. Starting now: the drift itself, where the lurker is first drawn and can take you."
 };
