@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T21:57:41Z",
+ "generatedAt": "2026-12-08T22:16:49Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 166,
- "decisions": 797,
+ "commits": 169,
+ "decisions": 799,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 394
  },
  "phone": {
-  "build": "fffb3fd",
-  "installedAt": "2026-12-07T23:52:46Z",
-  "holds": "step 6's whole session, and step 7's company: siblings and strangers that hatch, graze, molt and climb out"
+  "build": "729de51",
+  "installedAt": "2026-12-08T22:13:17Z",
+  "holds": "death as drift: when the pond's lurker takes you in the second life, you go on as the nearest sibling"
  },
  "steps": {
   "1": "done",
@@ -37,7 +37,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "b",
    "label": "Checkpoint B, death as drift: when you are taken you go on as a sibling; the lurker in plain form; one check; install",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "c",
@@ -51,8 +51,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-08T21:57:39Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The shorter wait after you are taken has passed its checks and is in: about four seconds for a sibling half a metre away, the camera moving until just before you can swim again. Next is checkpoint B's one independent check, about an hour and three quarters, and then the build goes on the phone."
+ "note": "Checkpoint B is on the phone: when the pond's lurker takes you in the second life, you go on as the nearest sibling after a few seconds. The lurker is still a plain dark shape; its full body and shadow come next, in checkpoint C, which starts when the computer is back on its charger."
 };
