@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T07:32:18Z",
+ "generatedAt": "2026-12-08T07:45:28Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 160,
- "decisions": 785,
- "filesInFlight": 28,
+ "commits": 163,
+ "decisions": 787,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
  },
  "selfCheckCases": {
-  "committed": 388,
+  "committed": 394,
   "inFlight": 394
  },
  "phone": {
@@ -54,5 +54,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Death as drift is built: in the pond the lurker is drawn and can take you, and you go on as a sibling. Its checks and the phone install are waiting for mains power: the computer is on battery. Next: a shorter wait after you are taken, then one check and the install."
+ "note": "Death as drift is checked and committed: in the pond the lurker is drawn and can take you, and you go on as a sibling. The computer is back on mains power. Now: a shorter wait after you are taken (about two hours), then one independent check and the phone install."
 };
