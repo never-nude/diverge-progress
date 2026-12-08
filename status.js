@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T03:31:17Z",
+ "generatedAt": "2026-12-08T03:48:29Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 160,
  "decisions": 785,
- "filesInFlight": 25,
+ "filesInFlight": 28,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
  },
  "selfCheckCases": {
   "committed": 388,
-  "inFlight": 388
+  "inFlight": 394
  },
  "phone": {
   "build": "fffb3fd",
@@ -51,8 +51,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-08T03:30:24Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "Checkpoint A is on your phone. Checkpoint B is half built: the rules for death as drift are in, and the pond's opening is staged so the lurker passes the clutch without striking. Starting now: the drift itself, where the lurker is first drawn and can take you."
+ "note": "Death as drift is built: in the pond the lurker is drawn and can take you, and you go on as a sibling. Its checks and the phone install are waiting for mains power: the computer is on battery. Next: a shorter wait after you are taken, then one check and the install."
 };
