@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T08:52:42Z",
+ "generatedAt": "2026-12-08T09:12:48Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 163,
  "decisions": 794,
- "filesInFlight": 9,
+ "filesInFlight": 10,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-08T08:44:54Z"
+  "lastActivityAt": "2026-12-08T09:06:28Z"
  },
  "note": "Death as drift is checked and committed: in the pond the lurker is drawn and can take you, and you go on as a sibling. The computer is back on mains power. Now: a shorter wait after you are taken (about two hours), then one independent check and the phone install."
 };
