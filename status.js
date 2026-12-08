@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T00:50:04Z",
+ "generatedAt": "2026-12-08T01:10:10Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 155,
  "decisions": 772,
- "filesInFlight": 25,
+ "filesInFlight": 28,
  "simulationTests": {
   "committed": 451,
   "inFlight": 451
@@ -51,8 +51,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-08T00:48:36Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "Checkpoint A is on your phone: eleven siblings hatch beside you, graze, molt, leave skins and a few climb out; six strangers swim in the pond. No danger yet: all three are held until each is drawn. Running now: the groundwork for death as drift, the first job of checkpoint B."
 };
