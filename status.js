@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T01:10:10Z",
+ "generatedAt": "2026-12-08T01:19:48Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 155,
- "decisions": 772,
- "filesInFlight": 28,
+ "commits": 160,
+ "decisions": 774,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 451,
-  "inFlight": 451
+  "committed": 462,
+  "inFlight": 462
  },
  "selfCheckCases": {
-  "committed": 384,
-  "inFlight": 384
+  "committed": 388,
+  "inFlight": 388
  },
  "phone": {
   "build": "fffb3fd",
@@ -54,5 +54,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Checkpoint A is on your phone: eleven siblings hatch beside you, graze, molt, leave skins and a few climb out; six strangers swim in the pond. No danger yet: all three are held until each is drawn. Running now: the groundwork for death as drift, the first job of checkpoint B."
+ "note": "Checkpoint A is on your phone. Checkpoint B is half built: the rules for death as drift are in, and the pond's opening is staged so the lurker passes the clutch without striking. Starting now: the drift itself, where the lurker is first drawn and can take you."
 };
