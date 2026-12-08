@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T11:33:23Z",
+ "generatedAt": "2026-12-08T20:40:00Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 163,
  "decisions": 795,
@@ -54,5 +54,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The wait after you are taken is shorter: about four seconds for a sibling half a metre away, the camera moving until just before you can swim again. Its checks and the phone install are waiting for the computer's own charger: it is on a small one that cannot run them."
+ "note": "The wait after you are taken is shorter: about four seconds for a sibling half a metre away, the camera moving until just before you can swim again. The computer is back on its own charger: this change's checks start once it has a little charge, then the checkpoint's one check and the phone install."
 };
