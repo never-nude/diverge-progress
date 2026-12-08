@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T23:11:45Z",
+ "generatedAt": "2026-12-08T23:18:01Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 171,
  "decisions": 800,
- "filesInFlight": 0,
+ "filesInFlight": 2,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-08T23:11:43Z"
+  "lastActivityAt": "2026-12-08T23:17:38Z"
  },
  "note": "Checkpoint B is on the phone: when the pond's lurker takes you in the second life, you go on as the nearest sibling after a few seconds. The lurker is still a plain dark shape there; its full body and shadow are being built now, the first job of checkpoint C."
 };
