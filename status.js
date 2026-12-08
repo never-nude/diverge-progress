@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-08T22:57:56Z",
+ "generatedAt": "2026-12-08T23:11:45Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 169,
- "decisions": 799,
+ "commits": 171,
+ "decisions": 800,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
@@ -42,7 +42,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "c",
    "label": "Checkpoint C, the lurker: its full body and shadow, and the pond's first twenty seconds; one check; install",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "d",
@@ -51,8 +51,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-08T23:11:43Z"
  },
- "note": "Checkpoint B is on the phone: when the pond's lurker takes you in the second life, you go on as the nearest sibling after a few seconds. The lurker is still a plain dark shape; its full body and shadow come next, in checkpoint C, which starts when the computer is back on its charger."
+ "note": "Checkpoint B is on the phone: when the pond's lurker takes you in the second life, you go on as the nearest sibling after a few seconds. The lurker is still a plain dark shape there; its full body and shadow are being built now, the first job of checkpoint C."
 };
