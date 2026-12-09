@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-09T06:39:54Z",
+ "generatedAt": "2026-12-09T06:51:51Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 171,
- "decisions": 804,
- "filesInFlight": 12,
+ "commits": 176,
+ "decisions": 814,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
  },
  "selfCheckCases": {
-  "committed": 394,
+  "committed": 398,
   "inFlight": 398
  },
  "phone": {
@@ -41,7 +41,7 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "c",
-   "label": "Checkpoint C, the lurker: its full body and shadow are built; the pond's first twenty seconds follow the two new checkpoints; one check; install",
+   "label": "Checkpoint C, the lurker: its full body and shadow are built and committed; the pond's first twenty seconds follow the two new checkpoints; one check; install",
    "state": "running"
   },
   {
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Picked up at 1 a.m. on December 9. The design for the two new checkpoints is chosen and put to you as cards on this page, to overrule. The lurker's remaining measuring runs are under way. No new builder starts until you say go."
+ "note": "The lurker's full body is committed: its measuring runs held. Your decision of December 8 is in the brief, in your words. The design for the two new checkpoints is on this page as cards, to overrule. No new builder starts until you say go."
 };
