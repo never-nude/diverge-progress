@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-09T05:59:44Z",
+ "generatedAt": "2026-12-09T06:10:50Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 171,
  "decisions": 804,
@@ -46,12 +46,12 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "e1",
-   "label": "New on December 8, signs and buttons: what you can do is shown on screen the first time, with a small standing display; one check; install",
-   "state": "running"
+   "label": "New on December 8, signs and buttons: a corner display, first-time signs of at most three words, a pause button and the molt's ink mark; one check; install",
+   "state": "todo"
   },
   {
    "key": "e2",
-   "label": "New on December 8, more to eat: more kinds of prey and plants, and what you eat shapes how your young can evolve; one check; install",
+   "label": "New on December 8, more to eat: glass shrimp, cress and pea mussel, and food that sets your young's reach, start and colour; one check; install",
    "state": "todo"
   },
   {
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Paused at your word on the evening of December 8, the background work too. Everything picks up at 1 a.m.: the lurker's remaining measuring runs, then the rest of the design round for the two new checkpoints (signs and buttons; more to eat, food shapes the young)."
+ "note": "Picked up at 1 a.m. on December 9. The design for the two new checkpoints is chosen and put to you as cards on this page, to overrule. The lurker's remaining measuring runs are under way. No new builder starts until you say go."
 };
