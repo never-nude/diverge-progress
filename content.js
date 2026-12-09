@@ -68,17 +68,17 @@ window.WATERLINE_CONTENT = {
  "heard": [
   {
    "said": "It is not engaging enough yet. It needs some sort of display on screen, and buttons and signs for what can be done, at least the first time.",
-   "did": "The brief's line against buttons, labels and text in the field is broken, at your word. A new checkpoint, signs and buttons, comes next. Its design is being chosen now from three independent proposals, and each choice will be put to you to overrule.",
+   "did": "The brief's line against buttons, labels and text in the field is broken, at your word. A new checkpoint, signs and buttons, comes next. Its design was chosen on December 9 from three independent proposals and two judges' verdicts, and each choice is put to you as a card on this page, to overrule.",
    "mark": "todo"
   },
   {
    "said": "More choices of prey and plant life, and all of it together should decide how an offspring can evolve.",
-   "did": "A second new checkpoint: more to eat, and a rule from what you ate to what your young can become. The rule lives in the simulation, where it can be tested. There are still no points and no menu of traits.",
+   "did": "A second new checkpoint: three new foods (a glass shrimp, cress and a pea mussel) and a rule from what you ate to how far your young can go, where they start and how they are coloured. The rule lives in the simulation, where it can be tested. There are still no points and no menu of traits.",
    "mark": "todo"
   },
   {
    "said": "In the long run: tremendous biodiversity, different skin tones among the kinds you can mate with, and near countless bodies to become.",
-   "did": "Not in this milestone. The designers of the food rule were asked to leave room for it.",
+   "did": "Not in this milestone. The food rule is designed so that more kinds and colours are more rows in a table, not new rules.",
    "mark": "todo"
   },
   {
@@ -96,7 +96,7 @@ window.WATERLINE_CONTENT = {
   },
   {
    "said": "There should be a way to lock in the new body before moving on.",
-   "did": "A small ink mark at the foot of the molt page: press and hold, and the ink floods the drawing. It replaces the swipe in the tuning pass.",
+   "did": "A small ink mark at the foot of the molt page: press and hold, and the ink floods the drawing. It replaces the swipe, and has moved up from the tuning pass into the signs and buttons checkpoint.",
    "mark": "todo"
   },
   {
@@ -125,7 +125,7 @@ window.WATERLINE_CONTENT = {
    },
    {
     "name": "The molt's finish: press and hold an ink mark",
-    "where": "step 8",
+    "where": "moved up: the signs and buttons checkpoint",
     "state": "todo"
    },
    {
@@ -141,15 +141,15 @@ window.WATERLINE_CONTENT = {
   ]
  },
  "ahead": {
-  "note": "Machine hours, and guesses. The two new checkpoints were sized before their design was chosen: about five hours of building for the first and ten to twelve for the second, plus one check and its fixes each. The rest of step 7 comes from its plan of December 7. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
+  "note": "Machine hours, and guesses. The two new checkpoints are sized from their chosen design: about eight hours of building for signs and buttons, which now carries the molt's ink mark from step 8, and twelve and a half for more to eat, plus one check and its fixes each. The rest of step 7 comes from its plan of December 7. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
     "label": "New: signs and buttons",
-    "hours": 7
+    "hours": 10
    },
    {
     "label": "New: more to eat, food shapes the young",
-    "hours": 14
+    "hours": 15
    },
    {
     "label": "The rest of step 7: the last hunters",
@@ -166,6 +166,86 @@ window.WATERLINE_CONTENT = {
   ]
  },
  "decisions": [
+  {
+   "id": "signs-amount",
+   "when": "now",
+   "title": "New: how much on the screen",
+   "context": "Chosen for signs: a small corner display (a belly ring that closes when you are ripe, a pip for each molt, marks for tail, jaw and legs that fill as they go soft, an edge mark toward the lurker, and a ring under your own animal when control begins), and one small tab in the top third that shows a glyph and at most three words the first time an action can be done, such as Ring over prey. Nothing sits where your thumb plays, and no word is ever fixed to an animal.",
+   "options": [
+    "About right",
+    "Less",
+    "More",
+    "Show me a picture first"
+   ]
+  },
+  {
+   "id": "buttons",
+   "when": "now",
+   "title": "New: which buttons",
+   "context": "Chosen: a pause button, a Hints switch on the pause sheet, and the molt's ink mark: press and hold it at the foot of the molt page and the ink floods the drawing. It replaces the upward swipe and is the lock-in you asked for. Molting and calling stay thumb gestures, each with a first-time sign: a button in the top third takes longer to reach than the two seconds of rest it would replace.",
+   "options": [
+    "Good",
+    "Add a Molt button",
+    "Add a Call button",
+    "Add both"
+   ]
+  },
+  {
+   "id": "hints-retire",
+   "when": "now",
+   "title": "New: when a sign goes away",
+   "context": "Chosen: a sign shows the first time an action can be done and retires the first time you do it. The Hints switch brings them all back, or turns them off.",
+   "options": [
+    "Good",
+    "Keep each one a few times",
+    "Keep them until I switch them off"
+   ]
+  },
+  {
+   "id": "foods",
+   "when": "now",
+   "title": "New: three more foods",
+   "context": "Chosen: a glass shrimp (the richest bite, wary, in open water; it counts toward tails and gives rose frills), cress (a plant grazed while crawling; legs, and a dark olive back) and a pea mussel (a small shell that a slightly wider jaw cracks; jaws). Wrigglers count toward tails and snails toward jaws. Green film grows your own body only. The puddle stays sparse.",
+   "options": [
+    "Enough for this milestone",
+    "Add a second plant",
+    "Add more prey",
+    "Different foods"
+   ]
+  },
+  {
+   "id": "diet-rule",
+   "when": "now",
+   "title": "New: how food shapes the young",
+   "context": "Chosen: what you ate sets how far each part of your young can be pulled at their molts (up to 1.6 times the reach for a part you fed, about three quarters for parts you ignored), lifts where they start by up to a tenth, and colours them. The mate still shifts where they start, and use still decides which way a body goes. Grazing alone gives exactly today's young. No points and no menu.",
+   "options": [
+    "That is what I meant",
+    "Food should matter more",
+    "Food should change the body in the same life too",
+    "Talk it through"
+   ]
+  },
+  {
+   "id": "mate-tint",
+   "when": "now",
+   "title": "New: mates with their own tint",
+   "context": "Not built: each water's mate could carry its own colour, with the young leaning toward it. It would be a first step toward the skin tones you described for later.",
+   "options": [
+    "Later, as planned",
+    "Build it now"
+   ]
+  },
+  {
+   "id": "cold-test",
+   "when": "now",
+   "title": "New: the newcomer test with hints",
+   "context": "The brief's test hands the phone to someone who has never seen the game, with no coaching. Signs are coaching, so with hints on it tests hinted discovery. The switch can turn them off for a cold test.",
+   "options": [
+    "Test with hints on",
+    "Test with hints off",
+    "Both"
+   ]
+  },
   {
    "id": "aim",
    "when": "now",
