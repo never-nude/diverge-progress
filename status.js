@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-09T00:18:17Z",
+ "generatedAt": "2026-12-09T00:32:13Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 171,
  "decisions": 804,
@@ -10,7 +10,7 @@ window.WATERLINE_STATUS = {
  },
  "selfCheckCases": {
   "committed": 394,
-  "inFlight": 394
+  "inFlight": 398
  },
  "phone": {
   "build": "729de51",
@@ -41,8 +41,18 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "c",
-   "label": "Checkpoint C, the lurker: its full body and shadow, and the pond's first twenty seconds; one check; install",
+   "label": "Checkpoint C, the lurker: its full body and shadow are built; the pond's first twenty seconds follow the two new checkpoints; one check; install",
    "state": "running"
+  },
+  {
+   "key": "e1",
+   "label": "New on December 8, signs and buttons: what you can do is shown on screen the first time, with a small standing display; one check; install",
+   "state": "running"
+  },
+  {
+   "key": "e2",
+   "label": "New on December 8, more to eat: more kinds of prey and plants, and what you eat shapes how your young can evolve; one check; install",
+   "state": "todo"
   },
   {
    "key": "d",
@@ -54,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Checkpoint B is on the phone: when the pond's lurker takes you in the second life, you go on as the nearest sibling after a few seconds. The lurker is still a plain dark shape there; its full body and shadow are being built now, the first job of checkpoint C."
+ "note": "New on December 8, at your word: signs and buttons on screen, more kinds of prey and plants, and food that shapes how your young can evolve. Both join this milestone ahead of the last hunters; their design is being chosen now. The lurker's full body is built and in its last measuring runs."
 };
