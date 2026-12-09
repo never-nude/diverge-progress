@@ -51,13 +51,13 @@ window.WATERLINE_CONTENT = {
    "name": "Company and danger",
    "icon": "lurker",
    "what": "Siblings, and death as a drift to a living sibling. Then the lurker in the pond, the visitor on the rim, and the wader.",
-   "result": "The rules are written and tested in a separate copy. On December 7 the plan was re-cut, after your guidance, into four playable checkpoints: company (eleven siblings and six strangers, no danger yet); death as drift; the lurker; the rim visitor and the wader. Each one goes on your phone when it has passed one independent check, and no danger you cannot see is ever in a build on your phone."
+   "result": "On December 7 the plan was re-cut, after your guidance, into four playable checkpoints. Each goes on your phone once it has passed one independent check. Two are there: company (eleven siblings and six strangers) since December 7, and death as drift since December 8. In the second life the pond's lurker now hunts, and when it takes you, you go on as the nearest sibling a few seconds later. The lurker's own dark body and shadow are built and in their last measuring runs; when it comes near, the view stands back to keep it in the picture. Still to come in this step: the pond's first twenty seconds, the visitor on the rim, and the wader. On December 8 you asked for more inside this milestone: signs and buttons, and more to eat, with food shaping the young. Those two checkpoints now come first. No danger you cannot see is ever in a build on your phone."
   },
   {
    "n": 8,
    "name": "Session log, tuning pass, install",
    "icon": "tuning",
-   "what": "The session log, then a tuning pass: three of the changes you decided on December 4, and the signs your own play found missing.",
+   "what": "The session log, then a tuning pass with the changes you decided on December 4 that are not built by then. The signs your own play found missing have moved up, into the new signs and buttons checkpoint.",
    "result": ""
   }
  ],
@@ -67,12 +67,31 @@ window.WATERLINE_CONTENT = {
  },
  "heard": [
   {
+   "said": "It is not engaging enough yet. It needs some sort of display on screen, and buttons and signs for what can be done, at least the first time.",
+   "did": "The brief's line against buttons, labels and text in the field is broken, at your word. A new checkpoint, signs and buttons, comes next. Its design is being chosen now from three independent proposals, and each choice will be put to you to overrule.",
+   "mark": "todo"
+  },
+  {
+   "said": "More choices of prey and plant life, and all of it together should decide how an offspring can evolve.",
+   "did": "A second new checkpoint: more to eat, and a rule from what you ate to what your young can become. The rule lives in the simulation, where it can be tested. There are still no points and no menu of traits.",
+   "mark": "todo"
+  },
+  {
+   "said": "In the long run: tremendous biodiversity, different skin tones among the kinds you can mate with, and near countless bodies to become.",
+   "did": "Not in this milestone. The designers of the food rule were asked to leave room for it.",
+   "mark": "todo"
+  },
+  {
+   "said": "A two to four minute video that shows how to play.",
+   "did": "Made and sent on December 8: 2 minutes 49 seconds at true speed, cut from one scripted run on the simulator, with a caption for each part and a sketch of the thumb's gesture for each action."
+  },
+  {
    "said": "Movement on land comes first. It must not look like floating.",
    "did": "The land gait was rebuilt around planted feet, and scripted runs can now measure how far a drawn foot slips, against a bar of 3 percent of body length."
   },
   {
    "said": "The swimming creatures seemed impossible to catch, until the trick came: the circle goes around them.",
-   "did": "The game counts three things it does not show: a wriggler's alertness, grazing, and fullness. Making them visible heads the tuning pass.",
+   "did": "The game counts three things it does not show: a wriggler's alertness, grazing, and fullness. Making them visible has moved up from the tuning pass into the new signs and buttons checkpoint.",
    "mark": "todo"
   },
   {
@@ -122,11 +141,19 @@ window.WATERLINE_CONTENT = {
   ]
  },
  "ahead": {
-  "note": "Machine hours. Step 7's figure comes from its plan as re-cut on December 7: nine jobs in four checkpoints, with one check each. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
+  "note": "Machine hours, and guesses. The two new checkpoints were sized before their design was chosen: about five hours of building for the first and ten to twelve for the second, plus one check and its fixes each. The rest of step 7 comes from its plan of December 7. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
   "items": [
    {
-    "label": "Step 7: four playable checkpoints",
-    "hours": 48
+    "label": "New: signs and buttons",
+    "hours": 7
+   },
+   {
+    "label": "New: more to eat, food shapes the young",
+    "hours": 14
+   },
+   {
+    "label": "The rest of step 7: the last hunters",
+    "hours": 17
    },
    {
     "label": "Step 8 (not planned yet)",
@@ -246,6 +273,18 @@ window.WATERLINE_CONTENT = {
    "options": [
     "Good",
     "Back to lifting and touching again"
+   ]
+  },
+  {
+   "id": "drift-wait",
+   "when": "feel",
+   "title": "Taken by the lurker: the wait",
+   "context": "On your phone now, in the pond's second life. When the lurker takes you, the view holds, stands back and closes on the nearest sibling. Your thumb steers the new body after about one and a half to six seconds, longer the farther away that sibling was, and a finger already down steers at once when control comes back. With Reduce Motion on, the moves are short and the picture then lies still until control comes back.",
+   "options": [
+    "Good",
+    "Shorter",
+    "Longer",
+    "Under Reduce Motion, give control back as soon as the picture is still"
    ]
   },
   {
