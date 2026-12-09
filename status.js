@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-09T00:32:13Z",
+ "generatedAt": "2026-12-09T00:34:38Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 171,
  "decisions": 804,
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "New on December 8, at your word: signs and buttons on screen, more kinds of prey and plants, and food that shapes how your young can evolve. Both join this milestone ahead of the last hunters; their design is being chosen now. The lurker's full body is built and in its last measuring runs."
+ "note": "Paused at your word on the evening of December 8; work picks up at 1 a.m. The lurker's last measuring runs and the design round for the two new checkpoints (signs and buttons; more to eat, food shapes the young) finish by themselves, and their results are read then."
 };
