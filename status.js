@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T21:05:57Z",
+ "generatedAt": "2026-12-10T21:24:50Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 179,
- "decisions": 827,
- "filesInFlight": 14,
+ "commits": 183,
+ "decisions": 829,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
  },
  "selfCheckCases": {
-  "committed": 398,
+  "committed": 416,
   "inFlight": 416
  },
  "phone": {
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The first builder is done: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs pass their checks on the simulator. Next: the gate on a clean copy, then the molt's ink mark and nine more signs. Both start when the computer is plugged in."
+ "note": "The first signs and buttons passed the gate and are committed: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs. That build is going onto the phone now. The second builder, the molt's ink mark and nine more signs, starts when the charger is back."
 };
