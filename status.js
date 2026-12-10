@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T23:06:30Z",
+ "generatedAt": "2026-12-10T23:24:32Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 184,
  "decisions": 841,
- "filesInFlight": 26,
+ "filesInFlight": 27,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
  },
  "selfCheckCases": {
   "committed": 416,
-  "inFlight": 416
+  "inFlight": 431
  },
  "phone": {
   "build": "1abbd7b",
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-10T23:04:43Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The first signs and buttons are on the phone: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs, with the lurker's full body. The second builder is at work: it measures frames first, then builds the molt's ink mark and nine more signs."
+ "note": "The second builder is back: the molt page is now finished by holding a small ink mark, nine more first-time signs are in, and the end page has a drawn hand. Two bugs were found and fixed on the way. It is being verified on a clean copy; then comes one independent check, then the phone."
 };
