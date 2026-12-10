@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T18:01:49Z",
+ "generatedAt": "2026-12-10T18:12:47Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 178,
- "decisions": 816,
+ "commits": 179,
+ "decisions": 817,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
@@ -47,7 +47,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "e1",
    "label": "New on December 8, signs and buttons: a corner display, first-time signs of at most three words, a pause button and the molt's ink mark; one check; install",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "e2",
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-10T18:12:40Z"
  },
- "note": "The lurker's full body is committed: its measuring runs held. Your decision of December 8 is in the brief, in your words. The design for the two new checkpoints is on this page as cards, to overrule. No new builder starts until you say go."
+ "note": "You said go on December 10. The first builder of the signs-and-buttons checkpoint is at work: the corner display, the three-word tab, the pause button and the first seven signs. The lurker's full body reaches the phone with that checkpoint, after its one check."
 };
