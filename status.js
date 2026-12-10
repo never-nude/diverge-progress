@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T18:12:47Z",
+ "generatedAt": "2026-12-10T18:21:55Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 179,
  "decisions": 817,
- "filesInFlight": 0,
+ "filesInFlight": 1,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-10T18:12:40Z"
+  "lastActivityAt": "2026-12-10T18:21:52Z"
  },
  "note": "You said go on December 10. The first builder of the signs-and-buttons checkpoint is at work: the corner display, the three-word tab, the pause button and the first seven signs. The lurker's full body reaches the phone with that checkpoint, after its one check."
 };
