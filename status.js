@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T22:06:14Z",
+ "generatedAt": "2026-12-10T22:26:20Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 184,
- "decisions": 839,
- "filesInFlight": 25,
+ "decisions": 840,
+ "filesInFlight": 26,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-10T22:05:28Z"
+  "lastActivityAt": "2026-12-10T22:24:22Z"
  },
  "note": "The first signs and buttons are on the phone: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs, with the lurker's full body. The second builder is at work: it measures frames first, then builds the molt's ink mark and nine more signs."
 };
