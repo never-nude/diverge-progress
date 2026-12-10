@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T21:24:50Z",
+ "generatedAt": "2026-12-10T21:25:22Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 183,
- "decisions": 829,
+ "commits": 184,
+ "decisions": 830,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 416
  },
  "phone": {
-  "build": "729de51",
-  "installedAt": "2026-12-08T22:13:17Z",
-  "holds": "death as drift: when the pond's lurker takes you in the second life, you go on as the nearest sibling"
+  "build": "1abbd7b",
+  "installedAt": "2026-12-10T21:24:53Z",
+  "holds": "signs and buttons: a corner display, first-time signs, a pause button; and the pond lurker's full body"
  },
  "steps": {
   "1": "done",
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The first signs and buttons passed the gate and are committed: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs. That build is going onto the phone now. The second builder, the molt's ink mark and nine more signs, starts when the charger is back."
+ "note": "The first signs and buttons passed the gate and are on the phone: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs, with the lurker's full body. The second builder, the molt's ink mark and nine more signs, starts when the charger is back."
 };
