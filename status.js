@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T20:23:01Z",
+ "generatedAt": "2026-12-10T20:23:22Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 179,
  "decisions": 827,
@@ -10,7 +10,7 @@ window.WATERLINE_STATUS = {
  },
  "selfCheckCases": {
   "committed": 398,
-  "inFlight": 398
+  "inFlight": 416
  },
  "phone": {
   "build": "729de51",
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "You said go on December 10. The first builder of the signs-and-buttons checkpoint is at work: the corner display, the three-word tab, the pause button and the first seven signs. The lurker's full body reaches the phone with that checkpoint, after its one check."
+ "note": "The first builder is done: the corner display, the three-word tab, the pause button, the Hints switch and seven first-time signs pass their checks on the simulator. Next: the gate on a clean copy, then the molt's ink mark and nine more signs. Both start when the computer is plugged in."
 };
