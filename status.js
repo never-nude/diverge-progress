@@ -1,15 +1,15 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-10T23:26:36Z",
+ "generatedAt": "2026-12-10T23:34:16Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 184,
- "decisions": 841,
- "filesInFlight": 28,
+ "commits": 187,
+ "decisions": 842,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
  },
  "selfCheckCases": {
-  "committed": 416,
+  "committed": 431,
   "inFlight": 431
  },
  "phone": {
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The second builder is back: the molt page is now finished by holding a small ink mark, nine more first-time signs are in, and the end page has a drawn hand. Two bugs were found and fixed on the way. It is being verified on a clean copy; then comes one independent check, then the phone."
+ "note": "The second builder's work is verified and committed: a molt page is now finished by holding a small ink mark, nine more first-time signs are in, and the end page has a drawn hand. One independent check of the whole signs-and-buttons checkpoint comes next, then it goes on the phone."
 };
