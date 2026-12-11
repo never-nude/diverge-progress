@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T02:47:26Z",
+ "generatedAt": "2026-12-11T02:52:34Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 193,
  "decisions": 852,
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-11T02:52:34Z"
  },
- "note": "The diet rule is built, gated and committed: what a larva eats now shapes where its young start and how far each part can grow. Nothing new is drawn yet, so the phone build is unchanged. Next is a builder for three new foods; it starts when the computer is back on its charger."
+ "note": "A builder is now at work on three new foods: glass shrimp, cress and pea mussel. The diet rule under them is built and committed: what a larva eats shapes where its young start and how far each part can grow. The phone build is unchanged until this checkpoint has had its check."
 };
