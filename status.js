@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T00:46:56Z",
+ "generatedAt": "2026-12-11T01:07:01Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 189,
- "decisions": 844,
- "filesInFlight": 17,
+ "decisions": 849,
+ "filesInFlight": 22,
  "simulationTests": {
   "committed": 462,
   "inFlight": 462
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-11T00:46:33Z"
+  "lastActivityAt": "2026-12-11T01:03:54Z"
  },
  "note": "The signs-and-buttons checkpoint is on the phone: first-time signs through both lives, the corner display, the pause button, the Hints switch and the ink mark that finishes a molt. One independent check found no blocker. A builder is now at work on the diet rule: what you eat shapes your young."
 };
