@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T10:49:33Z",
+ "generatedAt": "2026-12-11T11:01:35Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 205,
- "decisions": 882,
- "filesInFlight": 19,
+ "commits": 210,
+ "decisions": 883,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 484,
   "inFlight": 484
  },
  "selfCheckCases": {
-  "committed": 439,
-  "inFlight": 439
+  "committed": 442,
+  "inFlight": 442
  },
  "phone": {
   "build": "2a2c3de",
@@ -41,7 +41,7 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "c",
-   "label": "Checkpoint C, the lurker: its full body and shadow are built and committed; the pond's first twenty seconds follow the two new checkpoints; one check; install",
+   "label": "Checkpoint C, the lurker: its full body and shadow and the pond's first twenty seconds are built and committed; one check; install",
    "state": "running"
   },
   {
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "More to eat is done and on the phone: glass shrimp, cress and pea mussels, and food that shapes your young. An independent check found no blocker. A builder is now on the pond's first twenty seconds: the view stands back once to show the lurker pass the clutch's weeds."
+ "note": "The pond's first twenty seconds are built: early in your second life the view stands back once to show the lurker slide past the clutch's weeds, without striking. One independent check of the whole lurker checkpoint comes next, then it goes on the phone."
 };
