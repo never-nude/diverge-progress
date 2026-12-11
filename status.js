@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T08:08:51Z",
+ "generatedAt": "2026-12-11T08:26:48Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 203,
- "decisions": 871,
+ "commits": 205,
+ "decisions": 873,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 484,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 439
  },
  "phone": {
-  "build": "0e7ad74",
-  "installedAt": "2026-12-11T00:29:55Z",
-  "holds": "signs and buttons, whole: first-time signs, a corner display, a pause button, the molt's ink mark; the lurker's body"
+  "build": "2a2c3de",
+  "installedAt": "2026-12-11T08:24:30Z",
+  "holds": "more to eat: glass shrimp, cress, pea mussel; food shapes your young's reach, start and colour; plus signs and buttons"
  },
  "steps": {
   "1": "done",
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "e2",
    "label": "New on December 8, more to eat: glass shrimp, cress and pea mussel, and food that sets your young's reach, start and colour; one check; install",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "d",
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-11T08:07:45Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The young now show what their parent ate: rose frills and a rose yolk from glass shrimp, small food drawings on the molt and end pages, a pencil outline of the first hatchling at the second hatch. Built and committed. An independent check is running now; the phone build follows it."
+ "note": "More to eat is done and on the phone: glass shrimp, cress and pea mussels, and food that shapes your young. An independent check found no blocker. Next in step 7: the pond's first twenty seconds, then the rim visitor and the wader."
 };
