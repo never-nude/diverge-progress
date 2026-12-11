@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T00:26:51Z",
+ "generatedAt": "2026-12-11T00:31:46Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 187,
- "decisions": 842,
+ "commits": 189,
+ "decisions": 844,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 462,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 431
  },
  "phone": {
-  "build": "1abbd7b",
-  "installedAt": "2026-12-10T21:24:53Z",
-  "holds": "signs and buttons: a corner display, first-time signs, a pause button; and the pond lurker's full body"
+  "build": "0e7ad74",
+  "installedAt": "2026-12-11T00:29:55Z",
+  "holds": "signs and buttons, whole: first-time signs, a corner display, a pause button, the molt's ink mark; the lurker's body"
  },
  "steps": {
   "1": "done",
@@ -47,7 +47,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "e1",
    "label": "New on December 8, signs and buttons: a corner display, first-time signs of at most three words, a pause button and the molt's ink mark; one check; install",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "e2",
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The second builder's work is verified and committed: a molt page is now finished by holding a small ink mark, nine more first-time signs are in, and the end page has a drawn hand. One independent check of the whole signs-and-buttons checkpoint comes next, then it goes on the phone."
+ "note": "The signs-and-buttons checkpoint is on the phone: first-time signs through both lives, the corner display, the pause button, the Hints switch and the ink mark that finishes a molt. One independent check found no blocker. Next: more to eat, and food that shapes the young."
 };
