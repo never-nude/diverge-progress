@@ -1,12 +1,12 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T05:08:05Z",
+ "generatedAt": "2026-12-11T05:19:58Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 193,
- "decisions": 859,
- "filesInFlight": 27,
+ "commits": 198,
+ "decisions": 861,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 475,
-  "inFlight": 475
+  "committed": 484,
+  "inFlight": 484
  },
  "selfCheckCases": {
   "committed": 431,
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "A builder is now at work on three new foods: glass shrimp, cress and pea mussel. The diet rule under them is built and committed: what a larva eats shapes where its young start and how far each part can grow. The phone build is unchanged until this checkpoint has had its check."
+ "note": "Three new foods are built, checked and committed: glass shrimp, cress and pea mussel, each feeding a different part of the young. Next comes showing the young: tinted eggs, the young's own colour, and what each life ate. The phone build is unchanged until this checkpoint has had its check."
 };
