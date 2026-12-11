@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T19:29:30Z",
+ "generatedAt": "2026-12-11T19:38:04Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 223,
  "decisions": 906,
- "filesInFlight": 0,
+ "filesInFlight": 2,
  "simulationTests": {
   "committed": 488,
   "inFlight": 488
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-11T19:38:03Z"
  },
  "note": "The wader is built and checked on the simulator: a dimming, a sign that reads Stones are safe, two legs, a beak tip and a dark spot before each peck. Its shadow is still too faint and is being mended in the close-out. Not on the phone yet."
 };
