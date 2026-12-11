@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T15:45:57Z",
+ "generatedAt": "2026-12-11T16:06:55Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 214,
- "decisions": 893,
- "filesInFlight": 24,
+ "commits": 218,
+ "decisions": 894,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 484,
-  "inFlight": 484
+  "committed": 485,
+  "inFlight": 485
  },
  "selfCheckCases": {
-  "committed": 442,
-  "inFlight": 442
+  "committed": 448,
+  "inFlight": 448
  },
  "phone": {
   "build": "7e2a43a",
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The rim visitor is being built now: an adult of your kind walks to the basin's rim at about two minutes, sits there six seconds and leaps away, and its push-off sends rings across the whole water. The lurker checkpoint is on the phone. After this comes the wader."
+ "note": "The rim visitor is built and checked on the simulator: about two minutes into each first life an adult of your kind walks to the basin's rim, sits six seconds and leaps away, and a ring crosses the whole water. It is not on the phone yet. Next: the wader, a bird whose shadow slides over the basin."
 };
