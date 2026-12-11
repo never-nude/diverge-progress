@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T12:24:12Z",
+ "generatedAt": "2026-12-11T12:25:31Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 212,
- "decisions": 884,
+ "commits": 213,
+ "decisions": 885,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 484,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 442
  },
  "phone": {
-  "build": "2a2c3de",
-  "installedAt": "2026-12-11T08:24:30Z",
-  "holds": "more to eat: glass shrimp, cress, pea mussel; food shapes your young's reach, start and colour; plus signs and buttons"
+  "build": "7e2a43a",
+  "installedAt": "2026-12-11T12:24:41Z",
+  "holds": "the lurker's first pass in the pond's second life; plus more to eat, food that shapes your young, signs and buttons"
  },
  "steps": {
   "1": "done",
@@ -41,8 +41,8 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "c",
-   "label": "Checkpoint C, the lurker: its full body and shadow and the pond's first twenty seconds are built and committed; one check; install",
-   "state": "running"
+   "label": "Checkpoint C, the lurker: its full body and shadow, and its first pass by the clutch's weeds in the pond's first twenty seconds; checked; installed",
+   "state": "done"
   },
   {
    "key": "e1",
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The pond's first twenty seconds are built: early in your second life the view stands back once to show the lurker slide past the clutch's weeds, without striking. One independent check of the whole lurker checkpoint comes next, then it goes on the phone."
+ "note": "The lurker checkpoint passed its independent check and is on the phone: early in your second life in the pond the view stands back once to show the lurker slide past your egg's weeds, without striking. Next: the rim visitor, an adult of your kind who sits on the basin's rim and leaps away."
 };
