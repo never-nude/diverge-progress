@@ -1,12 +1,12 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T02:27:21Z",
+ "generatedAt": "2026-12-11T02:42:26Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 189,
- "decisions": 849,
- "filesInFlight": 22,
+ "commits": 193,
+ "decisions": 852,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 462,
-  "inFlight": 462
+  "committed": 475,
+  "inFlight": 475
  },
  "selfCheckCases": {
   "committed": 431,
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-11T02:26:33Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The signs-and-buttons checkpoint is on the phone: first-time signs through both lives, the corner display, the pause button, the Hints switch and the ink mark that finishes a molt. One independent check found no blocker. A builder is now at work on the diet rule: what you eat shapes your young."
+ "note": "The diet rule is built, gated and committed: what a larva eats now shapes where its young start and how far each part can grow. Nothing new is drawn yet, so the phone build is unchanged. Next is a builder for three new foods; it starts when the computer is back on its charger."
 };
