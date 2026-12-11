@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T00:31:46Z",
+ "generatedAt": "2026-12-11T00:33:44Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 189,
  "decisions": 844,
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "e2",
    "label": "New on December 8, more to eat: glass shrimp, cress and pea mussel, and food that sets your young's reach, start and colour; one check; install",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "d",
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-11T00:33:44Z"
  },
- "note": "The signs-and-buttons checkpoint is on the phone: first-time signs through both lives, the corner display, the pause button, the Hints switch and the ink mark that finishes a molt. One independent check found no blocker. Next: more to eat, and food that shapes the young."
+ "note": "The signs-and-buttons checkpoint is on the phone: first-time signs through both lives, the corner display, the pause button, the Hints switch and the ink mark that finishes a molt. One independent check found no blocker. A builder is now at work on the diet rule: what you eat shapes your young."
 };
