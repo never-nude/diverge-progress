@@ -1,16 +1,16 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T19:17:59Z",
+ "generatedAt": "2026-12-11T19:29:30Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 218,
- "decisions": 905,
- "filesInFlight": 37,
+ "commits": 223,
+ "decisions": 906,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 485,
-  "inFlight": 485
+  "committed": 488,
+  "inFlight": 488
  },
  "selfCheckCases": {
-  "committed": 448,
-  "inFlight": 448
+  "committed": 457,
+  "inFlight": 457
  },
  "phone": {
   "build": "7e2a43a",
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The wader is being built now: after your first molt a shadow slides over the basin, two legs and a beak tip enter the water, and it pecks at whoever is not under a stone. The rim visitor before it is built and checked on the simulator. Neither is on the phone yet."
+ "note": "The wader is built and checked on the simulator: a dimming, a sign that reads Stones are safe, two legs, a beak tip and a dark spot before each peck. Its shadow is still too faint and is being mended in the close-out. Not on the phone yet."
 };
