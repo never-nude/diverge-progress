@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T13:44:32Z",
+ "generatedAt": "2026-12-11T13:59:47Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 213,
- "decisions": 885,
+ "commits": 214,
+ "decisions": 886,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 484,
@@ -57,12 +57,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "d",
    "label": "Checkpoint D, the rim visitor and the wader; the step's documents; one check; install",
-   "state": "todo"
+   "state": "running"
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-11T13:59:38Z"
  },
- "note": "The lurker checkpoint passed its independent check and is on the phone: early in your second life in the pond the view stands back once to show the lurker slide past your egg's weeds, without striking. Next: the rim visitor, an adult of your kind who sits on the basin's rim and leaps away."
+ "note": "The rim visitor is being built now: an adult of your kind walks to the basin's rim at about two minutes, sits there six seconds and leaps away, and its push-off sends rings across the whole water. The lurker checkpoint is on the phone. After this comes the wader."
 };
