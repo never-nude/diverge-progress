@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T18:57:54Z",
+ "generatedAt": "2026-12-11T19:17:59Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 218,
- "decisions": 904,
- "filesInFlight": 34,
+ "decisions": 905,
+ "filesInFlight": 37,
  "simulationTests": {
   "committed": 485,
   "inFlight": 485
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-11T18:56:52Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "The wader is being built now: after your first molt a shadow slides over the basin, two legs and a beak tip enter the water, and it pecks at whoever is not under a stone. The rim visitor before it is built and checked on the simulator. Neither is on the phone yet."
 };
