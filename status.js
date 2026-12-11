@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T08:34:31Z",
+ "generatedAt": "2026-12-11T08:49:02Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 205,
  "decisions": 873,
- "filesInFlight": 0,
+ "filesInFlight": 10,
  "simulationTests": {
   "committed": 484,
   "inFlight": 484
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-11T08:34:27Z"
+  "lastActivityAt": "2026-12-11T08:46:01Z"
  },
  "note": "More to eat is done and on the phone: glass shrimp, cress and pea mussels, and food that shapes your young. An independent check found no blocker. A builder is now on the pond's first twenty seconds: the view stands back once to show the lurker pass the clutch's weeds."
 };
