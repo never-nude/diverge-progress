@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-11T13:59:47Z",
+ "generatedAt": "2026-12-11T14:04:38Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 214,
  "decisions": 886,
- "filesInFlight": 0,
+ "filesInFlight": 1,
  "simulationTests": {
   "committed": 484,
   "inFlight": 484
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-11T13:59:38Z"
+  "lastActivityAt": "2026-12-11T14:04:14Z"
  },
  "note": "The rim visitor is being built now: an adult of your kind walks to the basin's rim at about two minutes, sits there six seconds and leaps away, and its push-off sends rings across the whole water. The lurker checkpoint is on the phone. After this comes the wader."
 };
