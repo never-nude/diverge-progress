@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-16T23:02:53Z",
+ "generatedAt": "2026-12-16T23:20:55Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 223,
  "decisions": 917,
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Work resumed on 16 December after a five-day stop while the computer was closed. Nothing was lost. The wader is built and checked on the simulator; its shadow is being mended in the close-out, which is running again now. Not on the phone yet."
+ "note": "The close-out job finished on 16 December. A look at its pictures found that the wading bird's new, darker shadow hid the spot that warns where it will peck, so that is being mended now before the build is checked. Not on the phone yet."
 };
