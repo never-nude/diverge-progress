@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-16T18:54:54Z",
+ "generatedAt": "2026-12-16T19:09:02Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 223,
  "decisions": 906,
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": "2026-12-11T21:46:19Z"
+  "state": "working",
+  "lastActivityAt": "2026-12-16T19:09:01Z"
  },
- "note": "The wader is built and checked on the simulator: a dimming, a sign that reads Stones are safe, two legs, a beak tip and a dark spot before each peck. Its shadow is still too faint and is being mended in the close-out. Not on the phone yet."
+ "note": "Work resumed on 16 December after a five-day stop while the computer was closed. Nothing was lost. The wader is built and checked on the simulator; its shadow is being mended in the close-out, which is running again now. Not on the phone yet."
 };
