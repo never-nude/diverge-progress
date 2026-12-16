@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-16T21:07:31Z",
+ "generatedAt": "2026-12-16T23:02:53Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 223,
- "decisions": 916,
+ "decisions": 917,
  "filesInFlight": 8,
  "simulationTests": {
   "committed": 488,
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-16T21:05:56Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "Work resumed on 16 December after a five-day stop while the computer was closed. Nothing was lost. The wader is built and checked on the simulator; its shadow is being mended in the close-out, which is running again now. Not on the phone yet."
 };
