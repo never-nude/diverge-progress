@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T05:19:58Z",
+ "generatedAt": "2026-12-17T05:20:48Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 232,
  "decisions": 932,
@@ -9,8 +9,8 @@ window.WATERLINE_STATUS = {
   "inFlight": 488
  },
  "selfCheckCases": {
-  "committed": 457,
-  "inFlight": 457
+  "committed": 458,
+  "inFlight": 458
  },
  "phone": {
   "build": "7e2a43a",
@@ -24,45 +24,50 @@ window.WATERLINE_STATUS = {
   "4": "done",
   "5": "done",
   "6": "done",
-  "7": "now",
-  "8": "todo",
+  "7": "done",
+  "8": "now",
   "finish": "todo"
  },
  "stages": [
   {
-   "key": "a",
-   "label": "Checkpoint A, company: the rules joined with every danger held off; eleven siblings and six strangers drawn; one independent check; install",
-   "state": "done"
-  },
-  {
-   "key": "b",
-   "label": "Checkpoint B, death as drift: when you are taken you go on as a sibling; the lurker in plain form; one check; install",
-   "state": "done"
-  },
-  {
-   "key": "c",
-   "label": "Checkpoint C, the lurker: its full body and shadow, and its first pass by the clutch's weeds in the pond's first twenty seconds; checked; installed",
-   "state": "done"
-  },
-  {
-   "key": "e1",
-   "label": "New on December 8, signs and buttons: a corner display, first-time signs of at most three words, a pause button and the molt's ink mark; one check; install",
-   "state": "done"
-  },
-  {
-   "key": "e2",
-   "label": "New on December 8, more to eat: glass shrimp, cress and pea mussel, and food that sets your young's reach, start and colour; one check; install",
-   "state": "done"
-  },
-  {
-   "key": "d",
-   "label": "Checkpoint D, the rim visitor and the wader; the step's documents; one check; install",
+   "key": "phone7",
+   "label": "Step 7's rim visitor and wading bird onto the phone: checked and built, waiting for the phone to be unlocked",
    "state": "running"
+  },
+  {
+   "key": "skin",
+   "label": "Softness shows on the animal: a used part of your larva goes paler, like new skin",
+   "state": "done"
+  },
+  {
+   "key": "fold",
+   "label": "The session log, part one: every moment of a session gathered into one record",
+   "state": "todo"
+  },
+  {
+   "key": "file",
+   "label": "The session log, part two: the game writes that record to a file as you play",
+   "state": "todo"
+  },
+  {
+   "key": "resume",
+   "label": "Resume: close the game in the middle of a session and pick it up where you left it",
+   "state": "todo"
+  },
+  {
+   "key": "numbers",
+   "label": "Less use to go soft: the numbers set from play on the phone",
+   "state": "todo"
+  },
+  {
+   "key": "check",
+   "label": "One independent check of the whole step, the report, and the last install",
+   "state": "todo"
   }
  ],
  "activity": {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The rim visitor and the wading bird passed their independent check on 16 December with nothing to fix. The build is made for the phone and installs the next time the phone is unlocked. Step 8, the last, has begun: its first job shows on the animal which parts have gone soft with use."
+ "note": "Softness now shows on the animal: a part of your larva used since its last molt goes paler, like new skin. It passed its checks on 17 December. The build with it, and with the rim visitor and the wading bird, installs the next time the phone is unlocked. Next: the session log."
 };
