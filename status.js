@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T04:19:43Z",
+ "generatedAt": "2026-12-17T04:39:48Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 229,
- "decisions": 924,
- "filesInFlight": 0,
+ "decisions": 931,
+ "filesInFlight": 10,
  "simulationTests": {
   "committed": 488,
   "inFlight": 488
