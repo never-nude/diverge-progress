@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T16:26:45Z",
+ "generatedAt": "2026-12-17T16:39:53Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 257,
- "decisions": 979,
+ "commits": 258,
+ "decisions": 980,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 496,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 459
  },
  "phone": {
-  "build": "6bbebe0",
-  "installedAt": "2026-12-17T13:57:19Z",
-  "holds": "the whole game: two lives in two waters, company and danger, softer skin, the session log and resume"
+  "build": "a76234e",
+  "installedAt": "2026-12-17T16:37:16Z",
+  "holds": "the whole game, with its softness numbers set from the phone's own records of play"
  },
  "steps": {
   "1": "done",
@@ -25,8 +25,8 @@ window.WATERLINE_STATUS = {
   "5": "done",
   "6": "done",
   "7": "done",
-  "8": "now",
-  "finish": "todo"
+  "8": "done",
+  "finish": "done"
  },
  "stages": [
   {
@@ -76,13 +76,13 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "phone8",
-   "label": "The retuned game onto the phone, the next time it is unlocked while connected. Nothing is launched on it",
-   "state": "todo"
+   "label": "The retuned game onto the phone: installed on 17 December. Nothing is launched on it",
+   "state": "done"
   }
  ],
  "activity": {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The softness numbers now come from the phone's own records of earlier play: a part is half soft after 24 darts, or 25 seconds of crawling. The pass was checked and gated on 17 December. The retuned game goes onto the phone the next time it is unlocked while connected; nothing is launched on it."
+ "note": "Milestone 1 is complete. The whole game is on the phone, with its softness numbers set from the phone's own records of earlier play, and the milestone's report is written. Nothing is launched on the phone by the build."
 };
