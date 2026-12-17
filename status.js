@@ -1,22 +1,22 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T23:11:50Z",
+ "generatedAt": "2026-12-17T23:26:57Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 278,
- "decisions": 987,
+ "commits": 286,
+ "decisions": 988,
  "filesInFlight": 0,
- "commitsThisChapter": 19,
+ "commitsThisChapter": 27,
  "simulationTests": {
-  "committed": 497,
-  "inFlight": 497
+  "committed": 498,
+  "inFlight": 498
  },
  "selfCheckCases": {
   "committed": 459,
   "inFlight": 459
  },
  "phone": {
-  "build": "2aae3d7",
-  "installedAt": "2026-12-17T22:59:00Z",
-  "holds": "the whole game, with a landing ring that fills over calm prey and a restart that brings the signs back"
+  "build": "8fe78d5",
+  "installedAt": "2026-12-17T23:14:00Z",
+  "holds": "the whole game, with the repainted basin: fallen leaves, gravel, silt ripples and cracked stone"
  },
  "steps": {
   "1": "done",
@@ -32,7 +32,7 @@ window.WATERLINE_STATUS = {
  "chapter": {
   "food": "todo",
   "world": "now",
-  "kin": "todo",
+  "kin": "now",
   "hand": "now"
  },
  "stages": [
@@ -49,12 +49,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "c2",
    "label": "Checkpoint 2: the basin painted, with pebbles, sunken leaves and algae, and small life drifting over the water",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "c3",
    "label": "Checkpoint 3: clutchmates that are not copies of each other, and molt pages that show the inherited colours",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "c4",
@@ -74,7 +74,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-17T23:03:05Z"
+  "lastActivityAt": "2026-12-17T23:21:31Z"
  },
- "note": "Checkpoint 1 is on the phone. The landing ring fills with ink when a dart is lined up with calm prey, and Restart on the pause sheet brings the signs back. Now the basin is being painted: sunken leaves, pebbles, silt ripples and weathered stone."
+ "note": "Checkpoint 2 is on the phone: the basin is repainted with fallen leaves, gravel, silt ripples and cracked stone. Checkpoint 3 is written and being checked: clutchmates that differ from the moment they hatch, and young that wear their inherited colours on the pages."
 };
