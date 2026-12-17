@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T08:24:46Z",
+ "generatedAt": "2026-12-17T08:40:50Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 242,
  "decisions": 965,
- "filesInFlight": 0,
+ "filesInFlight": 8,
  "simulationTests": {
   "committed": 496,
   "inFlight": 496
@@ -57,7 +57,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "numbers",
    "label": "Less use to go soft: the numbers set from play on the phone",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "check",
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-17T08:40:42Z"
  },
  "note": "Four of step 8's five jobs are done on 17 December: softness shows on the animal, the game writes a record of each session to a file, and a session now comes back after the game is closed. Next: how much use makes a part go soft. The newest build installs when the phone is unlocked."
 };
