@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T10:41:20Z",
+ "generatedAt": "2026-12-17T10:52:16Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 243,
- "decisions": 970,
- "filesInFlight": 12,
+ "commits": 247,
+ "decisions": 971,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 496,
   "inFlight": 496
@@ -56,12 +56,17 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "numbers",
-   "label": "Less use to go soft: the numbers set from play on the phone",
-   "state": "running"
+   "label": "Less use to go soft: a part now goes soft with about half the use. First numbers, set again from play on the phone",
+   "state": "done"
+  },
+  {
+   "key": "report",
+   "label": "The milestone's report: what is built, what was cut, what ran where, and the roughest edges",
+   "state": "todo"
   },
   {
    "key": "check",
-   "label": "One independent check of the whole step, the report, and the last install",
+   "label": "One independent check of the whole step, then the last install",
    "state": "todo"
   }
  ],
@@ -69,5 +74,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Four of step 8's five jobs are done on 17 December: softness shows on the animal, the game writes a record of each session to a file, and a session now comes back after the game is closed. Next: how much use makes a part go soft. The newest build installs when the phone is unlocked."
+ "note": "All five of step 8's jobs are done on 17 December. A part now goes soft with about half the use: the third dart softens the tail. These first numbers come from scripted sessions and are set again from play on the phone. Next: the milestone's report and one last check."
 };
