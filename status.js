@@ -1,9 +1,10 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T16:39:53Z",
+ "generatedAt": "2026-12-17T20:06:03Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 258,
- "decisions": 980,
+ "commits": 259,
+ "decisions": 982,
  "filesInFlight": 0,
+ "commitsThisChapter": 0,
  "simulationTests": {
   "committed": 496,
   "inFlight": 496
@@ -28,61 +29,52 @@ window.WATERLINE_STATUS = {
   "8": "done",
   "finish": "done"
  },
+ "chapter": {
+  "food": "todo",
+  "world": "todo",
+  "kin": "todo",
+  "hand": "todo"
+ },
  "stages": [
   {
-   "key": "phone7",
-   "label": "The finished game onto the phone: installed on 17 December. Nothing is launched on it",
-   "state": "done"
+   "key": "c0",
+   "label": "Checkpoint 0: the tools and the counts in the new builder's hands, before anything is changed",
+   "state": "todo"
   },
   {
-   "key": "skin",
-   "label": "Softness shows on the animal: a used part of your larva goes paler, like new skin",
-   "state": "done"
+   "key": "c1",
+   "label": "Checkpoint 1: the landing ring shows when a strike will land, and a restart brings the signs back for a new player",
+   "state": "todo"
   },
   {
-   "key": "fold",
-   "label": "The session log, part one: every moment of a session gathered into one record",
-   "state": "done"
+   "key": "c2",
+   "label": "Checkpoint 2: the basin painted, with pebbles, sunken leaves and algae, and small life drifting over the water",
+   "state": "todo"
   },
   {
-   "key": "file",
-   "label": "The session log, part two: the game writes that record to a file as you play",
-   "state": "done"
+   "key": "c3",
+   "label": "Checkpoint 3: clutchmates that are not copies of each other, and molt pages that show the inherited colours",
+   "state": "todo"
   },
   {
-   "key": "resume",
-   "label": "Resume: close the game in the middle of a session and pick it up where you left it",
-   "state": "done"
+   "key": "c4",
+   "label": "Checkpoint 4: the first new food, and the trait it gives the young",
+   "state": "todo"
   },
   {
-   "key": "numbers",
-   "label": "Less use to go soft: a part now goes soft with about half the use. First numbers, set again from play on the phone",
-   "state": "done"
+   "key": "c5",
+   "label": "Checkpoint 5: food that comes back where it was eaten, and a reed stem that makes it",
+   "state": "todo"
   },
   {
-   "key": "report",
-   "label": "The milestone's report: what is built, what was cut, what ran where, and the roughest edges",
-   "state": "done"
-  },
-  {
-   "key": "check",
-   "label": "One independent check of the whole step: both builds, every test and a closed-and-reopened session. No blocker found",
-   "state": "done"
-  },
-  {
-   "key": "numbers3",
-   "label": "The softness numbers set again from the phone's own records of play: 24 darts for the tail, 25 seconds of crawling for the legs. Checked and gated",
-   "state": "done"
-  },
-  {
-   "key": "phone8",
-   "label": "The retuned game onto the phone: installed on 17 December. Nothing is launched on it",
-   "state": "done"
+   "key": "c6",
+   "label": "Checkpoint 6: kinds you can tell apart, among strangers, singers and mates, and more than one kind of plant",
+   "state": "todo"
   }
  ],
  "activity": {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Milestone 1 is complete. The whole game is on the phone, with its softness numbers set from the phone's own records of earlier play, and the milestone's report is written. Nothing is launched on the phone by the build."
+ "note": "The first milestone is complete and on the phone. The next chapter has four priorities: more to eat, a more beautiful world, bodies that diverge, and a game that is easier to understand. A new builder starts on it next."
 };
