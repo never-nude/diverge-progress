@@ -1,12 +1,12 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T08:20:45Z",
+ "generatedAt": "2026-12-17T08:24:46Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 241,
- "decisions": 964,
- "filesInFlight": 1,
+ "commits": 242,
+ "decisions": 965,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 494,
-  "inFlight": 494
+  "committed": 496,
+  "inFlight": 496
  },
  "selfCheckCases": {
   "committed": 459,
@@ -52,7 +52,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "resume",
    "label": "Resume: close the game in the middle of a session and pick it up where you left it",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "numbers",
@@ -69,5 +69,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "Three of step 8's jobs are done on 17 December: softness shows on the animal, a session's moments are gathered into one record, and the game writes that record to a file as you play. Next: a session that comes back after the game is closed. The newest build installs when the phone is unlocked."
+ "note": "Four of step 8's five jobs are done on 17 December: softness shows on the animal, the game writes a record of each session to a file, and a session now comes back after the game is closed. Next: how much use makes a part go soft. The newest build installs when the phone is unlocked."
 };
