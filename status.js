@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T02:59:22Z",
+ "generatedAt": "2026-12-17T03:04:27Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 227,
- "decisions": 922,
+ "commits": 228,
+ "decisions": 923,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 488,
@@ -61,8 +61,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-17T03:04:20Z"
  },
- "note": "The wading bird's warning spot is mended: it now shows as a clear dark disc, inside the bird's shadow and on a stone. The build passed its checks again on 16 December. One independent check of the new dangers is left before it goes to the phone; it starts when the computer is plugged in."
+ "note": "The wading bird's warning spot is mended: it now shows as a clear dark disc, inside the bird's shadow and on a stone. The build's tests passed again on 16 December. An independent check of the new dangers is running now; when it passes, the build goes to the phone."
 };
