@@ -1,12 +1,12 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T06:00:09Z",
+ "generatedAt": "2026-12-17T06:12:44Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 232,
- "decisions": 941,
- "filesInFlight": 10,
+ "commits": 235,
+ "decisions": 942,
+ "filesInFlight": 0,
  "simulationTests": {
-  "committed": 488,
-  "inFlight": 488
+  "committed": 494,
+  "inFlight": 494
  },
  "selfCheckCases": {
   "committed": 458,
@@ -42,12 +42,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "fold",
    "label": "The session log, part one: every moment of a session gathered into one record",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "file",
    "label": "The session log, part two: the game writes that record to a file as you play",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "resume",
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-17T06:12:44Z"
  },
- "note": "Softness now shows on the animal: a part of your larva used since its last molt goes paler, like new skin. It passed its checks on 17 December. The build with it, and with the rim visitor and the wading bird, installs the next time the phone is unlocked. Next: the session log."
+ "note": "Two of step 8's jobs are done on 17 December: softness shows on the animal, and every moment of a session is now gathered into one record, with six new tests. The game writing that record to a file is being built now. The newest build installs the next time the phone is unlocked."
 };
