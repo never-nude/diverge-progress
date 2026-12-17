@@ -1,13 +1,13 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T22:31:39Z",
+ "generatedAt": "2026-12-17T22:51:44Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 260,
- "decisions": 982,
+ "commits": 269,
+ "decisions": 985,
  "filesInFlight": 0,
- "commitsThisChapter": 1,
+ "commitsThisChapter": 10,
  "simulationTests": {
-  "committed": 496,
-  "inFlight": 496
+  "committed": 497,
+  "inFlight": 497
  },
  "selfCheckCases": {
   "committed": 459,
@@ -74,7 +74,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-17T22:24:17Z"
+  "lastActivityAt": "2026-12-17T22:48:43Z"
  },
  "note": "The next chapter has begun. The new builder is running every check on the game exactly as it stands, so that there is a true starting line before anything changes. Nothing looks different on screen yet."
 };
