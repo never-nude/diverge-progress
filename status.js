@@ -1,10 +1,10 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T23:01:23Z",
+ "generatedAt": "2026-12-17T23:11:50Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 276,
- "decisions": 986,
- "filesInFlight": 2,
- "commitsThisChapter": 17,
+ "commits": 278,
+ "decisions": 987,
+ "filesInFlight": 0,
+ "commitsThisChapter": 19,
  "simulationTests": {
   "committed": 497,
   "inFlight": 497
@@ -74,7 +74,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-17T23:01:21Z"
+  "lastActivityAt": "2026-12-17T23:03:05Z"
  },
  "note": "Checkpoint 1 is on the phone. The landing ring fills with ink when a dart is lined up with calm prey, and Restart on the pause sheet brings the signs back. Now the basin is being painted: sunken leaves, pebbles, silt ripples and weathered stone."
 };
