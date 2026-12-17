@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T22:51:44Z",
+ "generatedAt": "2026-12-17T22:54:41Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 269,
  "decisions": 985,
@@ -33,18 +33,18 @@ window.WATERLINE_STATUS = {
   "food": "todo",
   "world": "todo",
   "kin": "todo",
-  "hand": "todo"
+  "hand": "now"
  },
  "stages": [
   {
    "key": "c0",
    "label": "Checkpoint 0: the tools and the counts in the new builder's hands, before anything is changed",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "c1",
    "label": "Checkpoint 1: the landing ring shows when a strike will land, and a restart brings the signs back for a new player",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "c2",
@@ -76,5 +76,5 @@ window.WATERLINE_STATUS = {
   "state": "working",
   "lastActivityAt": "2026-12-17T22:48:43Z"
  },
- "note": "The next chapter has begun. The new builder is running every check on the game exactly as it stands, so that there is a true starting line before anything changes. Nothing looks different on screen yet."
+ "note": "The starting line is set: every check passed on the game as it stood. Checkpoint 1 is written and being checked: the landing ring fills with ink when the first thing a dart would touch is calm prey, and a restart from the pause sheet brings the signs back."
 };
