@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T07:40:35Z",
+ "generatedAt": "2026-12-17T08:00:40Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 239,
- "decisions": 952,
- "filesInFlight": 11,
+ "decisions": 964,
+ "filesInFlight": 13,
  "simulationTests": {
   "committed": 494,
   "inFlight": 494
@@ -67,7 +67,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-17T07:40:30Z"
+  "lastActivityAt": "2026-12-17T08:00:40Z"
  },
  "note": "Three of step 8's jobs are done on 17 December: softness shows on the animal, a session's moments are gathered into one record, and the game writes that record to a file as you play. Next: a session that comes back after the game is closed. The newest build installs when the phone is unlocked."
 };
