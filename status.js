@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T11:21:30Z",
+ "generatedAt": "2026-12-17T11:30:40Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 247,
- "decisions": 971,
- "filesInFlight": 2,
+ "commits": 248,
+ "decisions": 972,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 496,
   "inFlight": 496
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "report",
    "label": "The milestone's report: what is built, what was cut, what ran where, and the roughest edges",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "check",
@@ -74,5 +74,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "All five of step 8's jobs are done on 17 December. A part now goes soft with about half the use: the third dart softens the tail. These first numbers come from scripted sessions and are set again from play on the phone. Next: the milestone's report and one last check."
+ "note": "The Milestone 1 report is written on 17 December: what is built, what was cut (nothing), what ran where, the five roughest edges and how to install. Nine independent readers checked its claims. Next: one last check of the whole step, then the final install when the phone is unlocked."
 };
