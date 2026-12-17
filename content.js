@@ -1,7 +1,7 @@
 window.WATERLINE_CONTENT = {
  "title": "Diverge: Origins",
- "subtitle": "Milestone 1: where we are",
- "blurb": "A small animal's two lives, played with one thumb. This page shows what is built, what is left, and the choices still open.",
+ "subtitle": "Where we are, and what comes next",
+ "blurb": "A small animal's two lives, played with one thumb. The first milestone is done and on the phone. This page shows what is built, what comes next, and the choices still open.",
  "evidenceNote": "Simulator pictures and numbers come from scripted or staged runs. They are never play, and nothing here says how the game feels.",
  "steps": [
   {
@@ -44,41 +44,44 @@ window.WATERLINE_CONTENT = {
    "name": "Second childhood",
    "icon": "egg",
    "what": "Hatch in the water you chose, in a body your first life shaped. The pond is rich and wide. The puddle is bright, sparse and shrinking. It ends when you walk out, when the puddle dries, or after five minutes, on a page with two plates.",
-   "result": "Built, verified and installed on the phone on December 4. Three independent checkers found no blocker and four things to fix. All four fixes are in, and the fixed build went on the phone on December 5: the second life's opening, a dark flash at the puddle, the heirs' bodies, which are now drawn further from the founder's, and the drying and the end page. The puddle's last water now eases out instead of vanishing, and a touch on the end page counts as soon as the paper is up. The three checkers then went over the fixed build and found no blocker, and two things to fix: a thumb put down while a molt page is finishing did nothing until it was lifted, and three of the build's own checks could not fail. A fifth fix is in: a thumb on the glass when a molt page falls away now steers from that moment. Its two reviewers found a second-finger race in it, which was fixed and checked again. The fifth fix went on the phone on December 6. After that, every line between a finger and the game got a check of its own, and step 6 closed on December 7. The build on the phone plays the same as the fifth fix: everything since is checks."
+   "result": "On the phone since December 4. Three independent checkers found no blocker; what they asked to have fixed was fixed, checked again, and on the phone the next day."
   },
   {
    "n": 7,
    "name": "Company and danger",
    "icon": "lurker",
    "what": "Siblings, and death as a drift to a living sibling. Then the lurker in the pond, the visitor on the rim, and the wader.",
-   "result": "On December 7 the plan was re-cut, after your guidance, into four playable checkpoints. Each goes on your phone once it has passed one independent check. Two are there: company (eleven siblings and six strangers) since December 7, and death as drift since December 8. In the second life the pond's lurker now hunts, and when it takes you, you go on as the nearest sibling a few seconds later. The lurker's own dark body and shadow are built and committed: in four scripted sessions on the simulator, the one tell aimed at the player showed the whole lurker in the picture. When it comes near, the view stands back to keep it in view. Still to come in this step: the pond's first twenty seconds, the visitor on the rim, and the wader. On December 8 you asked for more inside this milestone: signs and buttons, and more to eat, with food shaping the young. Those two checkpoints now come first. No danger you cannot see is ever in a build on your phone."
+   "result": "Eleven siblings and six strangers for company. Death as a drift to a living sibling. The lurker in the pond, a visitor on the basin's rim about two minutes in, and the wader, once, after the first molt. Built in four playable checkpoints with one independent check each; the last of them went on the phone on December 17."
   },
   {
    "n": 8,
    "name": "Session log, tuning pass, install",
    "icon": "tuning",
-   "what": "The session log, then a tuning pass with the changes you decided on December 4 that are not built by then. The signs your own play found missing have moved up, into the new signs and buttons checkpoint.",
-   "result": ""
+   "what": "The session log, then a tuning pass with the changes you decided on December 4.",
+   "result": "Each session now leaves a log. Close the game in the middle of one and the next launch brings it back. A part of the larva that has been used goes paler before the molt page opens. Half softness takes 24 darts or 25 seconds of crawling: the medians of 13 stages in the phone's own records of play."
   }
  ],
  "finish": {
   "name": "Report and final install",
-  "what": "The full session on the phone and a written report: what is built, what was cut, what ran where, and the five roughest edges. Then the work stops."
+  "what": "The whole game went on the phone on December 17, with a written report: what is built, what was cut, what ran where, and the five roughest edges. That closed the first milestone."
  },
  "heard": [
   {
-   "said": "It is not engaging enough yet. It needs some sort of display on screen, and buttons and signs for what can be done, at least the first time.",
-   "did": "The brief's line against buttons, labels and text in the field is broken, at your word. A new checkpoint, signs and buttons, comes next. Its design was chosen on December 9 from three independent proposals and two judges' verdicts, and each choice is put to you as a card on this page, to overrule.",
+   "said": "Another builder picks up from here. The priorities: more kinds and sources of food, a more beautiful environment, more variation between bodies as the species diverges, and a more intuitive game.",
+   "did": "Written up for the next builder, set against the code as it stands: what is there now, what to build first, what could break, and the smallest piece of each worth a build for the phone.",
    "mark": "todo"
+  },
+  {
+   "said": "It is not engaging enough yet. It needs some sort of display on screen, and buttons and signs for what can be done, at least the first time.",
+   "did": "Built, and on the phone since December 10: a small standing display, a tab with a glyph and at most three words the first time something can be done, pencil marks in the world, a pause button and a Hints switch. Whether it is enough is yours to say."
   },
   {
    "said": "More choices of prey and plant life, and all of it together should decide how an offspring can evolve.",
-   "did": "A second new checkpoint: three new foods (a glass shrimp, cress and a pea mussel) and a rule from what you ate to how far your young can go, where they start and how they are coloured. The rule lives in the simulation, where it can be tested. There are still no points and no menu of traits.",
-   "mark": "todo"
+   "did": "Built, and on the phone since December 11: glass shrimp, cress and pea mussels, and a rule from what a life ate to how far its young can go, where they start and how they are coloured. More of both is the next chapter."
   },
   {
    "said": "In the long run: tremendous biodiversity, different skin tones among the kinds you can mate with, and near countless bodies to become.",
-   "did": "Not in this milestone. The food rule is designed so that more kinds and colours are more rows in a table, not new rules.",
+   "did": "It is now one of the four priorities of the next chapter: more difference between bodies as the species diverges.",
    "mark": "todo"
   },
   {
@@ -91,13 +94,11 @@ window.WATERLINE_CONTENT = {
   },
   {
    "said": "The swimming creatures seemed impossible to catch, until the trick came: the circle goes around them.",
-   "did": "The game counts three things it does not show: a wriggler's alertness, grazing, and fullness. Making them visible has moved up from the tuning pass into the new signs and buttons checkpoint.",
-   "mark": "todo"
+   "did": "The display shows how full the belly is, and the first time prey is near a sign says Ring over prey."
   },
   {
    "said": "There should be a way to lock in the new body before moving on.",
-   "did": "A small ink mark at the foot of the molt page: press and hold, and the ink floods the drawing. It replaces the swipe, and has moved up from the tuning pass into the signs and buttons checkpoint.",
-   "mark": "todo"
+   "did": "Built: press and hold the small ink mark at the foot of the molt page, and the ink floods the drawing. It replaced the swipe."
   },
   {
    "said": "The dart goes the opposite way to my pull.",
@@ -106,7 +107,7 @@ window.WATERLINE_CONTENT = {
   },
   {
    "said": "A magnifier near the thumb, for when it covers the animal?",
-   "did": "Logged for after this milestone, at your word.",
+   "did": "Logged for later, at your word. The next builder has it on the list for a game that is easier to understand.",
    "mark": "todo"
   }
  ],
@@ -115,109 +116,86 @@ window.WATERLINE_CONTENT = {
   "items": [
    {
     "name": "Softness shows on the animal",
-    "where": "step 8",
-    "state": "todo"
+    "where": "on your phone",
+    "state": "built"
    },
    {
     "name": "Less use to go soft",
-    "where": "step 8",
-    "state": "todo"
+    "where": "on your phone",
+    "state": "built"
    },
    {
     "name": "The molt's finish: press and hold an ink mark",
-    "where": "moved up: the signs and buttons checkpoint",
-    "state": "todo"
+    "where": "on your phone",
+    "state": "built"
    },
    {
     "name": "Every molt of the second life has handles",
-    "where": "step 6: on your phone",
+    "where": "on your phone",
     "state": "built"
    },
    {
     "name": "Each water asks its question in the first twenty seconds",
-    "where": "the puddle is on your phone; the pond comes in step 7",
-    "state": "part"
+    "where": "on your phone",
+    "state": "built"
    }
   ]
  },
  "ahead": {
-  "note": "Machine hours, and guesses. The two new checkpoints are sized from their chosen design: about eight hours of building for signs and buttons, which now carries the molt's ink mark from step 8, and twelve and a half for more to eat, plus one check and its fixes each. The rest of step 7 comes from its plan of December 7. Step 8 is a guess until it is planned. Hours only pass while the Mac is awake.",
-  "items": [
-   {
-    "label": "New: signs and buttons",
-    "hours": 10
-   },
-   {
-    "label": "New: more to eat, food shapes the young",
-    "hours": 15
-   },
-   {
-    "label": "The rest of step 7: the last hunters",
-    "hours": 17
-   },
-   {
-    "label": "Step 8 (not planned yet)",
-    "hours": 30
-   },
-   {
-    "label": "Report and final install",
-    "hours": 1
-   }
-  ]
+  "fromStages": true,
+  "note": "No hours are given: the next builder is new to this game, and a guess would have nothing under it. A length leaves this list when its checkpoint is done."
  },
  "decisions": [
   {
-   "id": "signs-amount",
+   "id": "order",
    "when": "now",
-   "title": "New: how much on the screen",
-   "context": "Chosen for signs: a small corner display (a belly ring that closes when you are ripe, a pip for each molt, marks for tail, jaw and legs that fill as they go soft, an edge mark toward the lurker, and a ring under your own animal when control begins), and one small tab in the top third that shows a glyph and at most three words the first time an action can be done, such as Ring over prey. Nothing sits where your thumb plays, and no word is ever fixed to an animal.",
+   "title": "Which of the four comes first",
+   "context": "You named four priorities without saying whether their order matters. The suggested checkpoints touch all four and put first what shows in the first five minutes.",
    "options": [
-    "About right",
-    "Less",
-    "More",
-    "Show me a picture first"
+    "The suggested order is fine",
+    "Food first",
+    "Beauty first",
+    "Bodies first",
+    "Easier to understand first"
    ]
   },
   {
-   "id": "buttons",
+   "id": "sources",
    "when": "now",
-   "title": "New: which buttons",
-   "context": "Chosen: a pause button, a Hints switch on the pause sheet, and the molt's ink mark: press and hold it at the foot of the molt page and the ink floods the drawing. It replaces the upward swipe and is the lock-in you asked for. Molting and calling stay thumb gestures, each with a first-time sign: a button in the top third takes longer to reach than the two seconds of rest it would replace.",
+   "title": "What a source of food is",
+   "context": "Today most food sits at fixed places. Film grows back, wrigglers and shrimp return after 45 seconds, and snails, mussels and cress never do. A source could be food that comes back where it was eaten, or a place that makes food, such as a reed stem that sheds larvae onto the water.",
    "options": [
-    "Good",
-    "Add a Molt button",
-    "Add a Call button",
-    "Add both"
+    "Food that comes back",
+    "Places that make food",
+    "Both, food that comes back first"
    ]
   },
   {
-   "id": "hints-retire",
+   "id": "family-look",
    "when": "now",
-   "title": "New: when a sign goes away",
-   "context": "Chosen: a sign shows the first time an action can be done and retires the first time you do it. The Hints switch brings them all back, or turns them off.",
+   "title": "A family look",
+   "context": "Each animal's tint and markings come from its own number, so siblings do not look related. The young could wear a family look instead: the mother's frill colour and markings, nudged toward the mate's.",
    "options": [
-    "Good",
-    "Keep each one a few times",
-    "Keep them until I switch them off"
+    "Give families a look of their own",
+    "Keep each animal's look its own",
+    "Show me pictures first"
    ]
   },
   {
-   "id": "foods",
+   "id": "mate-tint",
    "when": "now",
-   "title": "New: three more foods",
-   "context": "Chosen: a glass shrimp (the richest bite, wary, in open water; it counts toward tails and gives rose frills), cress (a plant grazed while crawling; legs, and a dark olive back) and a pea mussel (a small shell that a slightly wider jaw cracks; jaws). Wrigglers count toward tails and snails toward jaws. Green film grows your own body only. The puddle stays sparse.",
+   "title": "Mates with their own colour",
+   "context": "Not built: each water's mate could carry its own colour, with the young leaning toward it. It would be a first step toward different skins among the kinds you can mate with.",
    "options": [
-    "Enough for this milestone",
-    "Add a second plant",
-    "Add more prey",
-    "Different foods"
+    "Build it in this chapter",
+    "Later"
    ]
   },
   {
    "id": "diet-rule",
    "when": "now",
-   "title": "New: how food shapes the young",
-   "context": "Chosen: what you ate sets how far each part of your young can be pulled at their molts (up to 1.6 times the reach for a part you fed, about three quarters for parts you ignored), lifts where they start by up to a tenth, and colours them. The mate still shifts where they start, and use still decides which way a body goes. Grazing alone gives exactly today's young. No points and no menu.",
+   "title": "how food shapes the young",
+   "context": "On your phone now: what a life ate sets how far each part of its young can be pulled, lifts where they start a little, and colours them. Use still decides which way a body goes. More foods and more difference between bodies both build on this rule, so it is worth a look before they do.",
    "options": [
     "That is what I meant",
     "Food should matter more",
@@ -226,29 +204,62 @@ window.WATERLINE_CONTENT = {
    ]
   },
   {
-   "id": "mate-tint",
+   "id": "timing-run",
    "when": "now",
-   "title": "New: mates with their own tint",
-   "context": "Not built: each water's mate could carry its own colour, with the young leaning toward it. It would be a first step toward the skin tones you described for later.",
+   "title": "A measuring run on the phone",
+   "context": "The frame rate of a whole session has never been measured on the phone, and a more beautiful world costs frames. One run before that work and one after, about 11 minutes each, with the phone left alone, plugged in and unlocked.",
    "options": [
-    "Later, as planned",
-    "Build it now"
+    "Yes, ask me for a time",
+    "Not yet: keep the work to paint"
    ]
   },
   {
-   "id": "cold-test",
+   "id": "magnifier",
    "when": "now",
-   "title": "New: the newcomer test with hints",
-   "context": "The brief's test hands the phone to someone who has never seen the game, with no coaching. Signs are coaching, so with hints on it tests hinted discovery. The switch can turn them off for a cold test.",
+   "title": "The magnifier near the thumb",
+   "context": "You asked about it on December 3, for when the thumb covers the animal. It would be a small drawn window in the lower part of the screen that takes no touch.",
    "options": [
-    "Test with hints on",
-    "Test with hints off",
-    "Both"
+    "Yes, if nothing there can be touched",
+    "Not in this chapter"
+   ]
+  },
+  {
+   "id": "signs-amount",
+   "when": "feel",
+   "title": "how much on the screen",
+   "context": "On your phone now: a small corner display (a belly ring that closes when you are ripe, a pip for each molt, marks for tail, jaw and legs that fill as they go soft), an edge mark toward the lurker, and one small tab near the top that shows a glyph and at most three words the first time something can be done. Nothing sits where your thumb plays.",
+   "options": [
+    "About right",
+    "Less",
+    "More",
+    "Show me a picture first"
+   ]
+  },
+  {
+   "id": "pacing",
+   "when": "feel",
+   "title": "How long to the first emergence",
+   "context": "The four whole first childhoods in the phone's records took 9 to 14 minutes; the brief aims at 7 to 10. Those builds had no signs and none of the newer foods.",
+   "options": [
+    "Make it shorter",
+    "About right",
+    "See what the signs do first"
+   ]
+  },
+  {
+   "id": "wrigglers",
+   "when": "feel",
+   "title": "Wrigglers up close",
+   "context": "Swimming straight at a wriggler and coiling beside it always fails. Only the long shot from outside its view lands, which you found by yourself. The first checkpoint makes the landing ring show it.",
+   "options": [
+    "Keep it: the long shot is the skill",
+    "Forgive a careful close approach",
+    "Measure with clumsy scripted thumbs, then decide"
    ]
   },
   {
    "id": "aim",
-   "when": "now",
+   "when": "feel",
    "title": "Dart direction",
    "context": "On your phone the dart went opposite to your pull. The default is push to aim; the debug panel's Aim switch was probably standing on Slingshot.",
    "options": [
@@ -258,101 +269,25 @@ window.WATERLINE_CONTENT = {
    ]
   },
   {
-   "id": "heir",
-   "when": "now",
-   "title": "The heir that looks like the founder",
-   "context": "The second life's hatchling must look different from the first within ten seconds. The drawing now exaggerates what a body has gained: measured on the simulator, a pond child's head is 13.4 points across and a puddle child's 13.5, where the founder's is 10.1. One case is as it was: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt, so that hatchling is still drawn as the founder.",
+   "id": "cold-test",
+   "when": "feel",
+   "title": "The newcomer test, with hints or without",
+   "context": "The brief asks for someone who has never seen the game to play it with no coaching. With hints on that tests hinted discovery; with the switch off it is the cold test. It has not been played yet, and it is the best judge of whether the game is easier to understand.",
    "options": [
-    "Show leg buds from hatching",
-    "Give the puddle's mate a trait that shows at hatching",
-    "Leave it, it is a rare case",
-    "Show me pictures first"
+    "Test with hints on",
+    "Test with hints off",
+    "Both"
    ]
   },
   {
-   "id": "late-pulls",
-   "when": "now",
-   "title": "Early gains drawn larger, late gains smaller",
-   "context": "To make a first gain show, the drawing now stretches what lies near the founder's body and squeezes what lies near the top of each part, while both ends stay drawn where they were. The price: a pull on a part that is already large moves little on the molt page. Worked from the curve, eight pulls move their handle less than a point and a half, and two adults near the top of a part are drawn about half as far apart as their numbers.",
+   "id": "wader-spare",
+   "when": "feel",
+   "title": "The wader and a body you have just become",
+   "context": "When the wader takes you, you go on as the nearest sibling, and it can strike again in the same visit. In one scripted run, a player that ignores danger was taken three times, once about a second after control came back. Every strike showed on the screen first.",
    "options": [
-    "Fine: the first gains matter most",
-    "Give a late pull a floor, so it always shows",
-    "Show me pictures first"
-   ]
-  },
-  {
-   "id": "larva-feet",
-   "when": "now",
-   "title": "The larva's feet on the basin's bed",
-   "context": "The bar of 3 percent for planted feet was set for animals on land, and the adult, the mate and the former self are under it. A larva with legs walks the basin's bed under water, where no bar was ever set. In six scripted runs on the simulator its worst drawn stance read 0.6 to 5.3 percent of its body length. Whether its pad can be seen sliding is on the tuning pass's list.",
-   "options": [
-    "Hold the larva to the same 3 percent",
-    "No bar under water",
-    "Look at it in the tuning pass, then decide"
-   ]
-  },
-  {
-   "id": "arc",
-   "when": "now",
-   "title": "The pond child's longer dart",
-   "context": "By the second builder's measurements, a pond child's full dart reaches 141 mm where the founder's reached 100. The view stands back to keep the landing on the screen, so on the glass the arc is only 2 percent longer. Against the animal's own body it is 8.4 lengths, where the founder's was 6.8.",
-   "options": [
-    "Fine: the body's proportions carry it",
-    "Make the longer reach show on the glass",
-    "Show me pictures first"
-   ]
-  },
-  {
-   "id": "soft",
-   "when": "now",
-   "title": "How soft, how fast",
-   "context": "You decided that an ordinary stage should leave the most-used part about half soft. To set the numbers from how a person plays, the game's own session log would be copied off your phone.",
-   "options": [
-    "Yes, copy the log when the phone is plugged in",
-    "No, tune it from scripted clumsy thumbs"
-   ]
-  },
-  {
-   "id": "wrigglers",
-   "when": "now",
-   "title": "Wrigglers up close",
-   "context": "Swimming straight at a wriggler and coiling beside it always fails. Only the long shot from outside its view lands, which you found by yourself.",
-   "options": [
-    "Keep it: the long shot is the skill",
-    "Forgive a careful close approach",
-    "Measure with clumsy scripted thumbs, then decide"
-   ]
-  },
-  {
-   "id": "puddle-view",
-   "when": "now",
-   "title": "The puddle's view",
-   "context": "On your phone now. When you wake at the puddle, after the hatch and after each molt page, its whole edge and cracked mud are in view. Your first touch eases the view in over one second to the animal's own view, which follows it. In the whole-puddle view the hatchling is a third of its size in the first life.",
-   "options": [
-    "Good",
-    "Keep the whole puddle in view all life",
-    "Go straight to the animal's own view"
-   ]
-  },
-  {
-   "id": "end-touch",
-   "when": "now",
-   "title": "Leaving the end page",
-   "context": "On your phone now. The brief says any touch on the end page starts a fresh session. As built, a touch counts as soon as the paper is fully up: about two and a half seconds after the session ends, or one and a half after a dried puddle's white. Lifting it takes the page away, but never before the two plates have inked. So a quick tap just as the paper arrives leaves about a second later, with the plates whole for only a moment. An earlier touch, or a thumb still down from play, does nothing.",
-   "options": [
-    "Good",
-    "Hold the inked plates a moment longer after a quick tap",
-    "Any touch at any time, as the brief says"
-   ]
-  },
-  {
-   "id": "held-thumb",
-   "when": "now",
-   "title": "A thumb held through a molt page",
-   "context": "On your phone now. If your thumb is on the glass when a molt page falls away, it steers from that moment, starting from where it is, so you can drag straight into a lean without lifting. A still thumb does nothing. Before, a thumb put down while the page was finishing did nothing until it was lifted and put down again.",
-   "options": [
-    "Good",
-    "Back to lifting and touching again"
+    "Leave it: the wader is the wader",
+    "Spare a new body for its first few seconds",
+    "Decide after playing"
    ]
   },
   {
@@ -376,37 +311,6 @@ window.WATERLINE_CONTENT = {
     "Good",
     "Shorten the way out of the egg",
     "Start the second life's clocks when control comes back"
-   ]
-  },
-  {
-   "id": "recoil",
-   "when": "feel",
-   "title": "Recoil",
-   "context": "After a dart there is a quarter-second recoil. As built, a new lean or coil cuts it short, so a second flick never waits.",
-   "options": [
-    "Keep",
-    "Let the recoil always run its course"
-   ]
-  },
-  {
-   "id": "jaw",
-   "when": "feel",
-   "title": "Jaw softness",
-   "context": "One bounce off the fat snail softens the jaw. Three hard strikes make it half soft, where the brief's first guess was six.",
-   "options": [
-    "Keep three",
-    "Back to six",
-    "Retune it in the tuning pass"
-   ]
-  },
-  {
-   "id": "home-bar",
-   "when": "feel",
-   "title": "The home indicator",
-   "context": "The game holds off the bottom-edge system gesture, which leaves a dimmed home bar on screen, so a stray thumb cannot end the session.",
-   "options": [
-    "Keep",
-    "Let the system gesture through"
    ]
   },
   {
@@ -442,25 +346,164 @@ window.WATERLINE_CONTENT = {
    ]
   },
   {
-   "id": "next",
+   "id": "softness-source",
    "when": "after",
-   "title": "After this milestone",
-   "context": "Everything beyond Milestone 1 is an outline in the brief. None of it gets built until you say what comes next.",
+   "title": "Where the softness numbers came from",
+   "context": "Half softness takes 24 darts or 25 seconds of crawling: the medians of 13 stages in the phone's own records of play, on builds of December 3 to 7.",
    "options": [
-    "Decide after playing the full session",
-    "Talk it through now"
+    "Fine",
+    "Set them again from newer sessions",
+    "Put back the first guesses, 30 and 40"
+   ]
+  },
+  {
+   "id": "puddle-view",
+   "when": "after",
+   "title": "The puddle's view",
+   "context": "On your phone now. When you wake at the puddle, after the hatch and after each molt page, its whole edge and cracked mud are in view. Your first touch eases the view in over one second to the animal's own view, which follows it. In the whole-puddle view the hatchling is a third of its size in the first life.",
+   "options": [
+    "Good",
+    "Keep the whole puddle in view all life",
+    "Go straight to the animal's own view"
+   ]
+  },
+  {
+   "id": "heir",
+   "when": "after",
+   "title": "The heir that looks like the founder",
+   "context": "The second life's hatchling must look different from the first within ten seconds. The drawing now exaggerates what a body has gained: measured on the simulator, a pond child's head is 13.4 points across and a puddle child's 13.5, where the founder's is 10.1. One case is as it was: a parent that only grazed, with the puddle's mate, passes on longer legs and nothing else, and legs do not show before the first molt, so that hatchling is still drawn as the founder.",
+   "options": [
+    "Show leg buds from hatching",
+    "Give the puddle's mate a trait that shows at hatching",
+    "Leave it, it is a rare case",
+    "Show me pictures first"
+   ]
+  },
+  {
+   "id": "arc",
+   "when": "after",
+   "title": "The pond child's longer dart",
+   "context": "By the second builder's measurements, a pond child's full dart reaches 141 mm where the founder's reached 100. The view stands back to keep the landing on the screen, so on the glass the arc is only 2 percent longer. Against the animal's own body it is 8.4 lengths, where the founder's was 6.8.",
+   "options": [
+    "Fine: the body's proportions carry it",
+    "Make the longer reach show on the glass",
+    "Show me pictures first"
+   ]
+  },
+  {
+   "id": "late-pulls",
+   "when": "after",
+   "title": "Early gains drawn larger, late gains smaller",
+   "context": "To make a first gain show, the drawing now stretches what lies near the founder's body and squeezes what lies near the top of each part, while both ends stay drawn where they were. The price: a pull on a part that is already large moves little on the molt page. Worked from the curve, eight pulls move their handle less than a point and a half, and two adults near the top of a part are drawn about half as far apart as their numbers.",
+   "options": [
+    "Fine: the first gains matter most",
+    "Give a late pull a floor, so it always shows",
+    "Show me pictures first"
+   ]
+  },
+  {
+   "id": "larva-feet",
+   "when": "after",
+   "title": "The larva's feet on the basin's bed",
+   "context": "The bar of 3 percent for planted feet was set for animals on land, and the adult, the mate and the former self are under it. A larva with legs walks the basin's bed under water, where no bar was ever set. In six scripted runs on the simulator its worst drawn stance read 0.6 to 5.3 percent of its body length. Whether its pad can be seen sliding is on the tuning pass's list.",
+   "options": [
+    "Hold the larva to the same 3 percent",
+    "No bar under water"
+   ]
+  },
+  {
+   "id": "end-touch",
+   "when": "after",
+   "title": "Leaving the end page",
+   "context": "On your phone now. The brief says any touch on the end page starts a fresh session. As built, a touch counts as soon as the paper is fully up: about two and a half seconds after the session ends, or one and a half after a dried puddle's white. Lifting it takes the page away, but never before the two plates have inked. So a quick tap just as the paper arrives leaves about a second later, with the plates whole for only a moment. An earlier touch, or a thumb still down from play, does nothing.",
+   "options": [
+    "Good",
+    "Hold the inked plates a moment longer after a quick tap",
+    "Any touch at any time, as the brief says"
+   ]
+  },
+  {
+   "id": "held-thumb",
+   "when": "after",
+   "title": "A thumb held through a molt page",
+   "context": "On your phone now. If your thumb is on the glass when a molt page falls away, it steers from that moment, starting from where it is, so you can drag straight into a lean without lifting. A still thumb does nothing. Before, a thumb put down while the page was finishing did nothing until it was lifted and put down again.",
+   "options": [
+    "Good",
+    "Back to lifting and touching again"
+   ]
+  },
+  {
+   "id": "recoil",
+   "when": "after",
+   "title": "Recoil",
+   "context": "After a dart there is a quarter-second recoil. As built, a new lean or coil cuts it short, so a second flick never waits.",
+   "options": [
+    "Keep",
+    "Let the recoil always run its course"
+   ]
+  },
+  {
+   "id": "jaw",
+   "when": "after",
+   "title": "Jaw softness",
+   "context": "One bounce off the fat snail softens the jaw. Three hard strikes make it half soft, where the brief's first guess was six.",
+   "options": [
+    "Keep three",
+    "Back to six"
+   ]
+  },
+  {
+   "id": "home-bar",
+   "when": "after",
+   "title": "The home indicator",
+   "context": "The game holds off the bottom-edge system gesture, which leaves a dimmed home bar on screen, so a stray thumb cannot end the session.",
+   "options": [
+    "Keep",
+    "Let the system gesture through"
    ]
   }
  ],
  "whenLabels": {
-  "now": "Soon: these shape what gets built next",
-  "feel": "At your feel pass: these need your thumb, eye or ear",
-  "after": "After the milestone"
+  "now": "Soon: these shape the next chapter",
+  "feel": "When you play: these need your thumb, eye or ear",
+  "after": "No hurry: built one way, and yours to change"
  },
  "helps": [
-  "Keep the Mac awake and plugged in. The builders stop while it sleeps.",
-  "Answer the first group of cards when you like. Nothing is blocked on them yet.",
-  "Play the build on your phone whenever you want.",
-  "Step 7 will want your phone left alone, plugged in and unlocked, about four times, for scripted measuring runs of 11 to 25 minutes. You will be asked first each time."
- ]
+  "Play the build on your phone when you like. Each session now leaves a log that later tuning can read.",
+  "Before you hand the phone to someone new, press Restart on the pause sheet, or they begin in the middle of your session.",
+  "Keep the Mac awake and plugged in while the next builder works. It stops while the Mac sleeps, and so does this page.",
+  "Answer the first group of cards when you like. Until you do, the work goes on with what is written on the card."
+ ],
+ "chapter": {
+  "journey": "Eight steps and the finish, all crossed by December 17. After them comes the next chapter: the four priorities you named that day. Choose a stone.",
+  "before": "The first milestone is done and on your phone. The next chapter is written up and waits for its builder.",
+  "between": "The next chapter, between two checkpoints.",
+  "trackNote": "The order is a suggestion, and yours to change.",
+  "items": [
+   {
+    "key": "food",
+    "name": "More to eat",
+    "icon": "food",
+    "what": "Seven foods live here today: green film, wrigglers, two sizes of snail, glass shrimp, cress and pea mussels. What a life eats shapes its young, and every part and colour already has its food, so a new food should bring something new to give. Planned first: a swarm of water fleas in the basin, then food that comes back where it was eaten, and a reed stem that makes it."
+   },
+   {
+    "key": "world",
+    "name": "A more beautiful world",
+    "icon": "world",
+    "what": "The world is paint, with no physical light, and the first five minutes are the basin seen from above. So the painting starts there: pebbles, sunken leaves, algae at the waterline, and small life drifting over the water. More kinds of plant come after, at the pond and on the strip. Anything heavier waits until the frame rate has been measured on the phone."
+   },
+   {
+    "key": "kin",
+    "name": "Bodies that diverge",
+    "icon": "kin",
+    "what": "A body is four numbers today: tail, legs, jaw and size. Every egg of a clutch gets the same four, and only tint and markings differ. Planned first: clutchmates that are not copies of each other, from the first seconds. Then looks that pass down a family, and kinds that can be told apart at a glance."
+   },
+   {
+    "key": "hand",
+    "name": "Easier to understand",
+    "icon": "hand",
+    "what": "Planned first: the landing ring fills in when a strike will land, the trick you worked out by yourself on December 3, and a restart that brings the signs back, so that a newcomer handed your phone sees them. Then prey that look alert, and film that thins where it is grazed."
+   }
+  ]
+ }
 };
