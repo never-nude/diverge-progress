@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T10:52:16Z",
+ "generatedAt": "2026-12-17T10:57:02Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 247,
  "decisions": 971,
@@ -62,7 +62,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "report",
    "label": "The milestone's report: what is built, what was cut, what ran where, and the roughest edges",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "check",
