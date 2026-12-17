@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T11:41:35Z",
+ "generatedAt": "2026-12-17T11:56:52Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 248,
- "decisions": 972,
+ "commits": 249,
+ "decisions": 973,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 496,
@@ -31,7 +31,7 @@ window.WATERLINE_STATUS = {
  "stages": [
   {
    "key": "phone7",
-   "label": "Step 7's rim visitor and wading bird onto the phone: checked and built, waiting for the phone to be unlocked",
+   "label": "The finished game onto the phone: built and checked, waiting for the phone to be unlocked. Nothing is launched on it",
    "state": "running"
   },
   {
@@ -66,13 +66,13 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "check",
-   "label": "One independent check of the whole step, then the last install",
-   "state": "running"
+   "label": "One independent check of the whole step: both builds, every test and a closed-and-reopened session. No blocker found",
+   "state": "done"
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-17T11:36:29Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
- "note": "The Milestone 1 report is written on 17 December: what is built, what was cut (nothing), what ran where, the five roughest edges and how to install. Nine independent readers checked its claims. Next: one last check of the whole step, then the final install when the phone is unlocked."
+ "note": "The last check of the whole step is done on 17 December: no blocker found. Everything in Milestone 1 is built, checked and written up. One thing is left: the final install on the phone, the next time it is unlocked while connected. Nothing is launched on it."
 };
