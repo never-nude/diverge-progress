@@ -7,10 +7,10 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Diverge: Origins, where we are</title>
-<meta name="description" content="The progress page for Milestone 1 of an iPhone game about a small animal's two lives: what is built, what is left, and the choices still open.">
+<meta name="description" content="The progress page of an iPhone game about a small animal's two lives: what is built, what comes next, and the choices still open.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Diverge: Origins">
-<meta property="og:description" content="The progress page for Milestone 1 of an iPhone game about a small animal's two lives: what is built, what is left, and the choices still open.">
+<meta property="og:description" content="The progress page of an iPhone game about a small animal's two lives: what is built, what comes next, and the choices still open.">
 <meta property="og:url" content="https://never-nude.github.io/diverge-progress/">
 <meta property="og:image" content="https://never-nude.github.io/diverge-progress/card.png">
 <meta property="og:image:type" content="image/png">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="A paper card with the name Diverge: Origins. A sketched Frillfin stands on the paper above the water; its egg and its hatchling are in the water below.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Diverge: Origins">
-<meta name="twitter:description" content="The progress page for Milestone 1 of an iPhone game about a small animal's two lives: what is built, what is left, and the choices still open.">
+<meta name="twitter:description" content="The progress page of an iPhone game about a small animal's two lives: what is built, what comes next, and the choices still open.">
 <meta name="twitter:image" content="https://never-nude.github.io/diverge-progress/card.png">
 <meta name="twitter:image:alt" content="A paper card with the name Diverge: Origins. A sketched Frillfin stands on the paper above the water; its egg and its hatchling are in the water below.">
 <link rel="icon" type="image/png" sizes="64x64" href="icon.png">
@@ -98,7 +98,7 @@ span.animal-btn[role="img"]{cursor:default}
 .stones{position:relative;display:grid;gap:10px 4px}
 .stone{position:relative;background:none;border:0;padding:0 0 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;-webkit-tap-highlight-color:transparent}
 .stone .rock{width:100%;max-width:104px;height:auto}
-.stone .nm{font-size:12px;line-height:1.2;margin-top:1px;color:var(--ink);max-width:110px;padding:0 2px}
+.stone .nm{font-size:12px;line-height:1.2;margin-top:1px;color:var(--ink);max-width:110px;padding:0 2px;text-shadow:0 0 3px var(--water-light),0 0 3px var(--water-light),0 0 4px var(--water-light),0 0 5px var(--water-light),0 0 6px var(--water-light)}
 .stone.ahead .nm{color:#76786f}
 .stone[aria-pressed="true"] .nm{font-weight:650;text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
 .stone .sitter{position:absolute;width:30%;max-width:34px;top:2%;right:8%;pointer-events:auto}
@@ -593,6 +593,22 @@ var ICONS = {
     return sh('M6 53Q30 45 54 53', f) + sh('M23 52V10', f) + sh('M23 11L43 17L23 23Z', f, f === 'ink' ? CORAL : null) + sh('M11 51q1-7 -2-11M15 49q0-6 3-9M45 50q-1-6 2-9', f);
   }
 };
+ICONS.food = function (f) {
+  var body = 'M11 39Q12 21 30 17Q44 14 50 25Q43 24 37 27Q28 31 25 44Q17 45 11 39Z';
+  return sh(body, f, f === 'ink' ? WATERL : null) + sh('M21 23Q27 29 25 37M30 17.5Q35 23 33 29M14 31Q20 33 22 40', f) + sh('M49 24Q55 17 56 9M46 20Q50 14 49 7', f) + sh('M12 39L5 44M14 41L10 49M19 44L19 51', f) +
+    (f === 'ink' ? '<circle cx="43.5" cy="21" r="1.7" fill="' + INK + '"/>' : '');
+};
+ICONS.world = function (f) {
+  return (f === 'ink' ? '<path d="' + circ(42, 16, 6.5) + '" fill="' + AMBER + '"/>' : '') + sh(circ(42, 16, 6.5), f) + sh('M4 46Q18 39 32 44T56 41', f) + sh('M16 43Q18 30 15 18', f) +
+    sh('M15 18Q6 19 4 34M15 18Q10 22 10 37M15 18Q21 16 23 35M15 18Q27 14 30 33', f) + sh('M20 53q4-2.5 8 0M37 51q4-2.5 8 0', f);
+};
+ICONS.kin = function (f) {
+  return critterAt({ stage: 2, tail: 0.95, jaw: 0.1, legs: 0.15, size: 0.27 }, { finish: f }, 12, 31, -8) + critterAt({ stage: 2, tail: 0.15, jaw: 0.95, legs: 0.3, size: 0.27 }, { finish: f }, 30, 30, 0) +
+    critterAt({ stage: 2, tail: 0.35, jaw: 0.2, legs: 0.95, size: 0.27 }, { finish: f }, 48, 31, 8);
+};
+ICONS.hand = function (f) {
+  return sh(circ(30, 25, 18), 'faint') + sh(circ(30, 25, 10.5), f) + sh('M25 56V32Q25 26 30 26Q35 26 35 32V43Q44 43 45 51V56', f, f === 'ink' ? BANKW : null);
+};
 function iconSVG(name, fin) { var fn = ICONS[name] || ICONS.spark; return fn(fin); }
 
 /* ---------- marks: ink when set, half when in part, pencil when still to do ---------- */
@@ -893,7 +909,7 @@ function activityState() {
 function activityHTML() {
   var a = activityState();
   var head = a.working ? (a.stale ? 'At the last update, work was going on' : 'Work is going on') : (a.stale ? 'At the last update, nothing was moving' : 'Quiet just now');
-  var sub = a.last ? 'Last sign of work: <span data-ago="' + esc(a.last) + '">' + esc(ago(Date.now() - (parseTime(a.last) || Date.now()))) + '</span>.' : 'No builder has written anything yet.';
+  var sub = a.last ? 'Last sign of work: <span data-ago="' + esc(a.last) + '">' + esc(ago(Date.now() - (parseTime(a.last) || Date.now()))) + '</span>.' : S && S.chapter ? 'Nothing written in the next chapter yet.' : 'No builder has written anything yet.';
   return activityArt(a.working && !a.stale) + '<div><b>' + head + '</b><span class="small">' + sub + '</span></div>';
 }
 function activityKey() { var a = activityState(); return (a.working ? 'w' : 'q') + (a.stale ? 's' : '') + (a.last || ''); }
@@ -933,8 +949,11 @@ function stepList() {
   var ICON_FOR = { 1: 'spark', 2: 'hatchling', 3: 'page', 4: 'adult', 5: 'chorus', 6: 'egg', 7: 'lurker', 8: 'tuning' };
   src.forEach(function (s, i) { var n = s.n != null ? s.n : i + 1; list.push({ key: String(n), n: n, name: s.name || 'Step ' + n, icon: s.icon || ICON_FOR[n] || 'spark', what: s.what || '', result: s.result || '', state: st[String(n)] || (S ? 'todo' : 'unknown') }); });
   if ((C && C.finish) || st.finish) list.push({ key: 'finish', n: null, name: (C && C.finish && C.finish.name) || 'The finish', icon: 'finish', what: (C && C.finish && C.finish.what) || '', result: '', state: st.finish || (S ? 'todo' : 'unknown'), finish: true });
+  var cs = (S && S.chapter) || {};
+  arr(C && C.chapter && C.chapter.items).forEach(function (c, i) { list.push({ key: c.key, n: null, p: i + 1, name: c.name, icon: c.icon, what: c.what || '', result: c.result || '', state: cs[c.key] || (S ? 'todo' : 'unknown'), chapter: true }); });
   return list;
 }
+function kindOf(s) { return s.finish ? 'The finish' : s.chapter ? 'Next chapter, priority ' + s.p : 'Step ' + s.n; }
 function currentStep() { var l = stepList(); for (var i = 0; i < l.length; i++) if (l[i].state === 'now') return l[i]; return null; }
 var STATE_WORD = { done: 'done', now: 'at work now', todo: 'still to come', unknown: 'state unknown' };
 var STAGE_WORD = { done: 'done', running: 'at work', todo: 'to come' };
@@ -961,16 +980,16 @@ function renderCover() {
 var chosenStep = null, chosenByHand = false;
 function renderJourney() {
   var list = stepList(), cur = currentStep();
-  if (!chosenByHand || !list.some(function (s) { return s.key === chosenStep; })) chosenStep = cur ? cur.key : (list[0] && list[0].key);
+  if (!chosenByHand || !list.some(function (s) { return s.key === chosenStep; })) chosenStep = (cur || list.filter(function (s) { return s.state === 'todo'; })[0] || list[0] || {}).key;
   var stones = list.map(function (s, i) {
     var vis = s.state === 'unknown' ? 'todo' : s.state, cls = 'stone ' + (vis === 'done' ? 'done' : vis === 'now' ? 'now' : 'ahead') + (s.finish ? ' finish' : '');
     var sit = vis === 'now' ? critterButton(Object.assign({ tail: 0.5, jaw: 0.35, size: 0.5, clay: 0.35 }, STAGE_FOR[s.n] || { stage: 0 }), '', 'sitter', 4, -20).replace(/^<(button|span) (?:type="button" )?class="animal-btn/, '<span class="animal-btn').replace(/<\/button>$/, '</span>').replace(/ role="img"/, '').replace(/ aria-label="[^"]*"/, ' aria-hidden="true"') : '';
-    var label = (s.finish ? 'The finish' : 'Step ' + s.n) + ', ' + s.name + ': ' + STATE_WORD[s.state];
+    var label = kindOf(s) + ', ' + s.name + ': ' + STATE_WORD[s.state];
     return '<button type="button" class="' + cls + '" data-step="' + esc(s.key) + '" aria-pressed="' + (s.key === chosenStep) + '" aria-label="' + esc(label) + '">' +
-      stoneSVG(vis, s.icon, 40 + i * 7) + sit + '<span class="nm" aria-hidden="true">' + (s.finish ? 'Finish' : s.n + ' · ' + esc(s.name)) + '</span></button>';
+      stoneSVG(vis, s.icon, 40 + i * 7) + sit + '<span class="nm" aria-hidden="true">' + (s.finish ? 'Finish' : s.chapter ? esc(s.name) : s.n + ' · ' + esc(s.name)) + '</span></button>';
   }).join('');
   $('s2').innerHTML = '<div class="inner">' + notice('cs') + '<p class="kicker">How far we have come</p><h2>The journey</h2>' +
-    '<p class="lede">' + (S ? 'Eight steps across the water, then the finish. Inked stones are done, the one being drawn is under way, and faint pencil is still to come. Choose a stone.' : 'Eight steps across the water, then the finish. Without the status file this page cannot tell which are done. Choose a stone.') + '</p>' +
+    '<p class="lede">' + (S && C && C.chapter && C.chapter.journey ? esc(C.chapter.journey) : S ? 'Eight steps across the water, then the finish. Inked stones are done, the one being drawn is under way, and faint pencil is still to come. Choose a stone.' : 'Eight steps across the water, then the finish. Without the status file this page cannot tell which are done. Choose a stone.') + '</p>' +
     '<div class="river" id="river"><svg class="route" id="route" aria-hidden="true"></svg><div class="stones" id="stones" role="group" aria-label="The steps">' + stones + '</div></div>' +
     '<div class="detail" id="detail" aria-live="polite"></div></div>';
   renderDetail();
@@ -981,17 +1000,17 @@ function renderDetail() {
   if (!el) return;
   if (!s) { el.innerHTML = ''; return; }
   var tag = '<span class="state-tag ' + (s.state === 'done' ? 'done' : s.state === 'now' ? 'now' : 'todo') + '">' + STATE_WORD[s.state] + '</span>';
-  var html = '<div class="art">' + artFor(s.icon) + '</div><div><h3><span class="n">' + (s.finish ? 'Beyond the eight steps' : 'Step ' + s.n) + tag + '</span>' + esc(s.name) + '</h3>' +
+  var html = '<div class="art">' + artFor(s.icon) + '</div><div><h3><span class="n">' + (s.finish ? 'Beyond the eight steps' : kindOf(s)) + tag + '</span>' + esc(s.name) + '</h3>' +
     (s.what ? '<p>' + esc(s.what) + '</p>' : (C ? '' : '<p class="small">The facts file did not load, so this step has no words here.</p>'));
   if (s.result) html += '<p class="lbl">' + (s.state === 'done' ? 'Result' : 'So far') + '</p><p>' + esc(s.result) + '</p>';
-  if (s.state === 'now') html += S && arr(S.stages).length ? '<p class="lbl">Where this step stands</p>' + trackHTML(S.stages) : '';
+  if (s.state === 'now') html += S && arr(S.stages).length ? '<p class="lbl">' + (s.chapter ? 'The checkpoints' : 'Where this step stands') + '</p>' + trackHTML(S.stages) : '';
   html += '</div>';
   el.innerHTML = html; mountArt(el); replay(el);
 }
 function layoutStones() {
   var river = $('river'), wrap = $('stones'), route = $('route');
   if (!river || !wrap || $('s2').hidden) return;
-  var btns = [].slice.call(wrap.querySelectorAll('.stone')), w = river.clientWidth, cols = w < 540 ? 3 : w < 900 ? 5 : btns.length;
+  var btns = [].slice.call(wrap.querySelectorAll('.stone')), w = river.clientWidth, cols = w < 540 ? 3 : w < 900 ? 5 : btns.length > 10 ? 7 : btns.length;
   wrap.style.gridTemplateColumns = 'repeat(' + cols + ',minmax(0,1fr))';
   btns.forEach(function (b, k) { var row = Math.floor(k / cols), c = k % cols; b.style.gridRow = String(row + 1); b.style.gridColumn = String((row % 2 ? cols - 1 - c : c) + 1); b.style.marginTop = cols === btns.length ? (k % 2 ? '22px' : '0') : ''; });
   var rb = river.getBoundingClientRect(), pts = btns.map(function (b) { var r = b.querySelector('.rock').getBoundingClientRect(); return [r.left - rb.left + r.width / 2, r.top - rb.top + r.height * 0.62]; });
@@ -1007,15 +1026,16 @@ function layoutStones() {
 /* ---------- slide 3: right now ---------- */
 function renderNow() {
   var cur = currentStep(), html = '<div class="inner">' + notice('s') + '<p class="kicker">Live</p><h2>Right now</h2>';
-  html += '<p class="lede">' + (cur ? (cur.finish ? 'The finish: ' : 'Step ' + cur.n + ': ') + esc(cur.name) : S ? 'No step is marked as under way.' : 'Nothing is known without the status file.') + '</p>' + (S ? stampHTML() : '');
+  var ch = C && C.chapter && S && S.chapter ? C.chapter : null, run = arr(S && S.stages).filter(function (x) { return x.state === 'running'; })[0];
+  html += '<p class="lede">' + (ch ? (run ? 'The next chapter, at work on: ' + esc(run.label) : esc(arr(S.stages).some(function (x) { return x.state === 'done'; }) ? ch.between : ch.before)) : cur ? kindOf(cur) + ': ' + esc(cur.name) : S ? 'No step is marked as under way.' : 'Nothing is known without the status file.') + '</p>' + (S ? stampHTML() : '');
   if (S) {
     html += '<div class="now-grid"><div><div class="card activity" data-activity data-key="' + esc(activityKey()) + '">' + activityHTML() + '</div>';
-    html += cur && arr(S.stages).length ? '<h3 style="margin:16px 0 2px">' + (cur.finish ? 'The finish' : 'Step ' + cur.n) + ', stage by stage</h3>' + trackHTML(S.stages) : '';
+    html += (ch || cur) && arr(S.stages).length ? '<h3 style="margin:16px 0 2px">' + (ch ? 'The next chapter, checkpoint by checkpoint' : kindOf(cur) + ', stage by stage') + '</h3>' + trackHTML(S.stages) + (ch && ch.trackNote ? '<p class="small">' + esc(ch.trackNote) + '</p>' : '') : '';
     html += '</div><div>';
     var t = S.simulationTests || {}, k = S.selfCheckCases || {};
     function cnt(label, v, small, raw) { return '<div class="counter"><dt>' + label + '</dt><dd>' + (v == null ? '–' : raw ? v : esc(v)) + (small ? '<small>' + small + '</small>' : '') + '</dd></div>'; }
     function flight(o) { return num(o.inFlight) != null && o.inFlight !== o.committed ? esc(o.inFlight) + ' with the work in flight' : ''; }
-    html += '<dl class="counters">' + cnt('Commits', num(S.commits)) + cnt('Simulation tests', num(t.committed), flight(t)) + cnt('Self-check cases', num(k.committed), flight(k)) +
+    html += '<dl class="counters">' + cnt('Commits', num(S.commits), num(S.commitsThisChapter) ? esc(S.commitsThisChapter) + ' in the next chapter' : '') + cnt('Simulation tests', num(t.committed), flight(t)) + cnt('Self-check cases', num(k.committed), flight(k)) +
       cnt('Decision lines', num(S.decisions), 'in the decision log') + cnt('Files in flight', num(S.filesInFlight), 'changed, not yet committed') +
       cnt('Hours since the start', S.startedAt ? '<span data-hours="' + esc(S.startedAt) + '"></span>' : null, S.startedAt && parseTime(S.startedAt) ? 'since ' + esc(whenText(parseTime(S.startedAt))) : '', true) + '</dl>';
     var ph = S.phone || {};
@@ -1054,20 +1074,21 @@ function renderHeard() {
 
 /* ---------- slide 5: how far to go ---------- */
 function renderAhead() {
-  var a = C && C.ahead, items = arr(a && a.items), total = items.reduce(function (s, x) { return s + (num(x.hours) || 0); }, 0);
+  var a = C && C.ahead, items = a && a.fromStages ? arr(S && S.stages).filter(function (x) { return x.state !== 'done'; }) : arr(a && a.items), timed = items.some(function (x) { return num(x.hours) != null; }), total = items.reduce(function (s, x) { return s + (num(x.hours) || 0); }, 0);
+  items = items.map(function (x, i) { var m = /^Checkpoint (\d+): (.)(.*)$/.exec(x.label || ''); return Object.assign({}, x, m ? { no: m[1], label: m[2].toUpperCase() + m[3] } : { no: i + 1 }); });
   var html = '<div class="inner">' + notice('c') + '<p class="kicker">How far we have to go</p><h2>How far to go</h2>';
   if (items.length) {
-    html += '<p class="lede">The water still to cross, one length for each piece of work.</p><div class="crossing">' +
+    html += '<p class="lede">' + (timed ? 'The water still to cross, one length for each piece of work.' : 'The water still to cross, one length for each checkpoint. Each one after the first ends in a build for the phone.') + '</p><div class="crossing">' +
       '<div class="bank">' + bankArt('near') + '<div class="on-bank">' + critterButton({ adult: true, tail: 0.4, legs: 0.55, size: 0.5 }, 'The animal on the near bank. Choose it and it leaps.', '', 3, 90) + '</div></div>' +
-      '<div class="water-run" role="img" aria-label="' + esc(items.map(function (x) { return x.label + ', about ' + x.hours + ' hours'; }).join('; ')) + '">';
+      '<div class="water-run" role="img" aria-label="' + esc(items.map(function (x) { return x.label + (timed ? ', about ' + x.hours + ' hours' : ''); }).join('; ')) + '">';
     items.forEach(function (x, i) {
-      var h = num(x.hours) || 0;
+      var h = timed ? num(x.hours) || 0 : 1;
       html += '<div class="seg" style="flex:' + Math.max(h, 0.5) + ' 1 0">' + (i ? '<svg class="gap" viewBox="0 0 18 14" aria-hidden="true"><path d="' + blob(9, 7, 8, 5, 70 + i, 0.1) + '" fill="' + SAND + '" stroke="' + INK + '" stroke-width="1"/></svg>' : '') +
-        '<span class="num">' + (i + 1) + '</span>' + (total && h / total >= 0.12 ? '<span class="h">' + esc(h) + ' h</span>' : '') + '</div>';
+        '<span class="num">' + esc(x.no) + '</span>' + (timed && total && h / total >= 0.12 ? '<span class="h">' + esc(h) + ' h</span>' : '') + '</div>';
     });
     html += '</div><div class="bank">' + bankArt('far') + '</div></div>';
-    html += '<ol class="ahead-list">' + items.map(function (x, i) { return '<li><span class="i">' + (i + 1) + '</span><span>' + esc(x.label) + '</span><span class="hrs">about ' + esc(x.hours) + (x.hours === 1 ? ' hour' : ' hours') + '</span></li>'; }).join('') + '</ol>';
-    html += '<p class="total">About ' + r1(total) + ' hours in all.</p>';
+    html += '<ol class="ahead-list">' + items.map(function (x, i) { return '<li><span class="i">' + esc(x.no) + '</span><span>' + esc(x.label) + '</span><span class="hrs">' + (timed ? 'about ' + esc(x.hours) + (x.hours === 1 ? ' hour' : ' hours') : x.state === 'running' ? 'at work' : 'to come') + '</span></li>'; }).join('') + '</ol>';
+    if (timed) html += '<p class="total">About ' + r1(total) + ' hours in all.</p>';
   }
   if (a && a.note) html += '<p class="small">' + esc(a.note) + '</p>';
   $('s5').innerHTML = html + '</div>';
@@ -1191,7 +1212,7 @@ function show(i, fromHash) {
   replay(el); updateStamps(); kick();
 }
 function fromHash() { var m = /^#(\d+)$/.exec(location.hash || ''); return m ? +m[1] - 1 : 0; }
-function renderLive() { renderJourney(); renderNow(); updateStamps(); if (cur >= 0) { mountArt($(SLIDES[cur])); } }
+function renderLive() { renderJourney(); renderNow(); renderAhead(); updateStamps(); if (cur >= 0) { mountArt($(SLIDES[cur])); } }
 function reloadStatus() {
   var sc = document.createElement('script');
   sc.src = 'status.js?t=' + Date.now();
