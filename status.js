@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T08:40:50Z",
+ "generatedAt": "2026-12-17T09:00:54Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 242,
- "decisions": 965,
+ "commits": 243,
+ "decisions": 966,
  "filesInFlight": 8,
  "simulationTests": {
   "committed": 496,
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "working",
-  "lastActivityAt": "2026-12-17T08:40:42Z"
+  "state": "quiet",
+  "lastActivityAt": null
  },
  "note": "Four of step 8's five jobs are done on 17 December: softness shows on the animal, the game writes a record of each session to a file, and a session now comes back after the game is closed. Next: how much use makes a part go soft. The newest build installs when the phone is unlocked."
 };
