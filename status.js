@@ -1,10 +1,10 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T22:54:41Z",
+ "generatedAt": "2026-12-17T23:01:23Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 269,
- "decisions": 985,
- "filesInFlight": 0,
- "commitsThisChapter": 10,
+ "commits": 276,
+ "decisions": 986,
+ "filesInFlight": 2,
+ "commitsThisChapter": 17,
  "simulationTests": {
   "committed": 497,
   "inFlight": 497
@@ -14,9 +14,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 459
  },
  "phone": {
-  "build": "a76234e",
-  "installedAt": "2026-12-17T16:37:16Z",
-  "holds": "the whole game, with its softness numbers set from the phone's own records of play"
+  "build": "2aae3d7",
+  "installedAt": "2026-12-17T22:59:00Z",
+  "holds": "the whole game, with a landing ring that fills over calm prey and a restart that brings the signs back"
  },
  "steps": {
   "1": "done",
@@ -31,7 +31,7 @@ window.WATERLINE_STATUS = {
  },
  "chapter": {
   "food": "todo",
-  "world": "todo",
+  "world": "now",
   "kin": "todo",
   "hand": "now"
  },
@@ -44,12 +44,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "c1",
    "label": "Checkpoint 1: the landing ring shows when a strike will land, and a restart brings the signs back for a new player",
-   "state": "running"
+   "state": "done"
   },
   {
    "key": "c2",
    "label": "Checkpoint 2: the basin painted, with pebbles, sunken leaves and algae, and small life drifting over the water",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "c3",
@@ -74,7 +74,7 @@ window.WATERLINE_STATUS = {
  ],
  "activity": {
   "state": "working",
-  "lastActivityAt": "2026-12-17T22:48:43Z"
+  "lastActivityAt": "2026-12-17T23:01:21Z"
  },
- "note": "The starting line is set: every check passed on the game as it stood. Checkpoint 1 is written and being checked: the landing ring fills with ink when the first thing a dart would touch is calm prey, and a restart from the pause sheet brings the signs back."
+ "note": "Checkpoint 1 is on the phone. The landing ring fills with ink when a dart is lined up with calm prey, and Restart on the pause sheet brings the signs back. Now the basin is being painted: sunken leaves, pebbles, silt ripples and weathered stone."
 };
