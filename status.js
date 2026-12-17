@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T01:11:00Z",
+ "generatedAt": "2026-12-17T01:26:00Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 223,
- "decisions": 919,
- "filesInFlight": 10,
+ "commits": 227,
+ "decisions": 922,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 488,
   "inFlight": 488
@@ -64,5 +64,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The close-out job finished on 16 December. A look at its pictures found that the wading bird's new, darker shadow hid the spot that warns where it will peck, so that is being mended now before the build is checked. Not on the phone yet."
+ "note": "The wading bird's warning spot is mended: it now shows as a clear dark disc, inside the bird's shadow and on a stone. The build passed its checks again on 16 December. One independent check of the new dangers is left before it goes to the phone; it starts when the computer is plugged in."
 };
