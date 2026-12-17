@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T05:20:48Z",
+ "generatedAt": "2026-12-17T05:40:03Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 232,
- "decisions": 932,
- "filesInFlight": 0,
+ "decisions": 941,
+ "filesInFlight": 8,
  "simulationTests": {
   "committed": 488,
   "inFlight": 488
@@ -42,7 +42,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "fold",
    "label": "The session log, part one: every moment of a session gathered into one record",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "file",
@@ -66,8 +66,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-17T05:39:44Z"
  },
  "note": "Softness now shows on the animal: a part of your larva used since its last molt goes paler, like new skin. It passed its checks on 17 December. The build with it, and with the rim visitor and the wading bird, installs the next time the phone is unlocked. Next: the session log."
 };
