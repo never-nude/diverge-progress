@@ -1,10 +1,10 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T20:31:09Z",
+ "generatedAt": "2026-12-17T22:29:38Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 259,
+ "commits": 260,
  "decisions": 982,
  "filesInFlight": 0,
- "commitsThisChapter": 0,
+ "commitsThisChapter": 1,
  "simulationTests": {
   "committed": 496,
   "inFlight": 496
@@ -39,7 +39,7 @@ window.WATERLINE_STATUS = {
   {
    "key": "c0",
    "label": "Checkpoint 0: the tools and the counts in the new builder's hands, before anything is changed",
-   "state": "todo"
+   "state": "running"
   },
   {
    "key": "c1",
@@ -73,8 +73,8 @@ window.WATERLINE_STATUS = {
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-17T22:24:17Z"
  },
- "note": "The first milestone is complete and on the phone. The next chapter has four priorities: more to eat, a more beautiful world, bodies that diverge, and a game that is easier to understand. A new builder starts on it next."
+ "note": "The next chapter has begun. The new builder is running every check on the game exactly as it stands, so that there is a true starting line before anything changes. Nothing looks different on screen yet."
 };
