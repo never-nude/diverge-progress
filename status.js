@@ -1,9 +1,9 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T16:23:03Z",
+ "generatedAt": "2026-12-17T16:26:45Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 255,
- "decisions": 978,
- "filesInFlight": 2,
+ "commits": 257,
+ "decisions": 979,
+ "filesInFlight": 0,
  "simulationTests": {
   "committed": 496,
   "inFlight": 496
@@ -71,8 +71,8 @@ window.WATERLINE_STATUS = {
   },
   {
    "key": "numbers3",
-   "label": "The softness numbers set again from the phone's own records of play: one more short tuning pass",
-   "state": "running"
+   "label": "The softness numbers set again from the phone's own records of play: 24 darts for the tail, 25 seconds of crawling for the legs. Checked and gated",
+   "state": "done"
   },
   {
    "key": "phone8",
@@ -84,5 +84,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The whole game was installed on the phone on 17 December; nothing is launched on it. The phone's own records of earlier play show that a person darts and crawls more than the test player does, so the softness numbers get one more short tuning pass before the milestone closes."
+ "note": "The softness numbers now come from the phone's own records of earlier play: a part is half soft after 24 darts, or 25 seconds of crawling. The pass was checked and gated on 17 December. The retuned game goes onto the phone the next time it is unlocked while connected; nothing is launched on it."
 };
