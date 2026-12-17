@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T11:30:40Z",
+ "generatedAt": "2026-12-17T11:41:35Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 248,
  "decisions": 972,
@@ -67,12 +67,12 @@ window.WATERLINE_STATUS = {
   {
    "key": "check",
    "label": "One independent check of the whole step, then the last install",
-   "state": "todo"
+   "state": "running"
   }
  ],
  "activity": {
-  "state": "quiet",
-  "lastActivityAt": null
+  "state": "working",
+  "lastActivityAt": "2026-12-17T11:36:29Z"
  },
  "note": "The Milestone 1 report is written on 17 December: what is built, what was cut (nothing), what ran where, the five roughest edges and how to install. Nine independent readers checked its claims. Next: one last check of the whole step, then the final install when the phone is unlocked."
 };
