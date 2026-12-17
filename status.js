@@ -1,8 +1,8 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-17T14:02:09Z",
+ "generatedAt": "2026-12-17T14:11:35Z",
  "startedAt": "2026-12-02T23:10:00Z",
- "commits": 250,
- "decisions": 974,
+ "commits": 251,
+ "decisions": 976,
  "filesInFlight": 0,
  "simulationTests": {
   "committed": 496,
@@ -13,9 +13,9 @@ window.WATERLINE_STATUS = {
   "inFlight": 459
  },
  "phone": {
-  "build": "7e2a43a",
-  "installedAt": "2026-12-11T12:24:41Z",
-  "holds": "the lurker's first pass in the pond's second life; plus more to eat, food that shapes your young, signs and buttons"
+  "build": "6bbebe0",
+  "installedAt": "2026-12-17T13:57:19Z",
+  "holds": "the whole game: two lives in two waters, company and danger, softer skin, the session log and resume"
  },
  "steps": {
   "1": "done",
@@ -31,8 +31,8 @@ window.WATERLINE_STATUS = {
  "stages": [
   {
    "key": "phone7",
-   "label": "The finished game onto the phone: built and checked, waiting for the phone to be unlocked. Nothing is launched on it",
-   "state": "running"
+   "label": "The finished game onto the phone: installed on 17 December. Nothing is launched on it",
+   "state": "done"
   },
   {
    "key": "skin",
@@ -68,11 +68,21 @@ window.WATERLINE_STATUS = {
    "key": "check",
    "label": "One independent check of the whole step: both builds, every test and a closed-and-reopened session. No blocker found",
    "state": "done"
+  },
+  {
+   "key": "numbers3",
+   "label": "The softness numbers set again from the phone's own records of play: one more short tuning pass",
+   "state": "running"
+  },
+  {
+   "key": "phone8",
+   "label": "The retuned game onto the phone, the next time it is unlocked while connected. Nothing is launched on it",
+   "state": "todo"
   }
  ],
  "activity": {
   "state": "quiet",
   "lastActivityAt": null
  },
- "note": "The last check of the whole step is done on 17 December: no blocker found. Everything in Milestone 1 is built, checked and written up. One thing is left: the final install on the phone, the next time it is unlocked while connected. Nothing is launched on it."
+ "note": "The whole game was installed on the phone on 17 December; nothing is launched on it. The phone's own records of earlier play show that a person darts and crawls more than the test player does, so the softness numbers get one more short tuning pass before the milestone closes."
 };
