@@ -1,5 +1,5 @@
 window.WATERLINE_STATUS = {
- "generatedAt": "2026-12-18T03:16:39Z",
+ "generatedAt": "2026-12-18T03:17:37Z",
  "startedAt": "2026-12-02T23:10:00Z",
  "commits": 290,
  "decisions": 992,
@@ -76,5 +76,5 @@ window.WATERLINE_STATUS = {
   "state": "quiet",
   "lastActivityAt": "2026-12-17T23:44:52Z"
  },
- "note": "Checkpoint 2 is on the phone: the basin is repainted with fallen leaves, gravel, silt ripples and cracked stone. Checkpoint 3 is written and being checked: clutchmates that differ from the moment they hatch, and young that wear their inherited colours on the pages."
+ "note": "Checkpoint 2 is on the phone: the basin repainted with leaves, gravel, silt ripples and cracked stone. Checkpoint 3 is written: clutchmates that differ from the moment they hatch, and young that wear their inherited colours on the pages. It waits for its full check to run again."
 };
